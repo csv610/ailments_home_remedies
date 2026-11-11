@@ -1,0 +1,29 @@
+# LaTeX build files
+*.aux
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+
+# Temporary and individual test outputs
+test_*.tex
+test_*.pdf
+test_*.aux
+test_*.log
+texput.log
+tmp/
+render/
+render-final/
+
+# Local environment artifacts
+.DS_Store
+progress.json
+runner.log
