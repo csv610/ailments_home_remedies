@@ -1,0 +1,207 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[12pt,openany]{book}
+\usepackage{xcolor}
+\usepackage{fullpage}
+\usepackage{makeidx}
+\usepackage{tocloft}
+\makeindex
+\setlength{\cftchapnumwidth}{3em}
+\DeclareUnicodeCharacter{02C9}{\textasciimacron}
+\DeclareUnicodeCharacter{25AA}{\textbullet}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{0} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\setcounter{tocdepth}{0}
+\begin{document}
+\tableofcontents
+
+\input{Chapters/001_acne.tex}
+\input{Chapters/002_airplane_ear.tex}
+\input{Chapters/003_allergies.tex}
+\input{Chapters/004_arthritis.tex}
+\input{Chapters/005_asthma.tex}
+\input{Chapters/006_athlete_s_foot.tex}
+\input{Chapters/007_back_pain.tex}
+\input{Chapters/008_bad_breath.tex}
+\input{Chapters/009_bedbugs.tex}
+\input{Chapters/010_bed_wetting.tex}
+\input{Chapters/011_black_eye.tex}
+\input{Chapters/012_bladder_infection.tex}
+\input{Chapters/013_blisters.tex}
+\input{Chapters/014_boils.tex}
+\input{Chapters/015_breast_tenderness.tex}
+\input{Chapters/016_bronchitis.tex}
+\input{Chapters/017_bruises.tex}
+\input{Chapters/018_burns.tex}
+\input{Chapters/019_bursitis.tex}
+\input{Chapters/020_canker_sores.tex}
+\input{Chapters/021_carpal_tunnel_syndrome.tex}
+\input{Chapters/022_chronic_pain.tex}
+\input{Chapters/023_cold_sores.tex}
+\input{Chapters/024_colic.tex}
+\input{Chapters/025_common_cold.tex}
+\input{Chapters/026_constipation.tex}
+\input{Chapters/027_corns_and_calluses.tex}
+\input{Chapters/028_cough.tex}
+\input{Chapters/029_cramps_and_charley_horses.tex}
+\input{Chapters/030_croup.tex}
+\input{Chapters/031_cut_and_scrapes.tex}
+\input{Chapters/032_dandruff.tex}
+\input{Chapters/033_depression.tex}
+\input{Chapters/034_diabetes.tex}
+\input{Chapters/035_diaper_rash.tex}
+\input{Chapters/036_diarrhea.tex}
+\input{Chapters/037_dizziness.tex}
+\input{Chapters/038_dry_eyes.tex}
+\input{Chapters/039_dry_mouth.tex}
+\input{Chapters/040_dry_skin.tex}
+\input{Chapters/041_ear_infection.tex}
+\input{Chapters/042_ear_ringing.tex}
+\input{Chapters/043_earwax_blockage.tex}
+\input{Chapters/044_eczema.tex}
+\input{Chapters/045_elbow_pain.tex}
+\input{Chapters/046_enlarged_prostate_gland.tex}
+\input{Chapters/047_eye_scratch.tex}
+\input{Chapters/048_eyestrain.tex}
+\input{Chapters/049_eye_sty.tex}
+\input{Chapters/050_fatigue.tex}
+\input{Chapters/051_fever.tex}
+\input{Chapters/052_fibromyalgia.tex}
+\input{Chapters/053_flu.tex}
+\input{Chapters/054_foot_and_ankle_pain.tex}
+\input{Chapters/055_frostbite.tex}
+\input{Chapters/056_gas_belching_and_bloating.tex}
+\input{Chapters/057_gout.tex}
+\input{Chapters/058_headache.tex}
+\input{Chapters/059_heartburn.tex}
+\input{Chapters/060_heat_exhaustion.tex}
+\input{Chapters/061_heel_pain.tex}
+\input{Chapters/062_hemorrhoids.tex}
+\input{Chapters/063_hiccups.tex}
+\input{Chapters/064_high_blood_pressure.tex}
+\input{Chapters/065_high_cholesterol.tex}
+\input{Chapters/066_hives.tex}
+\input{Chapters/067_hoarse_voice.tex}
+\input{Chapters/068_impetigo.tex}
+\input{Chapters/069_incontinence.tex}
+\input{Chapters/070_indigestion.tex}
+\input{Chapters/071_ingrown_hairs.tex}
+\input{Chapters/072_ingrown_toenails.tex}
+\input{Chapters/073_insect_bites_and_stings.tex}
+\input{Chapters/074_insomnia.tex}
+\input{Chapters/075_irritable_bowel_syndrome.tex}
+\input{Chapters/076_jammed_finger.tex}
+\input{Chapters/077_jet_lag.tex}
+\input{Chapters/078_kidney_stones.tex}
+\input{Chapters/079_knee_pain.tex}
+\input{Chapters/080_lactose_intolerance.tex}
+\input{Chapters/081_leg_swelling.tex}
+\input{Chapters/082_lice.tex}
+\input{Chapters/083_menopause.tex}
+\input{Chapters/084_menstrual_cramps.tex}
+\input{Chapters/085_morning_sickness.tex}
+\input{Chapters/086_motion_sickness.tex}
+\input{Chapters/087_muscle_strain.tex}
+\input{Chapters/088_nausea_and_vomiting.tex}
+\input{Chapters/089_neck_pain.tex}
+\input{Chapters/090_nosebleeds.tex}
+\input{Chapters/091_object_in_ear.tex}
+\input{Chapters/092_object_in_eye.tex}
+\input{Chapters/093_oral_thrush.tex}
+\input{Chapters/094_osteoporosis.tex}
+\input{Chapters/095_pink_eye.tex}
+\input{Chapters/096_poison_ivy_rash.tex}
+\input{Chapters/097_premenstrual_syndrome_pms.tex}
+\input{Chapters/098_psoriasis.tex}
+\input{Chapters/099_raynaud_s_disease.tex}
+\input{Chapters/100_restless_legs_syndrome.tex}
+\input{Chapters/101_shin_splints.tex}
+\input{Chapters/102_shingles.tex}
+\input{Chapters/103_shoulder_pain.tex}
+\input{Chapters/104_sinusitis.tex}
+\input{Chapters/105_snoring.tex}
+\input{Chapters/106_ore_throat.tex}
+\input{Chapters/107_sprains.tex}
+\input{Chapters/108_stomach_flu.tex}
+\input{Chapters/109_stress_and_anxiety.tex}
+\input{Chapters/110_stuffy_nose.tex}
+\input{Chapters/111_sunburn.tex}
+\input{Chapters/112_sweating_and_body_odor.tex}
+\input{Chapters/113_swimmer_s_ear.tex}
+\input{Chapters/114_swimmer_s_itch.tex}
+\input{Chapters/115_teething.tex}
+\input{Chapters/116_tendinitis.tex}
+\input{Chapters/117_thumb_pain.tex}
+\input{Chapters/118_tick_bites.tex}
+\input{Chapters/119_toenail_fungal_infections.tex}
+\input{Chapters/120_toothache.tex}
+\input{Chapters/121_traveler_s_diarrhea.tex}
+\input{Chapters/122_ulcer.tex}
+\input{Chapters/123_vaginal_yeast_infection.tex}
+\input{Chapters/124_varicose_veins.tex}
+\input{Chapters/125_warts.tex}
+\input{Chapters/126_watery_eyes.tex}
+\input{Chapters/127_wrinkles.tex}
+\input{Chapters/128_wrist_and_hand_pain.tex}
+\input{Chapters/129_emergency_care.tex}
+
+\printindex
+\end{document}

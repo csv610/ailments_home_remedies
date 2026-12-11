@@ -1,0 +1,12 @@
+Generated with the built-in image_gen tool.
+
+Use case: scientific-educational
+Asset type: medical illustration for Chapter 1, Acne, in a printed home health reference book.
+Primary request: Create a polished, anatomically coherent educational plate showing how acne forms in hair follicles.
+Style: professional medical textbook illustration, fine clean lines with subtle dimensional shading, white background, muted natural skin colors, restrained red inflammation, highly legible dark labels. Landscape composition.
+Composition: four evenly spaced skin cross-section panels in one row, same scale and baseline, showing epidermis above dermis, a hair follicle with a small sebaceous gland connected to its upper portion. Titles exactly: "Normal follicle", "Blackhead", "Whitehead", "Inflamed pimple".
+Normal panel: open pore, slender hair shaft, unobstructed follicle, small attached sebaceous gland. Blackhead: dilated follicular opening containing a plug of sebum and dead skin cells with a dark oxidized cap exposed to air. Whitehead: plugged follicle beneath a closed thin skin surface, pale rounded bump. Inflamed pimple: follicle with surrounding red inflammation and a small superficial pale pus-filled tip, no exposed wounds.
+Add sparse thin leader lines and labels exactly: "Hair", "Sebaceous gland", "Oil and dead skin cells", "Inflammation"; anchor each to the appropriate structure without crossing other labels.
+Title at top: "Acne: inside the hair follicle".
+Small bottom note exactly: "Blackheads are dark because the exposed plug oxidizes, not because of dirt."
+Constraints: educational and non-graphic; all structures fully within image; ample whitespace; text large enough for book reproduction; no branding, logos, watermark, treatments, decorative icons, or exaggerated anatomy.
