@@ -195,89 +195,79 @@ Capsaicin, the substance that makes chili peppers hot, may help some people with
 
 # Asthma
 
-Asthma occurs when the main air passages of your lungs (bronchial tubes) become inflamed and constricted, or narrowed. The muscles in the bronchial walls tighten, and the passageways produce extra mucus, reducing the flow of air.
+Asthma is a long-term condition in which the airways become inflamed and can narrow. The muscles around the airways may tighten and the airways may produce extra mucus. Symptoms can vary over time and may include wheezing, shortness of breath, chest tightness and coughing.
 
-Common signs and symptoms are wheezing, shortness of breath, chest tightness and coughing. In emergencies, you may have extreme difficulty breathing, a high pulse rate, sweating and severe coughing.
+Asthma affects adults and children. Its causes are not fully understood, but inherited and environmental factors can contribute.
 
-Millions of Americans - adults and children - have asthma. It isn't clear why some people get asthma and others don't, but it's probably due to a combination of environmental and genetic (inherited) factors.
+## Possible triggers
 
-## Common asthma triggers
+Triggers differ from person to person. A trigger may cause symptoms in someone with asthma but not in everyone. Possible triggers include:
 
-A family history of asthma, frequent childhood respiratory infections, exposure to secondhand smoke and a low birth weight may increase your risk of developing asthma. Common triggers of asthma attacks include:
+- Tobacco smoke, vaping aerosols, wildfire smoke and other air pollution
+- Respiratory infections, such as colds or flu
+- Allergens such as pollen, dust mites, mold, cockroaches or animal allergens, if the person is sensitized to them
+- Cold, dry air, strong odors or workplace irritants
+- Exercise or strong emotions in some people
+- Some medicines, including aspirin or other nonsteroidal anti-inflammatory drugs in susceptible people, and some beta blockers
+- Sulfites in some foods or drinks, or a food allergy in a person with that allergy
+- Menstrual-cycle changes in some people
 
-- Air pollutants such as smoke or fumes
-- Chemical smells
-- Cockroaches
-- Cold air or air conditioning
-- Colds or flu (influenza)
-- Dust or dust mites
-- Exercise, physical activity or sports
-- Foods, such as peanuts or shellfish
-- Heartburn
-- Medications, such as aspirin or beta blockers
-- Menstrual cycle
-- Mold or mildew
-- Perfume or deodorant
-- Pet allergy
-- Stress or strong emotional reactions, such as crying
-- Sulfites (preservatives in some foods and beverages)
-- Tobacco smoke
-- Weather, such as high humidity
+Do not stop a prescribed medicine because you think it may affect your asthma. Ask your health care professional about a suspected medicine trigger. Food is an asthma trigger mainly when a person has a food allergy.
 
-## Medical help
+## Medical care and emergencies
 
-See your doctor if you think that you have asthma or if your symptoms or lung function (peak flow) readings seem to be getting worse. In case of a severe asthma attack, seek emergency medical help.
+See a health care professional if you think you may have asthma, or if symptoms, reliever use or peak-flow readings are worsening. Asthma requires a clinician-guided treatment plan, usually including inhaled-corticosteroid-containing medicine. Ask for a written asthma action plan and have your inhaler technique checked. Environmental changes alone do not replace prescribed treatment.
 
-## Home remedies
+During worsening symptoms, follow your personal asthma action plan and use your prescribed reliever as directed. Call your local emergency number for severe breathing difficulty, trouble speaking or staying awake, bluish lips or skin, or symptoms that do not improve promptly after using the reliever.
 
-These tips can help control your asthma symptoms by trigger proofing your environment:
+## Reducing relevant exposures
 
-- Avoid allergens that might be causing your symptoms. If you're allergic to cats or dogs, consider removing them from your home and avoid contact with other people's pets. Avoid buying clothing, furniture or rugs made from animal hair.
-- Use your air conditioner. Air conditioning helps reduce the amount of airborne pollen from trees, grasses and weeds that somehow finds its way indoors. Air conditioning also lowers indoor humidity and can reduce your exposure to dust mites. If you don't have air conditioning installed in your house, keep your windows closed during pollen season and use a fan.
-- Check your furnace. If you have a forced-air heating system and you're allergic to dust, use a filter for dust control. Change or clean filters on heating and cooling units monthly. The best filter is a high-efficiency particulate air (HEPA) filter. Wear a mask when you remove dirty filters.
-- Clean weekly. Avoid dust buildups in your house. Use a vacuum cleaner with a small-particle filter. Avoid projects that raise dust.
-- Don't smoke, and avoid secondhand smoke. Avoid all types of smoke, even the type from a fireplace or burning leaves. Smoke irritates the eyes, nose and bronchial tubes.
-- Avoid activities that might contribute to your symptoms. For example, home improvement projects might expose you to triggers that lead to an asthma attack, such as paint vapors, wood dust, mold or similar irritants.
+Reduce exposure to triggers that are known to affect you. Avoiding every possible trigger is neither practical nor necessary for everyone.
+
+- If testing or a consistent symptom pattern indicates an allergy, discuss ways to reduce that specific exposure with a health care professional. Avoid removing a pet or making major household changes without considering whether the animal or allergen is actually a trigger.
+- On high-pollen days, keeping windows closed and using air conditioning with a clean, compatible filter may reduce pollen entering the home. Air conditioning does not remove all indoor allergens.
+- A portable HEPA air cleaner may reduce airborne particles in the room where it is used. For a central heating or cooling system, use only a filter compatible with the equipment and replace it as directed by the manufacturer; a HEPA filter is not suitable for every system.
+- If dust mites or other indoor allergens are confirmed triggers, damp dusting and a vacuum with a well-sealed, high-efficiency filter may reduce exposure. Cleaning can stir particles into the air, so consider wearing a well-fitting mask or asking someone else to clean if it worsens symptoms.
+- Do not smoke or vape, and avoid secondhand smoke and other smoke when possible. Smoke can irritate the airways.
+- During home repairs or painting, reduce exposure to dust, mold and fumes. Use appropriate ventilation and protective equipment, or have someone else do the work if these exposures trigger your symptoms.
 
 ## Exercise
 
-Years ago if you had asthma, doctors told you not to exercise. Now they believe well-planned regular workouts are beneficial, especially if you have mild to moderate symptoms. If you're fit, your heart and lungs don't have to work as hard to expel air.
+Regular physical activity is encouraged for people with asthma. Start gradually and warm up. Follow your asthma action plan; a health care professional can advise whether medicine before exercise is appropriate. Do not avoid exercise solely because you have asthma. Symptoms during activity or frequent need for a reliever may mean your asthma treatment needs review.
 
-However, because vigorous exercise can trigger an attack, make sure you choose suitable activities and exercise at a moderate pace. Consider talking with your doctor about an appropriate exercise schedule.
+## Weight management
 
-## Maintain a healthy weight
+For people with obesity, gradual weight loss may improve asthma control and general health. A health care professional can help with a safe, sustainable plan.
 
-Being overweight can worsen asthma symptoms, and the excess pounds put you at higher risk of other health problems.
+## Heartburn and reflux
 
-## Control heartburn and GERD
-
-It's possible that the acid reflux causing your heartburn may also be damaging your lungs and worsening asthma symptoms. Avoid foods, beverages or activities, including overeating, that seem to cause heartburn. If your heartburn is frequent or constant, discuss treatment options with your doctor. You may need treatment for gastroesophageal reflux disease (GERD) before your asthma symptoms improve.
+Asthma and gastroesophageal reflux disease (GERD) can occur together. Treat bothersome reflux according to your health care professional's advice, but do not assume that treating reflux will improve asthma. Avoid foods or activities only if they reliably cause your reflux symptoms. If heartburn is frequent or persistent, discuss it with a health care professional.
 
 # Athlete's foot
 
-Athlete's foot is a fungal infection that develops between your toes and sometimes on other parts of your foot. Mold-like fungi called dermatophytes cause athlete's foot. These fungi live on the outer layer of your skin.
+Athlete's foot (tinea pedis) is a fungal infection that often develops between your toes and can affect the soles or sides of your feet. It is usually caused by dermatophytes, fungi that infect the outer layer of skin.
 
-Dermatophytes thrive in moist, closed environments created by thick, tight shoes that squeeze the toes together, creating warm areas between them. Damp socks and shoes and warm, humid conditions also favor the organisms' growth. Plastic shoes in particular provide a welcoming environment for fungal infection.
+Dermatophytes thrive in warm, moist conditions. Sweaty feet, damp socks, and shoes that trap heat and moisture can encourage their growth. Shoes that make your feet hot and sweaty, including some plastic or rubber shoes, may increase the risk.
 
 Athlete's foot usually causes itching, stinging and burning with redness, especially between your toes. Sometimes the sole and sides of the foot are affected, appearing thickened and leathery in texture. Sections of skin may become excessively dry and cracked.
 
-Although locker rooms and public showers are often blamed for spreading athlete's foot, the environment inside your shoes is probably more important. Athlete's foot becomes more common with age.
+Athlete's foot can spread through contact with infected skin or by walking barefoot on damp surfaces, such as floors in public showers and locker rooms. Warm, damp conditions inside shoes can also encourage infection.
 
 ## Medical help
 
-See a doctor if your symptoms last longer than four weeks or they worsen. Seek medical help sooner if you notice excessive redness, swelling, drainage or fever. In addition, if you have diabetes and suspect you have athlete's foot, see your doctor.
+Ask a health care professional for advice if an over-the-counter treatment does not help after about two weeks of use as directed, if symptoms persist after completing the product's recommended course, or if the rash worsens or spreads. Seek prompt medical care if your foot becomes hot, painful and red, or if you have pus, marked swelling or fever, since these may indicate a more serious infection. If you have diabetes or a weakened immune system, contact a health care professional early about a suspected foot infection.
 
 ## Home remedies
 
 To manage and prevent athlete's foot:
 
-- Treat your feet. Try over-the-counter antifungal creams (Lotrimin AF, Tinactin, others) or a drying powder two to three times a day until the rash disappears.
-- Keep your feet dry. This is particularly important for the areas between your toes. Go barefoot to let your feet air out as much as possible when you're home.
-- Wear well-ventilated shoes. Avoid shoes made of synthetic materials, especially ones that are tightly closed.
+- Treat the infection. Over-the-counter antifungal medicines are available as creams, sprays and powders. Choose an antifungal product (for example, one containing terbinafine or clotrimazole) and follow its package directions or a pharmacist's advice. Products have different schedules and treatment lengths. Complete the recommended course even if the rash starts to improve; a plain drying powder can help keep feet dry but does not replace antifungal medicine.
+- Keep your feet clean and dry. Wash them daily and carefully dry between your toes. At home, let your feet air out when it is safe and comfortable to do so.
+- Wear well-ventilated shoes that do not make your feet hot and sweaty.
 - Alternate shoes. Don't wear the same shoes every day, and don't store them in plastic. Dry shoes immediately if they become wet.
-- Wear waterproof sandals or shoes. Do this around public pools and showers and in locker rooms where infection can spread.
-- Don't borrow shoes. Borrowing risks spreading a fungal infection.
-- Wear good socks. Buy socks that are made of natural material, such as cotton or wool, or a synthetic fiber designed to draw moisture away from your feet. If your feet sweat a lot, change socks twice a day.
+- Wear sandals or shower shoes around public pools, showers and locker rooms. Avoid walking barefoot on damp communal floors.
+- Don't share shoes, socks or towels. Use a separate towel for your feet and wash it regularly.
+- Wear clean socks made of a fabric that dries quickly or wicks moisture away. Change socks daily and sooner if they become damp.
 
 # Back pain
 
