@@ -58,11 +58,11 @@ To prevent or reduce airplane ear:
 
 # Allergies
 
-An allergy is an overreaction by your immune system to an otherwise harmless substance, such as pollen or pet dander.
+An allergy occurs when the immune system reacts to a substance that is usually harmless to most people, such as pollen or pet allergens.
 
-Contact with this substance - called an allergen - triggers the production of antibodies to fight the invader. The antibodies, in turn, cause immune cells in the lining of your eyes and airways to release inflammatory substances, including histamine.
+In many common allergies, the immune system makes antibodies to the substance, called an allergen. On later exposure, immune cells can release inflammatory chemicals, including histamine. Allergic reactions can affect the nose, eyes, lungs, skin or other parts of the body.
 
-When these chemicals are released, they produce the familiar signs and symptoms of allergy: itchy, red and swollen eyes; stuffy nose; frequent sneezing; cough; and hives or bumps on the skin.
+Common symptoms include itchy, red and swollen eyes; a stuffy nose; frequent sneezing; cough; and hives or bumps on the skin.
 
 Many people mistake allergies for colds, but signs and symptoms of these two conditions are different (see this table). A cold generally goes away in a few days, whereas an allergy often persists for a longer time.
 
@@ -73,8 +73,8 @@ Substances found outdoors and indoors can cause allergic reactions.
 The most common allergens are inhaled:
 
 - Pollen. Spring, summer and fall are the pollen-producing seasons in many climates, when you're more exposed to airborne particles from trees, grasses and weeds.
-- Dust mites. House dust harbors many allergens, including pollen and molds. But the main allergy trigger is the dust mite. Thousands of these microscopic insects are in a pinch of house dust. House dust can cause year-round allergy symptoms.
-- Pet dander. Dogs and especially cats are the most common animals to cause allergic reactions. The animal's dander (skin flakes), saliva, urine and sometimes hair are the main culprits.
+- Dust mites. Dust mites are microscopic organisms found in many homes. Proteins in their waste and body fragments can trigger allergy symptoms. Dust can contain many different allergens, so the relevant trigger varies from person to person. Indoor allergens can cause symptoms year-round.
+- Pet allergens. Cats and dogs commonly trigger allergies. The allergens are proteins found in dander (tiny skin flakes), saliva and urine. Fur can carry these allergens, but fur itself is not usually the cause.
 - Molds. Many people are sensitive to airborne mold spores. Outdoor molds produce spores mostly in the summer and early fall in northern climates and year-round in subtropical and tropical climates. Indoor molds shed spores all year long. People also may develop allergies to certain foods, insect stings, medications and latex, or other things you touch.
 
 ## An allergy versus a cold
@@ -83,21 +83,23 @@ If you tend to get 'colds' that develop suddenly and occur at about the same tim
 
 Although colds and seasonal allergies may share some of the same symptoms, they are very different conditions. Common colds are caused by viruses, while seasonal allergies are immune system responses that are triggered by exposure to an allergen.
 
-Treating colds may include rest, pain relievers and over-thecounter cold remedies, such as decongestants. Treating allergies may include taking over-the-counter or prescription antihistamines, nasal steroid sprays, and decongestants, and avoiding or reducing exposure to the allergens where possible.
+Treatment depends on the cause and symptoms. For allergies, reducing exposure to known triggers may help. Medicines can include antihistamines or nasal corticosteroid sprays. Nasal corticosteroid sprays are often preferred for persistent allergic rhinitis. Decongestants may help some people briefly, but medicated nasal decongestant sprays should not generally be used for more than 3 days in a row because congestion can worsen. Ask a health care professional or pharmacist which medicine is appropriate, especially for children, pregnancy, chronic conditions or other medicines.
 
 ## Is it a cold or an allergy?
 
 | Symptom                 | Cold      | Allergy   |
 |-------------------------|-----------|-----------|
 | Cough                   | Usually   | Sometimes |
-| General aches and pains | Sometimes | Never     |
+| General aches and pains | Sometimes | Uncommon   |
 | Fatigue                 | Sometimes | Sometimes |
 | Itchy eyes              | Rarely    | Usually   |
 | Sneezing                | Usually   | Usually   |
 | Sore throat             | Usually   | Sometimes |
 | Runny nose              | Usually   | Usually   |
 | Stuffy nose             | Usually   | Usually   |
-| Fever                   | Rarely    | Never     |
+| Fever                   | Rarely    | Uncommon  |
+
+This comparison is only a general guide. Symptoms can overlap, and a fever or unusual symptoms may have another cause.
 
 • • • • •
 
@@ -105,14 +107,14 @@ Treating colds may include rest, pain relievers and over-thecounter cold remedie
 
 Signs and symptoms generally include a stuffy or runny nose, frequent sneezing, and itchy eyes, nose, throat or mouth. Hay fever may also be accompanied by a cough. Seasonal hay fever triggers include:
 
-- Tree pollen, common in spring
-- Grass pollen, common in the late spring and summer
-- Weed pollen, most common in the fall
+- Tree pollen, often common in spring, depending on location
+- Grass pollen, often common in late spring and summer, depending on location
+- Weed pollen, often common in late summer and fall, depending on location
 - Spores from fungi and molds, which can be worse during warm-weather months
 
 ## Medical help
 
-See your doctor if you find your signs and symptoms aren't easily controlled by these steps. A number of prescription medications are available that can lessen or prevent your concerns.
+Talk with a health care professional if symptoms are persistent, troublesome, affect sleep or daily activities, or are not controlled with appropriate nonprescription treatment. They can help confirm the cause and discuss other treatment options, including prescription medicines or allergy testing. Seek urgent help for wheezing or difficulty breathing. A severe allergic reaction (anaphylaxis) can cause trouble breathing, throat or tongue swelling, faintness, or rapidly developing symptoms affecting more than one part of the body. If this happens, use prescribed epinephrine promptly and call your local emergency number. Antihistamines are not a substitute for epinephrine in anaphylaxis.
 
 ## Home remedies
 
@@ -120,85 +122,75 @@ The best approach for managing allergies is to know and avoid your allergy trigg
 
 ## Pollen
 
-- Rinse out your sinuses. Sinus congestion and hay fever symptoms often improve with nasal lavage - rinsing out the sinuses with a saline solution. You can use a neti pot, a specially designed bulb syringe or nasal bottle irrigation to flush out thickened mucus and irritants from your nose. See this discussion.
+- Consider saline nasal rinsing. It may help clear mucus and some allergens. Use only distilled or sterile water, or tap water that has been boiled and cooled. Never use unboiled tap water. Clean the rinse device according to its instructions.
 - Don't hang laundry outside. Pollen can stick to the laundry. Also shower and change clothes upon entering your home after outdoor exposure.
 - Close windows and doors during pollen season. Use an air conditioner with a good filter.
-- Use an allergy-grade filter. Look for a high-efficiency particulate air (HEPA) filter for your ventilation and heating system. Change filters monthly.
+- Consider a portable HEPA air cleaner in rooms where you spend a lot of time. For a central heating or cooling system, use only a filter compatible with the system and replace it as directed by the manufacturer.
 - Wear a pollen mask. Use it outdoors for yardwork, or when you're around known triggers.
 
 ## Dust or mold
 
-- Limit your exposure. To prevent dust from building up, clean your home at least once a week. Wear a mask while cleaning, or have someone else clean for you.
+- Reduce dust-mite exposure in the bedroom. Use zippered allergen-proof covers on the mattress and pillows, and wash bedding weekly in hot water if the fabric-care instructions allow. Reduce dust with a damp cloth and vacuum regularly. If cleaning worsens your symptoms, wear a well-fitting mask or ask someone else to clean.
+- Reduce mold growth. Fix leaks and other sources of dampness, use kitchen and bathroom exhaust fans, and keep indoor humidity at or below 50 percent when possible. Clean visible mold safely and address the moisture problem that caused it.
 
 ## Pets
 
-- Encase mattresses and pillows. Place them in dustproof or allergen-blocking covers. Wash your bedding and pillowcases in hot water on a weekly basis.
-- Redecorate your house. Consider replacing upholstered furniture with leather or vinyl, and carpeting with wood, vinyl or tile (particularly in the bedroom).
-- Maintain indoor humidity between 30 and 50 percent. Use kitchen and bathroom exhaust fans and a dehumidifier in the basement.
-- Clean humidifiers and dehumidifiers often. Thorough cleaning helps prevent mold and bacterial growth in the appliances.
-- Change furnace filters monthly. Also consider installing a high-efficiency particulate air (HEPA) filter in your heating system.
-- Be selective about your pets. Avoid pets with fur or feathers, or look into hypoallergenic breeds.
-- Keep pets out of the bedroom. If you choose to keep a furry pet, keep it out of the bedroom and in an area of the home that's easily cleaned.
-- Bathe pets weekly. Using wipes that are specially designed to reduce dander also may help.
+- If you are allergic to a pet, reducing exposure is the most effective approach. No cat or dog breed is reliably hypoallergenic. If a pet remains in the home, keep it out of the bedroom, clean surfaces regularly and consider a portable HEPA air cleaner. These steps may reduce allergen levels but may not prevent symptoms.
+- Regular bathing may temporarily reduce allergens from some pets. Ask your veterinarian about a safe bathing routine for your animal.
 
 # Arthritis
 
-Arthritis is one of the most common medical conditions in the United States. There are more than 100 different types of arthritis, which have varying causes, signs and symptoms, and treatments. The most common types of arthritis are osteoarthritis and rheumatoid arthritis.
+Arthritis is a general term for more than 100 conditions that affect the joints and nearby tissues. Osteoarthritis and rheumatoid arthritis are two common types, but their causes and treatments differ. A health care professional can help identify the type and recommend appropriate care.
 
 ## Osteoarthritis
 
-Osteoarthritis is often associated with wear and tear on one or more of your joints, causing the cartilage to degenerate in your spine, hands, hips or knees. Obesity, aging, injury or genetics can increase your risk. Osteoarthritis is most often seen in people older than age 50. The signs and symptoms include:
-
-- Pain in a joint after use
-- Swelling and loss of flexibility in a joint
-- Bony lumps at finger joints
-- Aching
-
-While the disease doesn't go away, the pain and other signs and symptoms may come and go.
+Osteoarthritis (OA) is a joint disease involving changes to cartilage, bone and other joint tissues. It commonly affects the knees, hips, hands and spine. Risk factors include aging, prior joint injury, excess body weight and family history. OA is more common with age but can occur in younger adults as well. Symptoms may include pain with activity, brief stiffness after rest, swelling, reduced movement and bony enlargement of finger joints. Symptoms can vary over time.
 
 ## Rheumatoid arthritis
 
-Rheumatoid arthritis is a form of inflammatory arthritis. It most often develops in middle age, but can occur in any age group. The cause is unknown, but it's an autoimmune disease, meaning that your immune system triggers inflammation in the lining of your joints and in other areas. Signs and symptoms of rheumatoid arthritis include:
-
-- Swelling in one or more joints
-- Prolonged early-morning stiffness
-- Recurring pain or tenderness in any joint
-- Inability to move a joint normally
-- Obvious redness and warmth in a joint
+Rheumatoid arthritis (RA) is an autoimmune inflammatory disease. The immune system attacks the lining of joints and can affect other parts of the body. RA can begin at any age. It often causes pain, swelling and prolonged morning stiffness in several joints, commonly in a similar pattern on both sides of the body. Fatigue and other symptoms outside the joints can also occur.
 
 ## Medical help
 
-If you have swelling or stiffness in your joints that lasts for more than two weeks, make an appointment with your doctor.
+Arrange a medical evaluation for persistent or recurring joint pain, swelling or stiffness, especially prolonged morning stiffness. Early diagnosis and treatment of RA can help prevent joint damage. RA usually requires disease-modifying medication; self-care measures do not replace medical treatment.
 
-## Home remedies
+Seek urgent medical care for a suddenly very painful, red or hot swollen joint, particularly if you also have a fever or feel ill. A joint infection can damage the joint quickly and needs prompt treatment.
 
-Treatments for arthritis include:
+## Self-care
 
-## Rest
+Self-care can help manage symptoms and support mobility, but the right plan depends on the type of arthritis. Follow the treatment plan from your health care professional.
 
-If you're experiencing pain or inflammation in a joint, rest it for 12 to 24 hours. Do activities that don't require you to use the joint repetitively. Try taking a 10-minute break every hour.
+## Balance activity and rest
+
+During a flare, reduce activities that increase joint pain and take short rest breaks. Gentle movement and regular changes of position can help prevent stiffness. Avoid keeping a joint completely still for long periods unless a health care professional advises it.
 
 ## Exercise
 
-Exercise is probably the one therapy that will do the most good for managing arthritis. Different types of exercise can achieve different goals. For better flexibility, try gentle stretching. Brisk walking, bicycling, swimming and dancing are good examples of aerobic exercise that puts low to moderate amounts of stress on your joints.
-
-Don't continue any exercise beyond the point that's painful without the advice of your doctor.
+Regular exercise can reduce pain and stiffness and improve strength, flexibility and function, especially for osteoarthritis. Start slowly and build up over time. Walking, cycling, water exercise, gentle stretching and strengthening are options. Choose activities that suit your joints and fitness level. If pain becomes sharp or keeps worsening, stop or modify the activity and ask a health care professional or physical therapist for guidance. Mild, temporary discomfort does not always mean that exercise is causing harm.
 
 ## Heat and cold
 
-Both heat and cold can relieve joint pain. Heat also relieves stiffness, and cold can relieve muscle spasms. Apply heat for 20 minutes several times a day using a heating pad, hot water bottle or warm bath. Cool joint pain with cold treatments, such as with ice packs. You can use cold treatments several times a day, but don't use them if you have poor circulation or numbness.
+Warm packs or a warm bath may ease stiffness; a wrapped cold pack may help pain or swelling. Protect your skin with a cloth barrier, use each for short periods, and check your skin during treatment. Do not apply heat or cold to areas with numbness or poor circulation unless a health care professional says it is safe. Do not fall asleep on a heating pad. Do not apply heat over a topical pain medicine unless its label says it is safe.
 
-Many people with rheumatoid arthritis find relief by soaking their joints in warm water for four minutes and then in cool water for a minute. Repeat the cycle for a half-hour, ending with a warmwater soak. Lose weight Being overweight or obese increases the stress on weightbearing joints, such as your knees and hips. Managing even a small amount of weight loss can relieve some pressure and reduce pain. Relaxation Relaxation techniques such as hypnosis, visualization, deep breathing, muscle relaxation and others may help decrease joint pain. Tai chi and yoga These movement therapies involve gentle stretches combined with deep breathing. Several small studies have found they may help relieve osteoarthritic pain. Avoid any movements that cause pain. Glucosamine and chondroitin Glucosamine and chondroitin are natural compounds found in
+## Weight management
 
-cartilage. Supplements of both compounds are used to treat osteoarthritis, and individuals with severe symptoms seem to benefit the most. Although long-term effectiveness requires further study, glucosamine and chondroitin may help and appear to be safe, so it may not hurt to give them a try.
+If you have overweight or obesity and OA in a weight-bearing joint such as the knee or hip, gradual weight loss may reduce pain and improve movement. A health care professional can help you choose a safe, sustainable plan.
 
-## Rub it in
+## Relaxation and mind-body practices
 
-Topical painkillers come as gels, creams, lotions or patches that are applied directly to the skin over your aching joints. Three types that you can purchase without a prescription include:
+Relaxation practices, tai chi or yoga may help some people manage pain, stress or function. They do not treat the underlying inflammation of RA. Choose gentle movements and adapt or stop poses that worsen symptoms.
 
-- Hot or cold rubs. Doctors call these products counterirritants because they contain ingredients that irritate your skin. Ingredients such as menthol, oil of wintergreen or eucalyptus oil produce a sensation of hot or cold that distracts you from your arthritis pain, giving you temporary pain relief. Examples include Biofreeze, Flexall and Icy Hot.
-- Aspirin-like pain rubs. Topical analgesics contain salicylates, the same ingredients that give aspirin its painrelieving quality. In addition, these products may reduce joint inflammation as they're absorbed into the skin. Examples include Bengay, Aspercreme, Mobisyl and Sportscreme.
-- Chili pepper seed rubs. The seeds contain a compound called capsaicin, which causes the burning sensation. Creams made with capsaicin are most effective for arthritis pain in joints close to the skin surface, such as your fingers, knees and elbows. Examples include Capzasin and Zostrix.
+## Glucosamine and chondroitin
+
+Evidence for glucosamine and chondroitin supplements is inconsistent, and recommendations differ by joint and product. The American College of Rheumatology recommends against glucosamine for hip or knee OA. These supplements can interact with warfarin, and glucosamine may affect blood sugar. Ask a health care professional before using them, especially if you take prescription medicines or have diabetes.
+
+## Topical treatments
+
+Topical medicines may provide short-term relief for some joint pain. For knee OA, a topical nonsteroidal anti-inflammatory drug (NSAID), such as diclofenac, may be an option; topical NSAIDs may also be considered for some hand OA. They are not suitable for everyone and can still have side effects or interact with other medicines. Ask a pharmacist or health care professional whether one is appropriate for you, and follow the product label. Do not apply it to broken skin or use it with a heating pad or tight bandage.
+
+Menthol or camphor products may give temporary relief by creating a cooling or warming sensation. Topical salicylate products have limited evidence for arthritis pain; check with a health care professional before using them if you take blood thinners or have had a reaction to aspirin or other salicylates.
+
+Capsaicin, the substance that makes chili peppers hot, may help some people with knee OA. It can cause burning or skin irritation. Use it only as directed, do not apply it to broken or irritated skin, keep it away from the eyes, and wash your hands after applying it. Do not use a heating pad on treated skin.
 
 
 # Asthma
