@@ -1406,40 +1406,40 @@ To treat or prevent diaper rash:
 
 # Diarrhea
 
-Diarrhea is loose, watery stools, often accompanied by abdominal cramps. You also may notice abdominal pain and other flu-like signs and symptoms, such as low-grade fever, achy or cramping muscles, and headache.
+Diarrhea usually means passing loose, watery stools three or more times in a day, or more often than is usual for you. In young babies, stools are normally loose; a sudden increase in watery stools may signal diarrhea. Cramps, nausea, vomiting, or fever may also occur.
 
-Diarrhea may be acute or chronic. Acute diarrhea is something that nearly everyone experiences at some time, and it usually clears up within days. The most common cause of acute diarrhea is a viral infection of the digestive tract. Bacteria and parasites also can cause diarrhea, sometimes with bloody stools and high fever. Infection-induced diarrhea can be extremely contagious. Nausea and vomiting may precede it. Diarrhea also can be a side effect of many medications, particularly antibiotics.
+Acute diarrhea often lasts a few days and usually clears up within a week. Viruses are a common cause; bacteria and parasites can also cause it. Some infections spread easily, depending on the cause. Diarrhea can also be a side effect of medicines, including antibiotics, or be related to food intolerance or another health condition. Wash hands with soap and water after using the toilet or changing diapers and before preparing food to reduce the spread of infection.
 
-Chronic diarrhea generally lasts longer than four weeks and may signal a serious underlying medical problem such as chronic infection, inflammatory bowel disease, irritable bowel syndrome (IBS), microscopic colitis or certain kinds of cancer.
+Chronic diarrhea lasts four weeks or longer and has many possible causes, including medication effects, food intolerance, irritable bowel syndrome with diarrhea (IBS-D), inflammatory bowel disease, and microscopic colitis. Ongoing diarrhea should be assessed by a health care professional.
 
-Diarrhea also can be a sign of lactose intolerance or from the use of products made with artificial sweeteners, such as sorbitol and mannitol. In these cases, the diarrhea usually improves with a change in diet.
+Lactose intolerance and sugar alcohols, such as sorbitol or mannitol, can cause or worsen diarrhea in some people. Triggers vary, so avoid restricting foods unless they reliably worsen your symptoms or a health care professional recommends a change.
 
 ## Medical help
 
-Contact your doctor if diarrhea persists for more than a week, or if you become dehydrated or see traces of blood in your stool or in the toilet bowl. Also seek medical attention if you have severe abdominal or rectal pain, a temperature of more than 101 F, or signs of dehydration despite drinking fluids. Your doctor may prescribe antibiotics for diarrhea caused by some bacteria and parasites. However, not all bacterial diarrhea requires treatment with antibiotics, and antibiotics don't help viral diarrhea.
+Adults should contact a health care professional if diarrhea lasts more than 2 days, there are six or more loose stools in a day, or symptoms include blood, pus or black stools, high fever, frequent vomiting, severe abdominal or rectal pain, or dehydration (such as very little or dark urine, dizziness, or a very dry mouth). Seek urgent care for confusion, fainting, or inability to keep fluids down. Contact a professional sooner if you are pregnant, over 65, taking antibiotics, have a weakened immune system, or have a significant health condition. Contact a health care professional if a child has diarrhea for more than 24 hours, and sooner for an infant or if the child seems unwell; see the infant guidance below. A clinician may prescribe antibiotics or antiparasitic medicines for selected infections, but these do not treat viral diarrhea and are not needed for every bacterial infection.
 
 ## Home remedies
 
-Diarrhea caused by infections typically clears on its own without medications. Over-the-counter anti-diarrheal products, such as Imodium A-D, Pepto-Bismol and Kaopectate, may slow bowel movements, but they won't speed recovery. Focus your attention on preventing dehydration and easing the symptoms of diarrhea as you recover:
+Many cases of acute diarrhea improve without medicine. The main goal is to replace fluids and salts lost in stool and to eat as you are able:
 
-- Drink plenty of clear liquids, including water, clear sodas (caffeine-free), broths and weak tea.
-- Add semisolid and low-fiber foods gradually as your bowel movements return to normal. Try soda crackers, toast, eggs, rice or chicken.
-- Avoid eating dairy products, fatty foods or highly seasoned foods for a few days.
-- Avoid caffeine, alcohol and nicotine.
+- Take frequent small sips of fluids. Water and broth may be enough for mild illness. An oral rehydration solution (ORS) replaces water and salts and may be useful with larger fluid losses or dehydration risk; prepare it exactly as directed. Do not rely on soda, very sweet drinks, or juice to rehydrate, especially for children.
+- When your appetite returns, resume your usual nutritious diet as tolerated. Fasting or a very restricted diet is usually unnecessary. Children should continue their usual age-appropriate foods.
+- Alcohol, caffeine, very sugary drinks, sugar alcohols, and greasy foods can worsen symptoms for some people. Some people temporarily have trouble digesting lactose after diarrhea; limit dairy only if it makes symptoms worse. Infants should continue breast milk or usual formula.
+- Some adults may use an over-the-counter medicine such as loperamide or bismuth subsalicylate for short-term symptom relief, following the label. Do not use these medicines if you have fever or bloody stools, and do not give them to a child unless a health care professional advises it. Ask a pharmacist or clinician if you are pregnant, take other medicines, or have a health condition.
 
 ## Probiotics
 
-Probiotics can help maintain a proper microorganic balance in your intestinal tract. Food sources of probiotics include yogurt, miso, tempeh, and some juices and soy drinks. Probiotic supplements may help manage diarrhea, especially after treatment with antibiotics.
+Evidence that probiotics prevent or treat diarrhea is limited and varies by product and cause; they are not a proven routine treatment. Foods with live cultures may be eaten if tolerated, but they do not replace fluid and salt replacement. Ask a health care professional before using a probiotic supplement, especially for an infant or someone with a weak immune system.
 
 ## Diarrhea in infants
 
-Diarrhea in infants should be closely monitored. Contact your doctor if diarrhea persists for more than 12 hours and if your child:
+Infants can become dehydrated quickly, and their normal stools may be loose. Contact your baby's health care professional promptly if the baby is younger than 3 months, or if an older infant has diarrhea with a fever, blood in the stool, repeated vomiting, poor feeding, or any signs of dehydration, including:
 
-- Hasn't had a wet diaper in eight hours
-- Has a temperature of more than 102 F
-- Has bloody stools
-- Has a dry mouth or cries without tears
-- Is unusually sleepy, drowsy or unresponsive
+- Noticeably fewer wet diapers or no urine for 8 hours
+- Dry mouth, no tears when crying, or sunken eyes or soft spot
+- Unusual sleepiness, irritability, or difficulty waking
+
+A rectal temperature of 100.4 F (38 C) or higher in a baby younger than 3 months needs urgent medical assessment. Continue breastfeeding or the baby's usual formula. Use an oral rehydration solution for an infant only on the advice of a health care professional; do not dilute formula or substitute soda, juice, or sports drinks.
 
 # Dizziness
 
