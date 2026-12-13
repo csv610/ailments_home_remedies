@@ -758,32 +758,32 @@ Most minor canker sores heal on their own. These steps may ease pain while a sor
 
 # Carpal tunnel syndrome
 
-The carpal tunnel is a narrow passageway through your bony wrist that protects the primary nerves and tendons to your hand. When tissues in the passage become swollen or inflamed, they put pressure on a nerve that affects the sensation of your thumb and index, middle and ring fingers and the movement of your thumb. Too much pressure may cause carpal tunnel syndrome. If left untreated, permanent nerve and muscle damage can occur.
+The carpal tunnel is a narrow passageway on the palm side of your wrist, formed by wrist bones and a strong band of tissue. It contains the median nerve and tendons that bend your fingers. Pressure on the median nerve can cause carpal tunnel syndrome. The median nerve provides sensation to the thumb, index and middle fingers, and the thumb-side half of the ring finger. It also helps control some thumb movements. Without treatment, lasting nerve and muscle damage can occur.
 
-Risk factors for carpal tunnel syndrome include various occupations, activities and hobbies that involve awkward wrist positions, pressure on the palm of the hand, and repetitive lifting or grasping actions. Pregnancy, obesity and conditions such as diabetes, thyroid disease and arthritis also are risk factors.
+Carpal tunnel syndrome often has no single cause. Factors linked with increased risk include pregnancy and fluid retention, obesity, diabetes, thyroid conditions, inflammatory arthritis and wrist injuries. Repeated wrist bending, forceful gripping or vibrating tools may contribute to symptoms, but workplace activities have not been proved to directly cause carpal tunnel syndrome.
 
 Signs and symptoms of the condition include:
 
-- Tingling or numbness in your thumb and index and middle fingers (but not your little finger). This sensation may occur at night, waking you up. It may also occur while you're driving or holding a phone or newspaper.
-- Pain radiating or extending from your wrist up your arm to your shoulder or down into your palm or fingers, especially after forceful or repetitive use.
-- Sense of weakness in your hands and a tendency to drop objects.
+- Tingling or numbness in your thumb, index and middle fingers, and the thumb-side half of your ring finger (usually not your little finger). This sensation may occur at night, waking you up. It may also occur while you're driving or holding a phone or book.
+- Pain or aching in your hand, fingers or arm. Symptoms may extend from your wrist up your arm.
+- Weakness or clumsiness in your hand, including trouble pinching with your thumb or a tendency to drop objects.
 
 ## Medical help
 
-If the symptoms continue for more than a couple of weeks, see your doctor. Splints, therapy, injection or prescription medications may be recommended. Occasionally, surgery is necessary.
+See a healthcare professional if symptoms affect your sleep or usual activities, get worse, or do not go away. Get assessed promptly for ongoing numbness or increasing weakness, since lasting nerve and muscle damage can occur. Treatment may include a wrist splint, hand therapy or a corticosteroid injection. Surgery may be considered for severe or progressive symptoms, or when other treatments do not help.
 
 ## Home remedies
 
 To relieve carpal tunnel symptoms:
 
-- Take frequent breaks. Every hour take a 5-minute break and gently stretch your wrists and hands.
+- Take frequent breaks to rest your hands, and reduce or change activities that bring on symptoms.
 - Vary your activities. Alternate tasks involving your hands when possible.
-- Watch your form. Avoid bending your wrist all the way up or down.
+- Keep your wrist as straight as possible during activities. Avoid positions that bend it fully up or down.
 - Relax your grip. Avoid using a hard grip when driving your car, bicycling or writing. Oversized grips on pens, pencils and tools may allow a softer grasp.
-- Keep your hands warm. You're more likely to develop hand pain and stiffness if you work in a cold environment. If you can't control the temperature at work, put on fingerless gloves that keep your hands and wrists warm.
-- Use a wrist splint at night. A wrist splint may help ease pain or numbness in your wrists and hands. The splint should be snug but not tight.
-- Use nonprescription pain relievers. Nonsteroidal antiinflammatory drugs (NSAIDs), such as ibuprofen (Advil, Motrin IB, others), can help relieve both pain and swelling.
-- Try yoga and other relaxation techniques. Yoga postures designed for strengthening, stretching and balancing joints in the upper body, as well as the upper body itself, may help reduce pain and improve the grip strength of people with carpal tunnel syndrome.
+- Use a cold pack wrapped in a cloth for short periods if it eases discomfort.
+- Use a wrist splint at night. A splint that holds your wrist straight or near neutral may ease nighttime tingling and numbness. It should be snug but not tight.
+- Nonprescription pain relievers, such as acetaminophen or ibuprofen, may ease pain for a short time. They do not treat the nerve compression or improve carpal tunnel syndrome itself. Follow the label directions and ask a healthcare professional or pharmacist if you are unsure whether a medicine is safe for you.
+- Hand exercises may help some people, but evidence is limited. Ask a healthcare professional or hand therapist whether exercises are appropriate for you.
 
 # Chronic pain
 
