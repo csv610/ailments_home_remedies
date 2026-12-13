@@ -2497,500 +2497,151 @@ Acetaminophen or ibuprofen may help pain or fever when used according to the lab
 
 # Sprains
 
-Strictly speaking, a sprain occurs whenever you overextend or tear one of your ligaments. Ligaments are the tough, elastic-like bands that connect bone to bone and hold your joints in place. Joint movement that is excessive or beyond normal range - perhaps a violent twist - can tear a ligament partially or completely.
-
-Sprains occur most often in your ankles, knees or the arches of your feet. True sprains are painful and cause rapid swelling. Generally, the greater the pain, the more severe the injury. The severity of a sprain can be:
-
-- Mild. A ligament is stretched excessively or tears slightly. The area is tender and somewhat painful, especially with movement. There's not a lot of swelling. You can put weight on the joint.
-- Moderate. Some fibers are torn but the ligament doesn't rupture completely. The joint is tender, painful and difficult to move. The area may be swollen and discolored from bleeding.
-- Severe. One or more ligaments tear completely. The area is painful, very swollen and discolored. You're unable to move the joint normally or put any weight on it. The injury may be difficult to distinguish from a fracture or dislocation, both of which require medical care. You may need a cast to hold the joint motionless, or surgery, if the tears cause joint instability.
-
-## Preventing sports injuries
-
-To reduce your risk of sprains, strains and other ligament and muscle injuries:
-
-- Warm up. Loosen and stretch your muscles at the start of exercise, and gradually increase your level of activity over five to 10 minutes. If you're prone to muscle pain, apply heat before you exercise.
-- Cool down. After exercising, ease up gradually with muscle stretches. This may help reduce muscle injury and stiffness.
-- Begin gradually. If you're trying out a new sport, increase your level of exertion in stages over several weeks.
-- Do cross-training. Combining two or more types of physical activity helps avoid injuries from repetitive stress. You can try multiple activities in the same workout or alternate activities from one day to the next.
-- Don't overdo it. Stop an activity immediately if you experience chest pain, an irregular heartbeat, dizziness or faintness, pain in an arm or jaw, severe shortness of breath, excessive fatigue, severe joint or muscle pain, or joint swelling.
+A sprain is a stretch or tear of a ligament, the tissue that connects bones at a joint. Sprains commonly affect the ankle, knee or wrist and can cause pain, swelling, bruising and difficulty moving or bearing weight. A fracture or dislocation can feel similar, so severe injuries need assessment.
 
 ## Medical help
 
-Seek medical care immediately if:
-
-- You hear a popping sound when the injury occurs and you can't use the joint. If possible, apply cold immediately.
-- You have a fever and the area is red and hot.
-- You have a severe sprain, as described above. Delayed treatment may cause long-term joint instability or chronic pain.
-
-See your doctor if you're unable to bear weight on the joint after two to three days of self-care or if you don't experience much improvement after about a week.
+Seek urgent medical care if you cannot use the joint or bear weight, the joint looks deformed or unstable, there is numbness, severe swelling, pain directly over a bone, or the injury is severe. Get urgent help for a hot, red joint with fever or spreading color changes. Arrange assessment if pain is not improving after a few days or movement remains limited.
 
 ## Home remedies
 
-To treat a sprain:
+For a mild recent sprain, protect the joint and pause activities that cause pain. Apply a cold pack wrapped in cloth for 15 to 20 minutes at a time during the first day or two. A comfortable elastic wrap and elevation may help limit swelling; loosen the wrap if it causes numbness, tingling, color change or increased pain. Avoid prolonged complete rest. As pain and swelling improve, begin gentle movement and gradually return to activity. Do not return to sport until strength, movement and balance have recovered; rehabilitation exercises or a brace may be useful after some sprains.
 
-- Follow the instructions for P.R.I.C.E. provided on this page.
-- Use over-the-counter pain medications, if needed. Don't exceed the recommended dose unless your doctor advises it.
-- After 48 hours, if the swelling is gone, apply gentle heat to the area. Heat can improve blood flow and speed healing.
-- Gradually test the injured joint and, if possible, try to use the joint after two days have passed. Mild to moderate sprains usually improve significantly in about one week, although full healing may take up to six weeks.
-- Avoid activities that continue to put stress on your injured joint. Repeated minor sprains further weaken the joint.
-- Apply cold to sore areas after a workout, even if you're not injured, to prevent inflammation and swelling.
+A nonprescription pain reliever may help if it is safe for you. Follow the label and ask a clinician or pharmacist if you have medical conditions, take other medicines or are pregnant. Do not apply ice directly to skin.
 
 ## P.R.I.C.E.
 
-You'll see the term P.R.I.C.E. mentioned frequently in this book. P.R.I.C.E. is common practice for treating sprained ligaments, muscle strains and joint injuries. The letters stand for Protection, Rest, Ice, Compress and Elevate - actions you take in a sequence to promote healing and help prevent further tissue damage.
+P.R.I.C.E. stands for protection, relative rest, ice, compression and elevation. It is a short-term first-aid approach, not a diagnosis or a substitute for medical assessment. Protect the joint from further injury, use cold packs only for limited periods with a cloth barrier, wrap snugly but not tightly, and raise the area when practical. Resume comfortable movement as the injury allows.
 
-- P: Protect the area to prevent further injury. You may need to limit or avoid weight-bearing activity or immobilize the area with a splint or brace.
-- R: Rest the area to promote tissue healing. Avoid activities that cause more pain, swelling or discomfort.
-- I: Ice the area immediately, even if you seek medical help. Apply an ice pack or immerse the injury in an icy slush bath for 15 minutes. Repeat every two to three hours during waking hours for the first two to three days. Cold reduces swelling and inflammation and may also slow bleeding if a muscle or ligament tear has occurred.
-- C: Compress the area with an elastic bandage until the swelling stops. Don't wrap it tightly or you may hinder circulation. Begin wrapping at the end farthest from your heart. Loosen the wrap if pain increases, if the area becomes numb or if there is swelling below the wrapped area.
-- E: Elevate the injured area above the level of your heart, especially at night. For example, you can prop up an injured ankle on pillows. Gravity helps reduce swelling by draining away excess blood and fluid.
+# Stomach Flu
 
-# Stomach flu
-
-What people commonly refer to as stomach flu is also known as viral gastroenteritis. This isn't the same thing as influenza. Real flu (influenza) attacks your respiratory system - your nose, throat and lungs. Viral gastroenteritis is an intestinal infection.
-
-## Signs and symptoms
-
-Viral gastroenteritis may appear within one to three days after you're infected. Signs and symptoms range from mild to severe, and usually last just a day or two but occasionally persist as long as 10 days. Signs and symptoms typically include:
-
-- Watery, usually nonbloody diarrhea (bloody diarrhea may indicate a different infection)
-- Abdominal cramps and pain
-- Nausea, vomiting or both
-- Occasional muscle ache or headache
-- Low-grade fever
-
-Dehydration - a severe loss of water and essential salts and minerals is a serious complication of stomach flu. For infants, older adults and people with compromised immune systems, stomach flu can be deadly.
-
-## Common causes
-
-The ailment is spread through contact with an infected person or from eating or drinking contaminated food or water. In many cases, transmission follows the fecal-oral route - that is, someone with a virus handles food you eat without washing his or her hands after using the bathroom. Different viruses can cause gastroenteritis, including the two most common culprits:
-
-## Rotavirus
-
-This virus is the most common cause of infectious diarrhea in children. Children usually are infected when they put fingers or objects contaminated with the virus into their mouths. Infected adults usually don't develop signs and symptoms, but can still spread the illness.
-
-A rotaviral vaccine that's effective in preventing severe symptoms of gastroenteritis is available. Talk to your doctor about whether it's advisable to
-
-## Signs of dehydration
-
-A serious complication of stomach flu is dehydration. Signs and symptoms include:
-
-- Excessive thirst
-- Dry mouth
-- Deep yellow urine or little or no urine
-- Severe weakness, dizziness, lightheadedness or confusion
-
-immunize your child.
-
-## Noroviruses
-
-There are several different strains of norovirus, all of which cause similar signs and symptoms. In addition to diarrhea, nausea and vomiting, you may experience muscle ache, a headache, fatigue and a low-grade fever.
-
-A norovirus infection may sweep through families, communities or large groups traveling, for example, on cruise ships. Most often, you pick up the infection from contaminated food or water, but person-to-person transmission also is possible.
-
-After exposure to the virus, you're likely to feel sick within 18 to 72 hours. Most people feel better in a day or two, but you're still contagious for at least three days - and up to two weeks - after recovery.
+"Stomach flu" usually refers to viral gastroenteritis, an intestinal illness that is different from influenza. It can cause watery diarrhea, abdominal cramps, nausea, vomiting and sometimes fever. Viruses such as norovirus and rotavirus spread through contaminated food or water, unwashed hands and contact with an infected person or contaminated surfaces. Other infections and conditions can cause similar symptoms.
 
 ## Medical help
 
-If you're an adult, call your doctor if:
-
-- You're not able to keep liquids down for 24 hours
-- You've been vomiting for more than two days
-- You're vomiting blood or have blood in your bowel movements
-- You're dehydrated
-- You have a fever above 104 F
-
-## Call your doctor if your child:
-
-- Has a fever of 102 F or higher that lasts longer than one day (ages 6 to 24 months) or longer than three days (ages 2 and older)
-- Seems lethargic or very irritable
-- Is in a lot of discomfort or pain
-- Has bloody diarrhea
-- Seems dehydrated - watch for signs of dehydration by comparing how much they drink and urinate with their normal habits. For infants and children wearing diapers, a good guideline is a minimum of three wet diapers in a 24hour period.
-
-If you have an infant, remember that spitting up may be an everyday occurrence for your baby, but vomiting is not. Babies vomit for a variety of reasons, many of which may require medical attention.
+Seek medical advice for blood or black stool, blood or green material in vomit, severe abdominal pain, confusion, high fever, worsening symptoms, or diarrhea lasting more than a few days. Seek prompt care if you cannot keep fluids down or have signs of dehydration, such as very little or dark urine, dry mouth, marked thirst, dizziness, unusual sleepiness or weakness. Babies, young children, older adults, pregnant people and people with weakened immune systems may need earlier care. In babies, watch for fewer wet diapers, no tears or unusual drowsiness.
 
 ## Home remedies
 
-Keep yourself comfortable and prevent dehydration while you recover with the following steps:
+Take frequent small sips of fluid. An oral rehydration solution can replace water and salts lost through diarrhea and vomiting; ask a pharmacist or clinician which product and amount are suitable for a child. Continue breastfeeding and usual-strength formula for infants unless a clinician advises otherwise. Resume a normal, age-appropriate diet as appetite returns; prolonged fasting or a strict bland diet is not needed. Avoid alcohol and drinks high in sugar if they worsen diarrhea. Do not give children antidiarrheal medicines unless a clinician recommends them.
 
-- Allow your stomach to settle. No eating for a few hours after vomiting or diarrhea.
-- Suck on ice chips or take small sips of water. Try to drink plenty of liquid every day, taking small, frequent sips. Also consider clear sodas, clear broths or noncaffeinated sports drinks.
-- Ease back into eating. Gradually begin eating bland, easyto-digest foods such as crackers, toast, gelatin, bananas, rice and chicken.
-- Avoid certain foods and beverages. These include dairy products, caffeine, alcohol, nicotine, and fatty or highly seasoned foods.
-- Get plenty of rest.
-- Be cautious with medications. Use medications such as ibuprofen (Advil, Motrin IB, others) sparingly, if at all. They can upset your stomach more. Also be cautious with acetaminophen (Tylenol, others), which can cause liver toxicity.
+Wash hands often with soap and water; hand sanitizer alone is less reliable against norovirus. Clean contaminated surfaces according to public-health or product instructions. Do not prepare food or care for others while sick, and wait at least 48 hours after vomiting and diarrhea stop before doing so. Routine rotavirus vaccination helps protect infants; follow the vaccination schedule where you live.
 
-## Treating children
+# Stress And Anxiety
 
-If your child has an intestinal infection, your most important goal is to replace lost fluids and salts.
-
-- Help your child rehydrate. Let your child's stomach settle for 15 to 20 minutes after any vomiting or diarrhea occurs, then offer small amounts of liquid. It's best to use oral rehydration solutions such as Pedialyte. In children with gastroenteritis, water isn't absorbed well and doesn't adequately replace lost electrolytes. Avoid giving apple juice - it can make diarrhea worse. If you're breastfeeding, let your baby nurse. If bottle-feeding, offer oral rehydration solution or regular formula.
-- Get back to a normal diet slowly. Gradually introduce bland, easy-to-digest foods, such as rice, crackers, gelatin and bananas.
-- Avoid certain foods. Dairy products and sugary foods, such as sodas and candy, can make diarrhea worse.
-- Make sure your child gets plenty of rest.
-- Be cautious with medications. Giving a child or teenager aspirin may cause Reye's syndrome, a rare but potentially fatal disease. Avoid giving your child over-the-counter antidiarrheal medications such as Imodium unless advised by your doctor. They can make it harder for your child's body to eliminate the virus.
-
-## Food poisoning culprits
-
-Many bacterial, viral or parasitic agents cause food poisoning, a common cause of stomach flu. This table shows some of the possible contaminants, when you might start to feel symptoms and common ways the organism spreads.
-
-| Contaminant                        | Onset of symptoms   | Foods affected and means of transmission                                                                                                                                         |
-|------------------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Campylobacter                      | 2 to 5 days         | Meat and poultry. Contamination occurs during processing if animal feces come in contact with the meat. Can also spread via unpasteurized milk and contaminated water.           |
-| Clostridium perfringens            | 8 to 16 hours       | Meats, stews and gravies. Commonly spread when serving dishes don't keep food hot enough or the food is chilled too slowly.                                                      |
-| Escherichia coli (E. coli) O157:H7 | 1 to 8 days         | Beef contaminated during slaughter. Spread mainly by undercooked ground beef. Other sources include unpasteurized milk and apple cider, alfalfa sprouts, and contaminated water. |
-| Giardia lamblia                    | 1 to 2 weeks        | Raw, ready-to-eat produce and contaminated water. Can be spread by an infected food handler.                                                                                     |
-| Hepatitis A                        | 28 days             | Raw, ready-to-eat produce and shellfish from contaminated water. Can be spread by an infected food handler.                                                                      |
-| Listeria                           | 9 to 48 hours       | Hot dogs, luncheon meats, unpasteurized milk and cheeses, and unwashed raw produce. Can be spread through contaminated soil and water.                                           |
-| Noroviruses (Norwalk-like viruses) | 12 to 48 hours      | Raw, ready-to-eat produce and shellfish from contaminated water. Can be spread by an infected food handler.                                                                      |
-| Rotavirus                          | 1 to 3 days         | Raw, ready-to-eat produce. Can be spread by an infected food handler.                                                                                                            |
-| Salmonella                         | 1 to 3 days         | Raw or contaminated meat, poultry, milk or egg yolks. Survives inadequate cooking. Can be spread by knives, cutting surfaces or an infected food handler.                        |
-| Shigella                           | 24 to 48 hours      | Raw, ready-to-eat produce. Can be spread by an infected food handler.                                                                                                            |
-| Staphylococcus aureus              | 1 to 6 hours        | Meats and prepared salads, cream sauces and cream-filled pastries. Can be spread by hand contact, coughing and sneezing.                                                         |
-
-| Vibrio vulnificus   | 1 to 7 days   | Raw oysters and raw or undercooked mussels, clams and whole scallops. Can be spread through contaminated seawater.   |
-|---------------------|---------------|----------------------------------------------------------------------------------------------------------------------|
-
-Limit your risk of illness from these contaminants by:
-
-- Washing hands well before preparing foods
-- Keeping raw meat separate from other foods during food preparation
-- Cooking meat to the recommended internal temperature
-- Refrigerating food within two hours of cooking (or within one hour if room temperature is above 90 F)
-
-# Stress and anxiety
-
-Stress is something that just about everyone knows well and experiences often. It's that feeling of pressure, typically a result of too much to do and too little time to do it in. In a busy life, stress is almost unavoidable.
-
-Stress is caused by events that are positive - new job, vacation or marriage - as well as negative - job loss, divorce or death in the family. Stress is not the event itself, but rather your psychological or physical reaction to the event.
-
-Anxiety is a tense feeling that often accompanies stress. It's typically directed toward the future - toward something that may happen soon. Some anxiety can motivate you or help you respond to danger. However, if you have ongoing anxiety that interferes with daily activities and makes it hard to enjoy life, then anxiety can be a problem.
-
-When you experience stress and anxiety, especially if they're severe, your body will respond physically to the threat. Your heart beats faster and breathing quickens. Your blood pressure and blood sugar level rise. Blood flow to your brain and large muscles also increases. After the threat passes, your body slowly relaxes and functions return to normal.
-
-You can usually handle the negative effects of stress when it's occasional, but when stress happens regularly, the effects tend to increase and multiply. Chronic stress is often involved with situations that aren't easily resolved, such as relationship problems, loneliness, financial worries, legal difficulties or long workdays.
-
-## Signs and symptoms
-
-Stress and anxiety can produce a variety of physical, emotional and behavioral signs and symptoms.
-
-The earliest indications that your body is feeling under stress may include a headache, upset stomach, diarrhea, constipation and insomnia. A nervous habit such as nail biting may reappear. You may become irritable with people who are close to you.
-
-Occasionally, this response is so gradual that you, your family and friends don't recognize that there's a problem until your health or relationships change.
-
-Sometimes, the signs and symptoms of stress can lead to illness perhaps aggravating an existing health problem or possibly triggering a new one, if you're already at risk for that condition.
-
-## Controlling stress
-
-Learning strategies to manage stress can help reset your body's response to stressful times. Without these tools, your body may remain on high alert, which, over time, can produce serious health problems. Simple strategies are described here.
+Stress is the response to demands or difficult events. Anxiety can be a normal response to uncertainty, but persistent or intense anxiety that interferes with daily life may need support. Anxiety can affect mood, sleep, concentration and the body, causing symptoms such as a racing heart, sweating, dizziness or stomach upset. These symptoms can also have physical causes, so do not assume a new or severe symptom is anxiety.
 
 ## Medical help
 
-Contact a doctor or mental health professional if stress feels overwhelming or you're unable to function well, physically or emotionally.
+Talk with a healthcare professional if anxiety or stress is hard to manage, disrupts sleep or daily activities, or self-care is not helping. Counseling, including cognitive behavioral therapy, and medication may be options. Seek emergency help for thoughts of suicide or self-harm. Get urgent medical help for new or severe chest pain, fainting or serious difficulty breathing rather than assuming it is anxiety.
 
 ## Home remedies
 
-To help control stress and anxiety, follow these suggestions:
+Consider regular physical activity, a consistent sleep routine, regular meals and time with trusted friends or family. Break tasks into manageable steps and use a calming breathing or grounding exercise if it helps. Reduce caffeine if it worsens restlessness or sleep. Avoid using alcohol, cannabis or nonprescribed drugs to manage distress; they can worsen symptoms or create other problems. These strategies may support well-being but do not replace professional care when symptoms are persistent or severe.
 
-- Learn to relax. The relaxation therapies described here may help you cope with the physical signs and symptoms. Your goal is to lower your heart rate and blood pressure while also reducing muscle tension.
-- Discuss your concerns. Talking with a trusted friend helps relieve stress and may provide a more positive perspective on your situation. This may lead to a healthy plan of action.
-- Get plenty of sleep. A healthy body promotes mental health. Sleep provides more vigor and a refreshed state of mind for tackling life's challenges.
-- Stay physically active. Exercise keeps your body healthy and helps burn off excess energy that stress can produce. Aim for at least 30 minutes of daily exercise. Even brief periods of activity can help reduce tension and improve your mood.
-- Eat regular, balanced meals and healthy snacks.
-- Limit caffeine. Too much coffee, tea or soda can increase your level of stress.
-- Plan ahead. Approach daily responsibilities in a practical and organized fashion. Divide big jobs into smaller tasks and take them on, one task at a time, until you reach your goal.
-- Deal with anger. Anger can and should be expressed, when it's done carefully. First, count to 10 and compose
-- yourself. Then, respond to strong emotions.
-- Be realistic. Set goals you can achieve. Concentrate on what's important. Setting unrealistic goals invites failure.
-- Get away. A change of pace or change of scene may help you develop a whole new outlook.
-- Avoid self-medication. At times people rely on medication or alcohol for stress relief. This may lead to dependency.
-- Make time to enjoy life. Going for walks or to the movies, golfing with friends or getting together for a game of cards helps relieve inner pressures.
-- Nurture your inner spirituality. Nature, art, music, meditation and prayer, as well as religious services, can help build inner strength and perspective.
-- Develop a support network. Family members, friends and co-workers whom you can turn to for support may be helpful when coping with stress.
+# Stuffy Nose
 
-Relaxation techniques are an important part of stress management. Relaxation isn't just about finding quiet time or enjoying a hobby. It's a process that helps you repair the toll that stress takes on your mind and body. Relaxation techniques usually involve refocusing your attention on something calming and increasing awareness of your body.
-
-## Relaxation therapy
-
-Relaxation therapy includes many techniques, ranging from paced respiration and deep breathing to meditation and progressive muscle relaxation. Most involve the repetition of a single word, phrase or muscular activity, which allows you to 'empty' your mind of external thoughts and stressors.
-
-## Massage
-
-A number of studies indicate that massage can help control the signs and symptoms of stress and anxiety by relaxing your muscles and calming your mind.
-
-## Yoga
-
-Several studies indicate that regularly practicing yoga may help reduce daily stress and anxiety. Kundalini yoga, a type of yoga that's been studied specifically for anxiety disorder, combines poses and breathing techniques with chanting and meditation.
-
-## Aromatherapy
-
-Aromatherapy is the science of using oils from various plants to treat illness and promote health. The oils are often vaporized and inhaled or used in massage. It's believed that compounds in the oils activate certain brain chemicals that have a relaxing effect.
-
-## Art and music therapy
-
-You can use drawing, painting, clay and sculpture to express your inner thoughts and emotions when talking about them is difficult. The creation and interpretation of art is thought to be therapeutic. Listening to or playing music also has shown to have calming effects.
-
-# Stuffy nose
-
-A stuffy nose develops when delicate tissue in the nose becomes swollen, often because of blood vessels that are inflamed. The sinus passageways narrow, preventing the easy drainage of mucus and resulting in a 'stuffy' feeling. Nasal congestion is just an annoyance for most older children and adults, but it can be serious for infants, who may have a hard time breathing and breast-feeding as a result. The causes of a stuffy nose may include:
-
-- Common cold.
-- Obstructions such as nasal polyps, tumors and enlarged adenoids.
-- Deformities of the nose and nasal chambers. Deformities such as a deviated septum may result from an injury that occurred years earlier.
-- Allergies. Inhaled substances, such as pollen, mold or house dust,can trigger an inflammatory response. This can be seasonal or last yearround.
-- Nonallergic rhinitis. Specific triggers such as smoke, air conditioning or vigorous exercise may also cause nasal inflammation.
+A stuffy nose occurs when the lining of the nasal passages swells or mucus builds up. Common causes include colds, allergies, irritants and some medicines; structural problems can also contribute. Congestion can interfere with feeding and breathing in babies.
 
 ## Medical help
 
-See your doctor if:
-
-- Your symptoms last more than 10 days
-- You have a high fever, particularly if it lasts more than three days
-- Your nasal discharge is green in color, and accompanied by sinus pain or fever
-- You have asthma or emphysema, or you're taking immunesuppressing medications
-- You have blood in your nasal discharge or a persistent clear discharge after a head injury
+Seek urgent care if an infant is struggling to breathe or feed, or if anyone has severe breathing difficulty, confusion or swelling around the eyes. Contact a healthcare professional for symptoms that last more than 10 days without improvement, high or persistent fever, severe facial pain, symptoms that improve and then worsen, blood in nasal discharge, or persistent clear drainage after a head injury. People with asthma, serious chronic illness or weakened immunity may need earlier advice.
 
 ## Home remedies
 
-To treat a stuffy nose:
+Try saline nasal spray or drops, gentle nose blowing, fluids and a clean humidifier. A saline rinse may help; use only distilled or sterile water, or water that has been boiled and cooled, and clean the device as directed. Do not use tap water directly in a nasal rinse. A warm shower may feel soothing, but avoid leaning over a bowl of boiling water because of burn risk.
 
-- Gently blow your nose if mucus or debris is present.
-- Breathe steam to loosen the mucus and clear your sinuses, or take a warm shower or sit in the bathroom with the shower running.
-- Drink plenty of liquids.
-- Nonprescription oral decongestants (liquid or pills) may be helpful, but limit nonprescription decongestant nasal sprays or nose drops to no more than three days of use. Taken longer than that, they can make the problem worse.
-- Try saline nasal drops or spray or nasal lavage (see this discussion). These are safe to use as long as needed.
+Decongestant sprays can cause rebound congestion if used too long; follow the product label and do not use them longer than recommended. Ask a pharmacist or clinician before using oral decongestants if you have high blood pressure, heart disease, glaucoma, thyroid or prostate problems, take other medicines, are pregnant, or are treating a child.
 
 # Sunburn
 
-You know a sunburn when it happens: red, painful skin that feels hot to the touch. A sunburn usually appears within a few hours after sun exposure and may take from several days to several weeks to fade. A severe sunburn may include swelling and small fluid-filled blisters. It can also cause a headache, fever and fatigue.
+Sunburn is skin damage from ultraviolet radiation. It can cause warm, tender or painful skin, redness or darkening, swelling and sometimes blisters. Severe sunburn may also cause headache, fever, nausea or dehydration. Sunburn can occur in any skin tone and increases skin-cancer risk.
 
-Within a few days, your body starts to heal itself by 'peeling' the top layer of damaged skin. After peeling, your skin may temporarily have an irregular color and pattern.
+## Medical help
+
+Seek medical care for extensive blistering, severe pain, dehydration, fever, confusion, or signs of infection such as pus or spreading redness. Babies and young children with sunburn, and anyone who feels very unwell after heat or sun exposure, should be assessed promptly.
+
+## Home remedies
+
+Move out of the sun and stay covered until the skin heals. Cool the skin with a cool bath, shower or damp cloth; do not put ice directly on it. Use a bland moisturizer or aloe product if comfortable, and drink fluids. Leave blisters intact and protect them with a clean, loose dressing if needed. Avoid topical anesthetic products such as benzocaine, which can irritate skin or trigger allergy. Ask a pharmacist or clinician about pain relief if you have medical conditions, take other medicines or are treating a child.
 
 ## Prevention is best
 
-To protect yourself from a sunburn:
+When the UV index is 3 or higher, use shade, protective clothing, a wide-brimmed hat and sunglasses that block UVA and UVB. Apply broad-spectrum sunscreen with at least SPF 30 to uncovered skin and reapply as directed on the label, especially after swimming or sweating. Sun protection is useful year-round; some medicines and skin treatments can increase sun sensitivity, so check their labels or ask a pharmacist.
 
-- Try to avoid being outdoors from 10 a.m. to 4 p.m. when the sun's ultraviolet radiation is at its peak.
-- Cover exposed areas, wear a broad-brimmed hat and use an ample amount of sunscreen with a sun protection factor (SPF) of at least 30. Reapply sunscreen after swimming and every two hours while out in the sun.
-- Protect your eyes. Choose sunglasses that block 99 to 100 percent of ultraviolet rays. For more protection, choose wraparound sunglasses or those that fit close to your face.
+# Sweating And Body Odor
 
-## Medical help
-
-See your doctor if the sunburn:
-
-- Blisters and covers a large portion of your body
-- Is accompanied by a high fever, extreme pain, confusion or nausea
-- Doesn't respond to self-care within a few days
-
-Also, seek medical care if you notice:
-
-- Increasing pain, tenderness or swelling
-- Yellow drainage (pus) from an open blister
-- Red streaks, leading away from the open blister, which may extend in a line upward along the arm or leg
-
-## Home remedies
-
-Once a sunburn occurs, you can't do much to limit skin damage. However, the following tips may reduce your pain and discomfort:
-
-- Take anti-inflammatory medication. Take aspirin, ibuprofen (Advil, Motrin IB, others) or naproxen (Aleve) until redness and soreness subside. Aspirin isn't recommended for children or teens.
-- Apply cold compresses. Apply a towel dampened with cool tap water to the affected skin. Or take a cool bath or shower.
-- Apply moisturizers. A moisturizing cream, aloe vera lotion or low dose (0.5 percent to 1 percent) hydrocortisone cream may decrease pain and swelling, and speed up healing.
-- If blisters form, don't break them. Blisters form a protective layer to damaged skin. Breaking them slows the healing process and increases the risk of infection. If needed, lightly cover blisters with gauze. If blisters break on their own, apply an antibacterial cream.
-- Drink plenty of fluids. Exposure to sun and heat causes fluid loss through your skin. Be sure to replenish those fluids to prevent dehydration - when your body doesn't have enough water and other fluids to carry out normal functions.
-- Treat peeling skin gently. Peeling is simply your body's way of getting rid of the top layer of damaged skin. While your skin is peeling, continue to use moisturizing cream.
-- Beware of topical '-caine' products. Some of these products, such as benzocaine, claim to relieve sunburn pain. But some dermatologists warn against using such products because they can irritate the skin or cause an allergic reaction.
-
-# Sweating and body odor
-
-Sweating is your body's normal response to a buildup of body heat. You sweat when you exercise or exert yourself, when you're in a warm environment, or when you're anxious or under stress. This type of sweating is both natural and healthy.
-
-Sweating varies widely from person to person. Many women perspire more heavily during menopause. Drinking hot beverages, or beverages containing alcohol or caffeine, can trigger a light sweat for some individuals. Some people simply inherit a tendency to sweat heavily, especially on the soles of their feet and palms of their hands.
-
-For most people, sweating, or perspiration, is a nuisance that feels uncomfortable and dampens clothing. Body odor is probably more troublesome. Although your sweat is practically odorless, it may take on an unpleasant or offensive odor when it comes into contact with bacteria on your skin.
-
-Odor is more likely to develop at locations, such as your armpits and feet, that are more protected (for example, in shoes and socks) and tend to stay damp and warm. Sweating and body odor may also be influenced by your mood, your diet, some drugs and medical conditions, and even your hormone levels.
-
-<!-- image -->
-
-• • • • •
-
-## Antiperspirants and deodorants
-
-If you're concerned about sweating and body odor, the solution may be a simple one. Antiperspirants and deodorants can provide similar results, but they work in different ways:
-
-- Antiperspirants contain aluminium-based compounds that temporarily block the sweat pore, thereby reducing the amount of perspiration that reaches your skin.
-- Deodorants are usually alcohol-based and turn your skin acidic, making it less attractive to bacteria. Deodorants don't reduce perspiration but often contain fragrances to mask the odor.
-
-The question of whether to choose an antiperspirant or deodorant depends on how much you sweat and how comfortable you are with that amount of sweat.
-
-• • • • •
-
-Because it's almost impossible to define what is a normal amount of sweating for everybody, try to learn what's normal for you. That may help you pinpoint any unusual changes.
-
-A 'cold sweat' is usually your body's response to serious illness, anxiety or severe pain. A cold sweat should receive immediate medical attention if there are signs of lightheadedness or chest and stomach pains.
+Sweating helps cool the body and is also triggered by exercise, warmth, stress and some medicines or health conditions. Sweat itself is usually odorless; odor can develop when skin bacteria break down sweat. Sweating varies among people, but a sudden change or persistent excessive sweating may deserve assessment.
 
 ## Medical help
 
-Consult your doctor if you experience any of the following:
-
-- You suddenly begin to sweat much more or less than usual.
-- Sweating disrupts your daily routine.
-- You experience night sweats for no apparent reason.
-- You notice a change in body odor.
-
-Excessive sweating associated with shortness of breath requires immediate medical attention. This could be a sign of a heart attack.
+Seek emergency care for heavy sweating with chest, jaw or arm pain, shortness of breath, faintness, confusion or cold, clammy skin. Arrange medical advice if sweating suddenly increases, occurs repeatedly at night without an obvious reason, disrupts daily life, or comes with a new body-odor change or other symptoms.
 
 ## Home remedies
 
-The following suggestions may help you reduce sweating and body odor:
+Bathe regularly and dry skin folds and feet well. Change damp clothing and socks, choose breathable or moisture-wicking fabrics, and allow shoes to dry between uses. Deodorants help mask or reduce odor; antiperspirants reduce sweat. Apply antiperspirant to clean, dry skin and follow the label. Stronger products may irritate skin, so stop and seek advice if a rash develops. If these measures are not enough, a clinician can discuss treatments for excessive sweating.
 
-- Bathe daily. Regular bathing helps keep the amount of bacteria on your skin in check.
-- Dry your feet thoroughly. Microorganisms thrive in the damp spaces between your toes. Use over-the-counter foot powders to help absorb sweat.
-- Wear shoes made of natural materials. Shoes made of materials such as leather or fabric help prevent sweaty feet by allowing your feet to breathe.
-- Rotate your shoes. Shoes won't completely dry overnight, so try not to wear the same pair two days in a row if you have trouble with sweaty feet.
-- Wear the right socks. Cotton and wool socks absorb moisture and help keep your feet dry. If you're active, moisture-wicking athletic socks are a good choice.
-- Change your socks often. Change socks once or twice a day, drying your feet thoroughly each time. Women may prefer pantyhose with cotton soles.
-- Apply antiperspirants nightly. At bedtime, apply antiperspirants to sweaty hands or feet. Try perfume-free antiperspirants.
-- Air your feet. Go barefoot when you can, or at least slip out of your shoes now and then.
-- Choose natural-fiber clothing. Wear fabrics such as cotton, wool and silk, which allow your skin to breathe. For exercise, you may prefer high-tech fabrics that can wick moisture away from your skin.
-- Try relaxation techniques. Techniques such as yoga, meditation or biofeedback can help you control the stress that triggers perspiration.
-- Change your diet. If certain foods or beverages cause you to sweat more than usual or your perspiration to smell, consider eliminating them from your diet.
+# Swimmer's Ear
 
-# Swimmer's ear
-
-Swimmer's ear, or otitis externa, is an infection of the ear canal. Your ear canal has features that help keep it clean and prevent infection, especially the substance you may know as earwax, or cerumen. Persistent moisture in the ear - for example, from frequent swimming - may result in a loss of earwax and breakdown of your defense against ear infection.
-
-Swimmer's ear is most often caused by bacteria that are common in the environment. Infections caused by fungi or viruses are less common. Similar inflammation or infection may occur from scraping your ear canal while cleaning your ear or from hair sprays or hair dyes.
-
-The signs and symptoms are generally mild at the onset, but may get worse if the infection isn't treated or it spreads. Signs and symptoms include:
-
-- Redness in the ear canal
-- Mild discomfort
-- Drainage of clear fluid
-
-These signs and symptoms may develop into ear pain, swelling, drainage of pus, and decreased or muffled hearing.
+Swimmer's ear (otitis externa) is inflammation or infection of the outer ear canal. Moisture, scratching or inserting objects can damage the canal's protective skin and increase risk. Symptoms may include itching, pain---often worse when the outer ear is moved---redness, drainage or muffled hearing.
 
 ## Medical help
 
-See a doctor if you're experiencing any signs or symptoms of swimmer's ear, even if they are mild. Seek immediate medical care if you experience severe pain, significant drainage, fever or swelling, especially if you are immune suppressed or have diabetes.
+Contact a healthcare professional for suspected swimmer's ear because treatment may require prescription drops and the eardrum should be considered before using drops. Seek prompt care for severe pain, fever, significant swelling or drainage, worsening hearing, or symptoms if you have diabetes or a weakened immune system. Seek urgent care for redness or swelling spreading beyond the ear or severe illness.
 
 ## Home remedies
 
-If the discomfort is mild and there's no drainage from your ear, you can do the following:
-
-- Place a warm (not hot) heating pad over your ear.
-- Take aspirin or other over-the-counter pain medications (be sure to follow the label instructions).
+Keep the ear dry and do not put cotton swabs, fingers, or other objects into the canal. A warm---not hot---cloth over the outer ear may ease discomfort. Ask a clinician or pharmacist which pain reliever is safe for you. Do not pour vinegar, alcohol, oil or over-the-counter drops into an ear if you have pain, drainage, ear tubes, a possible perforated eardrum or prior ear surgery unless a clinician has advised it.
 
 ## Prevention
 
-Follow these tips to prevent swimmer's ear:
+After swimming or bathing, tilt the head to help water drain and dry only the outer ear gently with a towel. Avoid inserting objects to remove wax or water. If swimming repeatedly causes symptoms, ask a clinician about safe prevention; earplugs or drops can irritate some canals and are not suitable for everyone.
 
-- Keep your ears dry. Dry only your outer ear slowly and gently with a soft towel or cloth. Tip your head to the side to help water drain from your ear canal. Don't clean inside the ear canal unless you're instructed to do so by your doctor.
-- Avoid getting water in your ear canal when bathing. Use a cotton ball coated with petroleum jelly to keep water out of your ears during showers and baths.
-- Protect your ears. Avoid substances that may irritate your ears, such as hair sprays or hair dyes.
-- Try a homemade preventive treatment. A mixture of 1 part white vinegar and 1 part rubbing alcohol may help prevent the growth of bacteria and fungi that can cause swimmer's ear. Apply before and after swimming. Pour 1 teaspoon of the solution into each ear and let it drain back out. Similar over-the-counter solutions may be available at your
+# Swimmer's Itch
 
-drugstore. You should not use vinegar and alcohol if you have a known hole (perforation) of the eardrum.
-
-# Swimmer's itch
-
-Swimmer's itch is a rash caused by certain parasites that normally live on waterfowl and freshwater snails. On warm, sunny days - especially in calm freshwater lakes or ponds - these parasites can be released into the water.
-
-During your swim, the parasites might burrow into your skin, where they cause an itchy rash. Fortunately, humans aren't suitable hosts for the parasites, which soon die.
-
-Swimmer's itch is generally characterized by:
-
-- Itching that may begin within an hour or two, or as long as two days, after swimming
-- A red, raised rash
-
-Swimmer's itch usually affects only exposed skin - skin not covered by swimsuits, wet suits or waders. Although uncomfortable, swimmer's itch is usually short-lived and typically clears on its own within a few days.
+Swimmer's itch (cercarial dermatitis) is an itchy rash caused by an allergic reaction to microscopic parasites in some fresh or salt water. The parasites normally infect birds or mammals, not people. The rash may appear within minutes to days after swimming as itchy red bumps or small blisters. It is not spread from person to person. Other rashes can also follow swimming, so the cause may not be swimmer's itch.
 
 ## Medical help
 
-Talk to your doctor if you have a rash after swimming that lasts more than one week. If you notice pus at the rash site, consult your doctor.
+Seek medical advice if the rash is severe, widespread, worsening, looks infected, or does not improve within about a week. Get urgent help for facial swelling, difficulty breathing or another serious allergic reaction.
 
 ## Home remedies
 
-As much as you're tempted, don't scratch the affected areas. To relieve itching, try these remedies:
-
-- Cover the rash with a clean, wet washcloth.
-- Soak in a bath sprinkled with Epsom salts, baking soda or oatmeal.
-- Stir water into baking soda until it makes a paste and then apply it to the affected areas.
+Use cool compresses, calamine or an anti-itch product as directed. A cool bath with colloidal oatmeal or baking soda may soothe itching. Avoid scratching, which can damage skin and lead to infection. Ask a pharmacist or clinician before using a steroid cream on a child, a large area or sensitive skin.
 
 ## Prevention
 
-There's no evidence that applying sunscreen, lotions or creams helps prevent swimmer's itch. To reduce the risk of swimmer's itch:
-
-- Choose swimming spots carefully. Avoid swimming in areas where swimmer's itch is a known problem or signs warn of possible contamination. Also avoid swimming or wading in marshy areas where snails are commonly found.
-- Avoid the shoreline, if possible. If you're a strong swimmer, head to deeper water for your swim because you may be more likely to develop the itch if you spend a lot of time in shallow water.
-- Rinse after swimming. Rinse exposed skin with fresh water immediately after the swim, then vigorously dry your skin with a towel. Launder your swimsuits often. You might even alternate between different swimsuits.
-- Take care of your pool. If you have a pool, keep it wellmaintained and chlorinated.
+Avoid areas with swimmer's itch warnings and marshy or shallow shoreline areas where outbreaks are known. Shower or rinse with clean water and towel-dry promptly after swimming. Avoid attracting birds to swimming areas. Sunscreen and lotions do not reliably prevent swimmer's itch.
 
 # Teething
 
-Teething occurs when a baby's teeth first begin to push through the gums. Although the timing varies widely, most babies begin teething by about age 6 months. The two bottom front teeth (lower central incisors) are usually the first to appear, followed by the two top front teeth (upper central incisors).
-
-Classic signs and symptoms of teething include:
-
-- Drooling, which may begin about two months before the first tooth appears
-- Irritability or crankiness
-- Swollen gums
-- Chewing on solid objects
-
-Many parents suspect that teething causes a fever and diarrhea, but researchers say this isn't true. Teething may cause signs and symptoms in the mouth and gums, but it doesn't cause problems elsewhere in the body.
+Teething begins when a baby's teeth emerge through the gums; timing varies. Mild gum tenderness, drooling, chewing and brief irritability can occur. Teething does not explain a high fever, persistent diarrhea or a baby who appears very ill; these may have another cause.
 
 ## Medical help
 
-Teething can usually be handled at home. Contact the doctor if your baby develops a fever, seems particularly uncomfortable, or has other signs or symptoms of illness. The problem may be something other than teething.
+Contact the child's healthcare professional for fever, persistent or severe pain, poor feeding, unusual sleepiness, dehydration or other signs of illness. Seek urgent care for difficulty breathing or swallowing, or if the baby is difficult to wake.
 
 ## Home remedies
 
-If your teething baby seems uncomfortable, consider these simple tips:
+Gently massage the gums with a clean finger or offer a firm rubber teether or cool, clean washcloth. Do not freeze the teether, and supervise the baby to reduce choking risk. Wipe drool gently and keep the chin dry. If considering a pain medicine, ask the child's healthcare professional or pharmacist for age- and weight-appropriate advice; do not give aspirin.
 
-- Rub your baby's gums. Use a clean finger, moistened gauze pad or damp washcloth to massage your baby's gums. The pressure can ease your baby's discomfort.
-- Offer a teething ring. Try one made of firm rubber. The liquid-filled variety may break under the pressure of your baby's chewing. If a bottle seems to do the trick, fill it with water. Prolonged contact with sugar from formula, milk or juice may cause tooth decay.
-- Keep it cool. A cold washcloth or chilled teething ring can be soothing. Don't give your baby a frozen teething ring, however. Contact with extreme cold may hurt, doing your baby more harm than good. If your baby eats solid foods, offer items such as applesauce or yogurt.
-- Dry the drool. Excessive drooling is part of the teething process. To prevent skin irritation, keep a clean cloth handy to dry your baby's chin. Have your baby sleep on an absorbent sheet.
-- Try an over-the-counter product. If your baby is especially cranky, acetaminophen (Tylenol, others) or ibuprofen (Advil, Motrin IB, others) may help. Don't give your baby products that contain aspirin, however, and be cautious about teething medications that can be rubbed directly on a baby's gums. The medication may be washed away by
-
-your baby's saliva before it has any chance of doing good - and too much of the medication may numb your baby's throat, which may interfere with his or her normal gag reflex.
+Do not use teething gels or liquids containing benzocaine or lidocaine, homeopathic teething tablets, or amber teething necklaces and jewelry. These can cause serious harm, choking or strangulation. Avoid placing sugar-containing drinks in a bottle for prolonged sucking.
 
 # Tendinitis
 
-Tendinitis is an inflammation or irritation of a tendon - one of the thick fibrous cords that attach muscles to bones. It can occur in any tendon, but is most common around your shoulders, elbows, wrists and heels. Common names for various tendinitis problems are tennis elbow, golfer's elbow, pitcher's shoulder, swimmer's shoulder and jumper's knee.
-
-Signs and symptoms occur just outside the joint, at the point where a tendon attaches to a bone. They typically include:
-
-- Pain, described as a dull ache
-- Tenderness
-- Mild swelling
-
-Although tendinitis can be caused by injury from a sudden, single action, the condition is much more likely to stem from the repetition of a particular movement over time. Most people develop tendinitis because their jobs or their hobbies involve repetitive motions that aggravate the tendons needed to perform the tasks.
-
-Tendinitis is also common in people whose daily activities involve awkward positions, frequent overhead reaching, vibration and forceful exertion.
+Tendon pain (often called tendinitis or tendinopathy) may follow a sudden injury or repeated loading, such as frequent gripping, jumping or overhead activity. It commonly affects the shoulder, elbow, wrist, knee or heel. Pain and stiffness near a tendon may worsen with movement. Not all tendon pain is caused by inflammation, and a sudden severe injury may indicate a tear.
 
 ## Medical help
 
-See your doctor if you have a fever, the area is inflamed or your symptoms don't improve within two weeks.
+Seek urgent care if pain begins suddenly with a pop or snap, there is major bruising or deformity, or you cannot use the limb or bear weight. Get prompt advice for a hot, red area with fever, severe pain or sudden loss of strength. Arrange an assessment if symptoms are worsening, restrict movement, or have not improved after a few weeks of activity modification.
 
 ## Home remedies
 
-Although rest is a key part of treating tendinitis, prolonged inactivity can cause stiffness in your joints. After a few days of completely resting the injured area, gently move it through its full range of motion to maintain joint flexibility.
-
-- Follow the instructions for P. R.I.C.E. (see this discussion).
-- Gently move the joint through its full range four times a day. Otherwise rest it. A sling, elastic bandage or splint may help.
-- Take an anti-inflammatory medication such as aspirin, ibuprofen (Advil, Motrin IB, others), naproxen (Aleve) or products containing acetaminophen (Tylenol, others) to reduce the discomfort.
+Temporarily reduce the activity or load that provokes pain, but avoid prolonged complete rest. Keep comfortable movement and return to activity gradually as symptoms allow. A cold pack wrapped in cloth can ease pain for short periods. Pain relievers may help, but use them only as directed and ask a clinician or pharmacist if you have medical conditions, take medicines or are pregnant. Progressive strengthening or physiotherapy may help persistent tendon problems; exercises should be tailored to the tendon and symptoms.
 
 ## Prevention
 
-To prevent tendinitis:
-
-- Ease up. Avoid activities that place excessive stress on your tendons, especially for prolonged periods. If you notice pain, stop and rest.
-- Mix it up. If one activity causes a persistent pain, try something else. Incorporate cross-training into your exercise program.
-- Improve your technique. If your technique in an activity is flawed, you could be setting yourself up for tendon problems.
-- Stretch first. Before you exercise, take time to stretch in order to maximize the range of motion in your joints.
+Build exercise and repetitive work gradually, take breaks, use comfortable technique and equipment, and avoid repeatedly exercising through increasing tendon pain. Warm up before activity and include recovery time.
 
 # Thumb pain
 
