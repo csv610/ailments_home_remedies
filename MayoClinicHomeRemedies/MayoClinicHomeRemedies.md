@@ -2361,485 +2361,139 @@ As soon as possible after exposure, gently wash skin with soap and plenty of coo
 
 For an itchy mild rash, use cool wet compresses, calamine or a short course of over-the-counter hydrocortisone as directed on the label. Colloidal oatmeal baths may soothe itching. Do not scratch or break blisters. Oral antihistamines may help with sleep but can cause drowsiness; follow the label and use extra caution for children, older adults and people taking sedating medicines. Avoid topical antihistamine products, which may irritate skin.
 
-# Premenstrual syndrome (PMS)
+# Premenstrual Syndrome (PMS)
 
-If you routinely experience a wide variety of physical and emotional changes in the days before your period, you may have premenstrual syndrome (PMS). The signs and symptoms tend to recur in a predictable pattern each month, but may be particularly intense in some months and only slightly noticeable in others.
-
-The condition is related to normal hormone cycles and occurs with normal hormone levels. For most women, signs and symptoms disappear as the menstrual period begins, but for some, the physical pain and emotional stress are severe enough to affect their daily routines and activities.
-
-## PMS symptoms
-
-Although the list of potential signs and symptoms is long, most women with premenstrual syndrome experience only a few of these problems.
-
-## Emotional changes
-
-- Depressed mood and crying spells
-- Irritability or anger
-- Tension or anxiety
-- Mood swings
-- Poor concentration
-- Lethargy
-- Appetite changes and food cravings
-- Trouble falling asleep
-- Social withdrawal
-
-## Physical changes
-
-- Abdominal bloating
-- Weight gain from fluid retention
-- Swollen hands and feet
-- Breast tenderness
-- Headache
-- Acne flare-ups
-
-<!-- image -->
-
-• • • • •
-
-- Joint or muscle pain
-- Diarrhea or constipation
-- Fatigue, nausea and vomiting
-
-<!-- image -->
-
-• • • • •
-
-Exactly what causes premenstrual syndrome is unknown, but several factors may contribute to the condition:
-
-## Cyclic changes in hormones
-
-Signs and symptoms occur with regular hor-monal fluctuations.
-
-## Chemical changes in brain
-
-Fluctuations of certain brain chemicals may trigger symptoms.
-
-## Depression and stress
-
-These factors may make signs and symptoms more severe.
-
-## Poor eating habits
-
-Some symptoms of PMS are linked to low levels of vitamins and minerals. Eating salty foods and drinking alcoholic or caffeinated beverages may also intensify certain symptoms.
+Premenstrual syndrome (PMS) describes recurring physical or emotional symptoms in the days or weeks before a period that improve after bleeding begins. Symptoms vary and can include mood changes, anxiety, irritability, fatigue, sleep or appetite changes, bloating, breast tenderness, headache and muscle or joint pain. Other conditions can cause similar symptoms, so a recurring pattern and its effect on daily life matter. Severe mood symptoms may be premenstrual dysphoric disorder (PMDD), which is treatable.
 
 ## Medical help
 
-If you've had no luck managing premenstrual syndrome with lifestyle changes, and signs and symptoms are seriously affecting your health, mood and daily activities, see your doctor.
+Talk with a healthcare professional if symptoms substantially affect daily life, persist outside the premenstrual phase, or do not improve with self-care. Keeping a daily record of symptoms and periods for at least two cycles can help with assessment. A clinician can discuss treatment options, including psychological support and medicines. Seek immediate help if you may harm yourself or someone else.
 
 ## Home remedies
 
-You can usually manage PMS with a combination of lifestyle changes.
+Regular physical activity, adequate sleep, stress-management strategies and balanced meals may help some people. A symptom diary can help show patterns and whether a change is useful. Limit caffeine, alcohol or salty foods only if you notice that they worsen your symptoms; these changes are not a cure.
 
-## Modify your diet
-
-The following may reduce symptoms:
-
-- Eat smaller, more frequent meals to reduce bloating and the sensation of fullness.
-- Limit salt and salty foods to reduce fluid retention.
-- Choose foods high in complex carbohydrates, such as fruits, vegetables and whole grains.
-- Choose foods rich in calcium, such as fat-free or low-fat dairy products. If you can't tolerate dairy products or aren't getting adequate calcium in your diet, you might consider taking a daily calcium supplement.
-- Avoid caffeine and alcohol.
-
-## Exercise regularly
-
-Regular exercise can alleviate many symptoms, such as fatigue. Go for a brisk walk, cycle, swim or do another aerobic activity on most days of the week.
-
-## Reduce stress
-
-Stress tends to aggravate the symptoms of PMS.
-
-- Plan ahead for PMS. Don't overbook yourself during the week that you're expecting symptoms to occur.
-- Get plenty of sleep.
-- Practice various types of relaxation therapy. Progressive muscle relaxation or deep-breathing exercises can help reduce headaches, anxiety or insomnia. Consider yoga, tai chi or meditation.
-
-## Take supplements
-
-The following supplements may help improve your PMS symptoms:
-
-- Calcium. Consuming 1,000 to 1,200 milligrams (mg) of dietary or supplemental calcium daily, such as chewable calcium carbonate (Tums, Rolaids, others), may reduce some symptoms of PMS. Regular use of calcium carbonate also reduces your risk of osteoporosis.
-- Vitamin D. Research suggests that a high intake of calcium and vitamin D may reduce a woman's risk of PMS.
-- Magnesium. Taking 400 mg of supplemental magnesium daily may help to reduce fluid retention, breast tenderness and bloating in women with premenstrual syndrome.
-
-## Record your symptoms
-
-Keeping a record for a few months may help identify the triggers and timing of your symptoms. You may find that PMS is more tolerable if you see that your symptoms are predictable and short-lived.
+Calcium intake may affect symptoms for some people. Aim to meet your age-appropriate calcium needs through food, and ask a clinician or pharmacist before taking supplements, especially if you have kidney problems, take medicines or are pregnant. Evidence for magnesium and other supplements is limited; supplements can cause side effects or interact with medicines, so do not use high doses without professional advice.
 
 # Psoriasis
 
-Psoriasis is a disease that causes cells to build up rapidly on the surface of the skin, forming thick silvery scales and itchy, dry red patches. The patches can range from small spots of dandruff-like scaling to major eruptions over large areas of your body. The knees, elbows, trunk and scalp are common locations.
-
-Mild cases of psoriasis may be a nuisance, but more-severe cases can be painful, disfiguring and disabling. Most types of psoriasis go through cycles, flaring for a few weeks or months, and then subsiding or even going into complete remission. Usually, however, the disease returns.
-
-Psoriasis isn't contagious - you can't spread it to other parts of your own body, or to other people, via touch. Factors that may trigger a flare-up include certain types of infections, skin injuries - such as cuts, scrapes or bug bites - stress, cold weather and smoking.
+Psoriasis is a long-term inflammatory condition in which skin cells build up, forming raised, scaly patches that may itch or hurt. It can affect the scalp, nails and joints as well as skin. Psoriasis is not contagious. Flares can be associated with skin injury, infection, stress, smoking or weather, but triggers differ from person to person. Other skin conditions can look similar, so a clinician should confirm a new or uncertain rash.
 
 ## Medical help
 
-If you suspect that you may have psoriasis, see your doctor for a complete examination. Also, talk to your doctor if your psoriasis:
-
-- Progresses beyond the nuisance stage, causing discomfort
-- Makes performing routine tasks difficult
-- Causes you concern about the appearance of your skin
-
-If you have psoriasis, it's also important to be screened for other conditions that can be associated with psoriasis, including inflammatory bowel disease and inflammatory arthritis.
+See a healthcare professional or dermatologist for a new suspected rash, troublesome symptoms, extensive areas, or if the condition affects sleep or daily activities. Tell them about joint pain, swelling, stiffness (especially in the morning) or nail changes, which can be signs of psoriatic arthritis. Seek urgent care for a sudden widespread painful rash, fever or feeling very unwell.
 
 ## Home remedies
 
-These measures won't cure psoriasis, but they may help improve the appearance and feel of damaged skin:
+Use a fragrance-free cream or ointment regularly, especially after a lukewarm bath or shower. Avoid picking or scratching scales and protect skin from cuts and sunburn, which can trigger flares. A cool compress may soothe itching. Over-the-counter products containing salicylic acid or hydrocortisone may be appropriate for some people, but ask a clinician or pharmacist about safe use, particularly on the face, skin folds, large areas or in children. Avoid covering medicated skin with plastic unless directed. Do not use tanning beds or deliberate sun exposure as treatment; UV treatment should be prescribed and supervised.
 
-- Take daily baths. Bathing daily helps remove scales and calm inflamed skin. Use lukewarm water and mild soaps that have added oils and fats. Add bath oil, colloidal oatmeal or Epsom salts to the water and soak for at least 15 minutes.
-- Use moisturizer. Blot your skin after bathing, then immediately apply a heavy, ointment-based moisturizer while your skin is still moist. For very dry skin, oils may be preferable. During cold, dry weather, you may need to apply moisturizer several times a day.
-- Cover the affected areas overnight. Apply an ointmentbased moisturizer to your skin and wrap with plastic wrap overnight. In the morning, remove the covering and wash away scales.
-- Expose your skin to small amounts of sunlight. Exposing affected skin to short sessions of sunlight three or more times a week can improve lesions. Too much sun can trigger or worsen outbreaks and increase the risk of skin cancer. Be sure to protect healthy skin with sunscreen with a sun protection factor (SPF) of at least 30.
-- Apply medicated cream or ointment. Apply an over-thecounter cream or ointment containing hydrocortisone or salicylic acid to reduce itching and scaling. If you have
-- scalp psoriasis, try a medicated shampoo that contains coal tar.
-- Avoid psoriasis triggers, if possible. Find out what may trigger your psoriasis and take steps to avoid it.
-- Avoid drinking alcohol. Alcohol consumption may decrease the effectiveness of some psoriasis treatments.
+# Raynaud's Phenomenon
 
-# Raynaud's disease
-
-Raynaud's disease is a condition that causes some areas of your body - such as your fingers, toes, ears and tip of your nose - to feel numb and cool in response to cold temperatures or stress. The small arteries that supply blood to your skin temporarily become narrower, limiting blood circulation to the affected areas.
-
-Women are more likely to have Raynaud's disease than are men. It's also more common in people living in colder climates.
-
-Raynaud's disease is more than simply having cold fingers and toes. Signs and symptoms also include:
-
-- A sequence of color changes in your skin in response to the cold or stress
-- Numb, prickly feeling or stinging pain as your skin warms or the stress ends
-
-A flare-up may last from less than a minute up to several hours. The affected areas feel cold and numb, usually turning white, then blue, and then red. As circulation improves, the affected areas throb, tingle or swell. Not everyone experiences symptoms in the same sequence.
+Raynaud's phenomenon is a temporary narrowing of small blood vessels, usually in the fingers or toes, triggered by cold or emotional stress. The affected skin may turn pale or blue and feel cold or numb, then become red, tingly or painful as it warms. Color changes do not always occur in the same sequence. Raynaud's can occur on its own or alongside another condition or medicine.
 
 ## Medical help
 
-See your doctor right away if you have a history of severe Raynaud's flare-ups and develop an ulcer or infection in one of your affected fingers or toes.
+Arrange a medical assessment if symptoms are severe, worsening, interfere with daily life, affect only one side, or start for the first time after age 30. Joint pain, muscle weakness or a skin rash may point to an underlying condition. Seek prompt care for sores, infection, persistent severe pain, or skin that does not return to its usual color and warmth.
 
 ## Home remedies
 
-These steps can decrease flare-ups and help you feel better:
+Keep your whole body warm with layers, gloves, warm socks and a hat; avoid sudden temperature changes where possible. During an attack, move to a warm place, gently move your fingers or toes, or warm them with comfortably warm---not hot---water. Reduced sensation can make burns easier, so avoid direct heat sources. Regular exercise and relaxation strategies may help. Avoid smoking and consider reducing caffeine if it triggers symptoms. Protect hands and feet from injury and tight jewelry or footwear. Ask a clinician to review medicines that might affect circulation; do not stop prescribed medicines or start supplements such as niacin without medical advice. A clinician can discuss treatment if warming and prevention measures are not enough.
 
-- Don't smoke. Smoking constricts your blood vessels, causing skin temperature to drop, which may trigger an attack.
-- Exercise. Regular exercise helps increase blood circulation.
-- Control stress. Because stress may trigger an attack, learning to avoid stressful situations may help control the disease.
-- Avoid caffeine. Caffeine products cause your blood vessels to narrow and may increase the signs and symptoms of Raynaud's disease.
-- Take care of your hands and feet. If you have Raynaud's, guard your hands and feet from injury. Avoid wearing anything that compresses the blood vessels in your hands or feet, such as tight wristbands, rings or footwear.
-- Try niacin. Niacin, also known as vitamin B-3, causes blood vessels to dilate, increasing blood flow to skin. Niacin supplements may be useful in treating Raynaud's disease, although they may have side effects.
-- Don't take certain medications. Avoid medications or substances that cause blood vessels to narrow, such as phenylephrine, pseudoephedrine, amphetamine, ergotamine and ephedra.
+# Restless Legs Syndrome
 
-During flare-ups
-
-If you're experiencing a flare-up of Raynaud's disease, your priority is to warm the affected area. To gently warm your fingers and toes:
-
-- Move to a warmer area.
-- Place your hands under your armpits.
-- Wiggle your fingers and toes.
-- Run warm - not hot - water over your fingers and toes.
-- Massage your hands and feet.
-
-# Restless legs syndrome
-
-Restless legs syndrome (RLS) is a condition in which your legs feel extremely uncomfortable while you're still. People typically describe the unpleasant sensation as crawling, tingling, electric, itchy or aching. When this occurs, you struggle with uncontrollable urges to move around.
-
-The condition can begin at any age and generally worsens as you get older. Women are more likely than men to develop it. RLS can disrupt sleep leading to daytime drowsiness - and makes traveling very difficult.
-
-Characteristic features of restless legs syndrome include:
-
-- Symptoms start after you've been sitting or lying down for an extended period of time.
-- Movement relieves symptoms - at least temporarily.
-- Symptoms are typically better during the day and worsen in the evening.
-- There's an association with a condition called periodic limb movements of sleep (PLMS), which causes you to involuntarily flex and extend your legs while sleeping.
+Restless legs syndrome (RLS) causes an urge to move the legs, often with uncomfortable sensations. Symptoms begin or worsen during rest, improve temporarily with movement, and are usually worse in the evening or at night. Similar sensations can have other causes, so a clinician can help confirm the diagnosis and check for contributing conditions.
 
 ## Medical help
 
-Some people with RLS never seek medical attention because they worry that their symptoms are too difficult to describe or won't be taken seriously. However, if you think you may have RLS or if the remedies at right don't improve your symptoms, see your doctor.
+Seek medical advice if symptoms regularly disrupt sleep, travel or daily activities, or are new or worsening. Assessment may include blood tests for iron status and a review of medicines, since some anti-nausea, allergy, antidepressant or other medicines can worsen symptoms. Do not start iron supplements without testing and clinician guidance; too much iron can be harmful. Do not stop prescribed medicine on your own.
 
 ## Home remedies
 
-Simple lifestyle changes can play an important role in helping you alleviate signs and symptoms of RLS:
+A regular sleep schedule and a comfortable, quiet bedroom may help. Moderate regular exercise, gentle stretching, walking, leg massage, or a warm bath or cool pack may ease symptoms. Avoid strenuous exercise close to bedtime if it makes symptoms worse. Try reducing caffeine and alcohol and note whether this helps. Keep a sleep and symptom diary to share with your healthcare professional. Pain relievers are not a routine treatment for RLS and should not be taken regularly for these symptoms without advice.
 
-- Take pain relievers. Over-the-counter pain relievers such as ibuprofen (Advil, Motrin IB, others) may relieve mild symptoms.
-- Try baths and massages. Soaking in a warm bath and massaging your legs can relax your muscles.
-- Apply warm or cool packs. The use of heat or cold, or alternating use of the two, may lessen the sensations in your limbs.
-- Try relaxation techniques, such as meditation or yoga.
-- Establish good sleep habits. Fatigue tends to worsen symptoms of RLS. Create a cool, quiet and comfortable sleeping environment, going to bed at the same time, rising at the same time, and getting enough sleep to feel wellrested.
-- Exercise. Moderate, regular exercise may relieve symptoms of RLS, but overdoing it at the gym may intensify symptoms.
-- Avoid caffeine. Sometimes cutting back on caffeinecontaining products may help relieve your symptoms.
-- Cut back on alcohol and tobacco. These substances may aggravate or trigger symptoms. Test to see whether avoiding them helps.
+# Shin Splints
 
-# Shin splints
-
-The term shin splints refers to pain along the shinbone (tibia), the large bone in the front of your lower leg. The pain is caused by inflammation in the bone and where the muscles attach to bone.
-
-Shin splints are associated with athletic activity and typically a result of overuse - training too hard, too fast or for too long. It commonly occurs with runners, basketball players, tennis players and army recruits.
-
-If you develop shin splints, you may notice:
-
-- Tenderness, soreness or pain along the inner part of your lower leg
-- Mild swelling
-
-At first, the pain may stop when you stop running or exercising.
-
-Eventually, however, the pain may become continuous.
+Shin splints (medial tibial stress syndrome) cause pain and tenderness along the shin, commonly after a sudden increase in running or other high-impact activity. Similar pain can come from a stress fracture or another condition; a diagnosis cannot be made from pain location alone.
 
 ## Medical help
 
-Seek prompt medical care if:
-
-- Severe pain in your shin follows a fall or accident
-- Your shin is red and inflamed
-- Shin pain persists at rest, at night or with walking
+Arrange medical assessment if pain is severe, focused on one small spot on the bone, occurs with ordinary walking or at rest, worsens, or does not improve after reducing impact activity. Seek prompt care after a significant injury, or for marked swelling, redness, numbness or inability to bear weight.
 
 ## Home remedies
 
-In most cases, you can treat shin splints with simple self-care steps:
+Temporarily stop or reduce the activities that bring on pain, but maintain comfortable activity such as swimming or cycling if it does not hurt. Apply a cold pack wrapped in a thin towel for 15 to 20 minutes at a time. Use pain medicine only as directed on its label and check first with a clinician or pharmacist if you have other conditions, take medicines or are pregnant. Avoid aspirin in children and teenagers unless specifically directed by a clinician.
 
-- Rest. Avoid activities that cause pain, swelling or discomfort - but don't give up all activity. While you're healing, try low-impact exercises, such as swimming or bicycling. If pain causes you to limp, consider using crutches until you can walk normally.
-- Ice the affected area. Apply ice packs for 15 to 20 minutes and four to eight times a day for several days. To protect your skin, wrap the ice packs in a thin towel.
-- Reduce swelling. Elevate the shin above the level of your heart, especially at night. During the day, it may help to compress the area with an elastic bandage or compression sleeve - but loosen the wrap if the pain increases or the area becomes numb.
-- Take an over-the-counter pain reliever. Try aspirin, ibuprofen (Advil, Motrin IB, others), naproxen (Aleve) or acetaminophen (Tylenol, others) to reduce pain.
-- Wear proper shoes. Your doctor may recommend a shoe that's especially suited for your foot type, stride and particular sport.
-- Consider arch supports. Arch supports can help cushion and disperse stress on your shinbones.
-- Resume usual activities gradually. Returning to usual activities too soon, before you heal, may cause continued
-
-pain and prolong your recovery.
-
-## Prevention
-
-- Begin a run with jogging to loosen the muscles in your legs and feet.
-- Consider arch supports to prevent shin pain, especially if you have flat feet or high arches.
-- Cross-train with a sport that places less impact on your shins, such as swimming, walking or biking.
-- Consult a trainer to evaluate and adjust your running style.
+Return to running or jumping gradually only after the pain has settled; increase duration and intensity in small steps and stop if pain returns. Comfortable, well-fitting shoes, strength work and avoiding sudden training increases may reduce recurrence. Arch supports may help some people, but are not needed by everyone.
 
 # Shingles
 
-Shingles (herpes zoster) is a viral infection that causes a painful rash. It's caused by the same virus that causes chickenpox. After you've had chickenpox, the virus lies inactive in nerve tissue near your spinal cord and, years later, may reactivate as shingles.
-
-Pain is usually the first symptom of shingles. For some, the pain can be intense and is sometimes mistaken for a symptom of problems affecting the heart, lungs or kidneys.
-
-A shingles rash usually appears a few days after the pain. It often develops as a band of blisters wrapping around one side of your body from your back to your front. The blisters usually dry up in a few days, forming crusts that fall off over the next few weeks.
-
-While shingles isn't a life-threatening condition, it can be very painful. The blisters contain a contagious virus, so avoid contact with others, especially people with weak immunity, pregnant women and newborns.
+Shingles (herpes zoster) occurs when the chickenpox virus reactivates. It often causes pain, tingling or sensitivity followed by a blistering rash on one side of the body or face. The rash usually crusts over as it heals. Shingles can cause complications, including prolonged nerve pain and eye damage.
 
 ## Medical help
 
-Contact your doctor if you suspect shingles, especially in the following situations:
-
-- The pain and rash occur near your eyes. If left untreated, this infection can cause permanent eye damage.
-- You or someone in your family has a weakened immune system (due to cancer, medications or a chronic medical condition).
-- The rash is widespread and painful.
+Contact a healthcare professional promptly if you suspect shingles; antiviral treatment works best when started early, ideally within 72 hours of the rash appearing. Seek urgent same-day care for a rash near the eye, on the nose or face, or for eye pain or vision changes. Get prompt advice if you are pregnant, have a weakened immune system, have a widespread rash, or feel very unwell.
 
 ## Home remedies
 
-You can relieve some discomfort of shingles with the following:
-
-- Take a cool bath or soak the blisters with cool, wet compresses.
-- Apply a lubricating cream or ointment.
-- Take over-the-counter pain relievers, such as aspirin, ibuprofen (Advil, Motrin IB, others), naproxen (Aleve) and acetaminophen (Tylenol, others) to alleviate pain.
-- Rubbing over-the-counter creams or ointments on your skin to reduce pain also may be helpful.
+Keep the rash clean and dry, wear loose clothing, and use cool wet compresses to ease discomfort. Ask a clinician or pharmacist which pain reliever is safe for you. Avoid applying unprescribed creams or adhesive dressings to blisters. Until all blisters have crusted over, cover the rash when possible, wash hands often, and avoid close contact with people who have never had chickenpox or its vaccine---especially newborns, pregnant people without immunity and people with weakened immune systems. Shingles itself is not passed from person to person, but fluid from the blisters can transmit the virus and cause chickenpox in someone susceptible.
 
 ## Prevention
 
-A shingles vaccine is recommended for all adults age 60 and older, whether or not they've had shingles previously. The vaccine is for prevention, not treatment. Getting the vaccine doesn't guarantee that you won't get shingles, but it will likely reduce the course and severity of the disease. It may also reduce your risk of postherpetic neuralgia, a nerve-related chronic pain condition that can follow shingles.
+In the United States, two doses of recombinant zoster vaccine are recommended for adults 50 and older and for adults 19 and older with weakened immune systems. Recommendations differ by country; ask a healthcare professional about the vaccine schedule where you live. Vaccination prevents future shingles; it does not treat an active episode.
 
-# Shoulder pain
+# Shoulder Pain
 
-Pain can arise from within the shoulder joints and surrounding muscles, ligaments and tendons. The pain usually worsens when you move your arm and shoulder. Pain that doesn't get worse when you move your shoulder is more likely to be 'referred pain' caused by a condition or problem in your neck, chest or abdomen.
-
-Bursitis and tendinitis (see this discussion and this discussion) are common causes of shoulder pain that occur from overuse. Acute injuries can result in tears to the muscle group that surrounds the shoulder joint (rotator cuff).
-
-## Overuse shoulder pain
-
-Shoulder pain that results from overuse centers on the front and outer side of your upper arm. It may be very painful to put on a coat, extend your arm straight out from your side or reach behind you. It also may be uncomfortable to lie on the shoulder at night.
-
-## Rotator cuff injury
-
-This type of injury usually results from repetitive overhead motions, such as painting a ceiling, swimming or throwing a baseball, or from trauma, such as falling on your shoulder.
+Shoulder pain can arise from muscles, tendons, ligaments, bones or the joint. Overuse and injury are common causes, but pain can also be referred from the neck, chest or abdomen. Do not assume unexplained shoulder pain is a muscle problem.
 
 ## Medical help
 
-Seek medical care if:
-
-- You can't raise the affected arm
-- You have extreme tenderness at your collarbone or shoulder
-- You have redness, swelling or fever
-- Pain isn't improving after a week of self-care
-
-Call 911 if you have shoulder pain accompanied by chest pain, difficulty breathing, cold sweats, feeling faint, or nausea or vomiting
+Call emergency services for shoulder or arm pain with chest pressure, shortness of breath, sweating, faintness or nausea. Seek urgent care for sudden severe pain, a visible deformity, major swelling, inability to move or raise the arm, persistent numbness, or a hot, red shoulder with fever---especially after an injury. Arrange medical assessment if pain worsens, limits sleep or daily tasks, or is not improving after about two weeks.
 
 ## Home remedies
 
-To relieve shoulder pain:
+Keep the shoulder gently moving within a comfortable range; avoid heavy lifting and movements that clearly aggravate pain, but do not keep the arm completely still for a prolonged period. Try a cold pack or wrapped heat pack for up to 20 minutes at a time, whichever feels more comfortable. Do not put ice or heat directly on skin. Resume usual activity gradually as movement improves. Gentle exercises can help, but stop if they cause sharp or increasing pain.
 
-- Rest your shoulder. Stop doing what caused the pain. Limit heavy lifting or overhead activity for four to seven days until your shoulder starts to feel better.
-- Apply ice and heat. Use a cold pack, a bag of frozen vegetables or a towel filled with ice cubes for 15 to 20 minutes at a time to help reduce inflammation. Do this every couple of hours. After two or three days, when the pain and inflammation have improved, hot packs or a heating pad may help relax sore muscles. Limit heat applications to 20 minutes.
-- Use over-the-counter pain medications. This includes aspirin, ibuprofen (Advil, Motrin IB, others), naproxen (Aleve) and acetaminophen (Tylenol, others). However, seek medical advice if you have any kidney problems or stomach problems before using NSAIDs.
-- Do stretching exercises. After one or two days, do gentle exercises to keep your shoulder muscles limber. If possible, put the shoulder through its full range of motion. Inactivity can cause stiff joints.
-- Take it slow. Wait until pain is gone before gradually returning to the activity that caused the injury. This may require three to six weeks.
-- Review your technique. If an activity - such as a racket sport, baseball, golf or weight training - is involved, you
-
-may need to alter your technique.
+Over-the-counter pain relievers may help. Follow the label and check with a clinician or pharmacist if you have kidney, stomach or heart problems, take other medicines, are pregnant, or are unsure which option is safe.
 
 # Sinusitis
 
-Sinusitis occurs when the cavities surrounding your nasal passages (sinuses) become inflamed and swollen. Swelling can close off the passages, making it difficult for the sinuses to drain. Pain may result from the inflammation or from pressure as mucus builds up in the sinus cavities.
-
-Signs and symptoms include pain around your eyes or cheeks, nasal congestion, causing difficulty breathing through your nose, and drainage of a thick, yellow or greenish discharge from the nose or down the back of the throat. There may be aching in your upper jaw and teeth and a reduced sense of taste and smell.
-
-Short-lived (acute) sinusitis is often caused by the common cold. Chronic sinusitis may stem from an infection, allergies, nasal polyps or conditions such as a deviated septum.
+Sinusitis is swelling of the lining of the sinuses, often during or after a cold. Symptoms may include nasal congestion or discharge, facial pressure or pain, headache, cough and reduced smell. Most acute sinus infections are viral and improve without antibiotics. Thick or colored mucus alone does not prove that an infection is bacterial.
 
 ## Medical help
 
-Contact your doctor if your symptoms don't improve within a few days or they worsen, or if you have a history of recurrent or chronic sinusitis. If your sinusitis is the result of a bacterial infection, your doctor may prescribe an oral antibiotic or other medications.
+Contact a healthcare professional for severe headache or facial pain, symptoms lasting more than 10 days without improvement, symptoms that improve and then worsen, fever lasting several days, or repeated episodes. Seek urgent care for swelling or redness around an eye, vision changes, confusion, stiff neck or severe illness. People with weakened immune systems or chronic sinus problems may need earlier assessment. Antibiotics are useful only in selected cases after clinical assessment.
 
 ## Home remedies
 
-The following steps can be used to help relieve symptoms of sinusitis:
+Rest, drink fluids according to thirst, and try a warm compress, a clean humidifier, saline nasal spray or a saline rinse. For nasal rinsing, use only distilled or sterile water, or tap water that has been boiled and cooled; clean and dry the device as directed. Do not use water straight from the tap. Avoid inhaling steam from a bowl of boiling water because of burn risk; a warm shower may provide comfortable humid air.
 
-- Apply warm compresses. Place warm, damp towels around your nose, cheeks and eyes to help ease pain.
-- Drink plenty of fluids. Fluids help dilute nasal secretions and promote drainage. Avoid beverages that contain caffeine or alcohol, because they can be dehydrating. Alcohol can also worsen swelling.
-- Steam your sinuses. This will ease pain and help mucus to drain. Drape a towel over your head and cautiously inhale steam from a basin of boiling water. Keep the steam directed toward your face. Or take a hot shower, breathing in the warm, moist air.
-- Get plenty of rest. This will help your body fight infection and speed recovery.
-- Sleep with your head elevated. This will help your sinuses drain.
-
-## Nasal lavage
-
-The rinsing of your nasal passages (lavage) flushes out excess mucus and debris and helps reduce sinus inflammation. Lavage may be performed with a bulb syringe, a specially designed squeeze bottle or a neti pot - a small pot with a long spout, somewhat similar to a teapot. All of these products should be available in pharmacies or medical supply stores.
-
-Fill the squeeze bottle with a mild solution of warm salt water. While standing over a sink, place the tip of the container in one nostril and squeeze, causing the solution to run in that nostril, through your sinuses, and out the other nostril.
-
-With the neti pot, instead of squeezing, pour the solution into a nostril while your head is tipped forward and slightly sideways. As the solution passes through your sinuses, it clears them out.
-
-## Beware of decongestant nasal sprays
-
-Decongestant nasal sprays (Afrin, Neo-Synephrine, others) can help open clogged nasal passages, but you should only use them once a day for a short period - up to three days. After a few days of using such a spray, your nasal membranes may become less responsive to the medication and require more spray to alleviate the congestion. When you stop using the spray, your symptoms may become worse - what's known as rebound congestion.
+Over-the-counter pain relievers or decongestants may help some people, but check labels and ask a clinician or pharmacist if you have medical conditions, take medicines, are pregnant, or are treating a child. Do not use decongestant nasal sprays for longer than the label directs, as overuse can worsen congestion.
 
 # Snoring
 
-Almost half of all adults snore at least occasionally. Snoring occurs when the air you breathe while you're sleeping flows past relaxed tissues in your throat. This causes the tissues to vibrate, creating harsh respiratory sounds.
-
-Depending on its cause, your snoring may be accompanied by restless sleep, gasping or choking at night, a morning headache, excessive daytime sleepiness, a sore throat, high blood pressure, and irregular heartbeats.
-
-Many factors may affect your airway and lead to snoring:
-
-## Mouth anatomy
-
-When you doze off, the muscles in roof of your mouth (palate), tongue and throat relax, which can partially obstruct your airway. Having a low, thick palate or enlarged tonsils or tissues in the back of your throat can narrow the airway further and increase the amount of vibration. Being overweight contributes to narrowing of the airway.
-
-## Nasal problems
-
-Chronic nasal congestion or a crooked partition between your nostrils (deviated nasal septum) may be to blame for snoring.
-
-## Sleep apnea
-
-Snoring may be associated with obstructive sleep apnea, characterized by loud snoring followed by periods of silence that can last for 10 seconds or more. In this serious condition, your airway is obstructed or becomes so small that the amount of air you breathe is inadequate for your needs. Eventually, straining to maintain your breathing against your relaxed throat wakes you up and forces your airway open, accompanied by a loud snort or gasping sound. This pattern may be repeated many times during the night.
-
-## Alcohol consumption
-
-Snoring can also be brought on by consuming too much alcohol before bedtime. Alcohol relaxes throat muscles and decreases your natural defenses against airway obstruction.
+Snoring happens when air moving through a narrowed upper airway makes nearby tissues vibrate during sleep. It can occur on its own, but loud frequent snoring may be a sign of obstructive sleep apnea, in which breathing repeatedly stops or becomes shallow during sleep.
 
 ## Medical help
 
-If your snoring doesn't improve, see your doctor. Inform a pediatrician if your child snores. Children, too, can have obstructive sleep apnea, although most don't. Nose and throat problems, such as enlarged tonsils, and obesity often underlie habitual snoring in children. Treating these conditions can help improve sleep.
+Talk with a healthcare professional if someone notices pauses in your breathing, choking or gasping during sleep, or if snoring comes with daytime sleepiness, morning headaches or difficulty concentrating. A sleep study may be needed to diagnose sleep apnea. Children who snore regularly should be discussed with a pediatrician. Sleep apnea needs assessment and effective treatment; nasal strips or home remedies do not rule it out.
 
 ## Home remedies
 
-To prevent or ease snoring, try these suggestions:
+If snoring is mild and there are no signs of sleep apnea, sleeping on your side, avoiding alcohol near bedtime and addressing nasal congestion may help. If your weight is above a healthy range, gradual weight management may reduce snoring for some people. Keep a regular sleep schedule. Ask a clinician before using sedatives or sleep medicines, and do not stop prescribed medicines without advice. Nasal strips may help nasal airflow for some people but do not treat sleep apnea. Avoid unproven devices or exercises as a substitute for evaluation when breathing pauses or marked daytime sleepiness are present.
 
-## Lose weight
+# Sore Throat
 
-Being overweight is a common cause of snoring. Extra bulkiness narrows your airway, and loose tissue in your throat is more likely to vibrate as you breathe.
-
-## Sleep on your side
-
-Your tongue is more likely to fall backward into your throat when you sleep on your back, which narrows your airway and partially obstructs airflow. To prevent sleeping on your back, try sewing a tennis ball in the back of your pajama top.
-
-## Treat nasal congestion
-
-Allergies or a deviated septum can limit airflow through your nose, forcing you to breathe through your mouth and increasing the likelihood of snoring. Don't use decongestants for more than three days in a row for acute congestion unless directed to do so by your doctor. Correcting a deviated septum may require nasal surgery.
-
-## Try nasal strips or valves
-
-Another way to keep nasal passages open and reduce breathing through your mouth is with nasal strips, which can be purchased at most drug stores and pharmacies. Attaching the adhesive strips to your nose before bedtime widens the nasal passages, making it easier to breathe and, possibly, reducing snoring, especially if the vibrations originate in your nose.
-
-In addition, adhesive nasal values have been designed to help with snoring by applying gentle pressure to the airways. Nasal valves can be ordered online without a prescription.
-
-## Limit or avoid alcohol and sedatives
-
-Avoid alcoholic beverages at least four hours before bedtime. Inform your doctor that you snore before taking sedatives or sleeping pills. These products depress your central nervous system, causing excessive muscle relaxation, including tissues at the base of your throat. Alcohol, sedatives and sleeping pills also blunt your brain's ability to arouse you from sleep. It may take longer for you to start breathing again if you've stopped breathing due to obstructive sleep apnea.
-
-## Strengthen your throat muscles
-
-Playing the didgeridoo, a wind instrument that produces a droning sound, may help train your throat muscles and prevent them from narrowing your upper airway. A study from the British Medical Journal evaluated use of the instrument by individuals with sleep apnea who complained of snoring. Results show that participants who played the instrument for about 25 minutes a day experienced less daytime sleepiness - a complication of sleep apnea and snoring. However, further study is required.
-
-## Get your ZZZs
-
-Sleep deprivation may exaggerate the relaxation of tissues in the back of your throat, producing more snoring. Aim for no less than seven hours of sleep time each night to avoid sleep deprivation.
-
-# ore throat
-
-The tight, scratchy feeling in your throat may be a familiar sign that a cold or flu (influenza) is on the way. Although uncomfortable, most sore throats aren't harmful and go away on their own in five to seven days. Sometimes, you may look to over-the-counter lozenges or gargles for relief.
-
-Most sore throats are caused by viral or bacterial infections. Viruses and bacteria can enter through your mouth or nose - either because you breathe in particles that are released in the air when someone coughs or sneezes, or because you come into physical contact with an infected person or use shared objects such as utensils and tableware, towels, toys, doorknobs, computer keyboards or telephones.
-
-Sore throats can also be caused by allergies and dry air. When a sore throat involves swollen tonsils, it's sometimes called tonsillitis.
-
-## Viral infection
-
-Viruses are typically the source of common colds and the flu, and the sore throat that often accompanies them. Colds usually go away once your system has had time to build up antibodies that destroy the virus - which takes about one week. Antibiotic medications can't help in treating viral infections, so don't look to them for fast, effective relief. Recovery takes time.
-
-Common signs and symptoms of viral infection include:
-
-- Sore or scratchy, dry feeling in the throat
-- Hoarseness
-- Coughing and sneezing
-- Runny nose and postnasal dripping
-
-## Mild fever or no fever
-
-## Bacterial infection
-
-Bacterial infections aren't as common as viral infections, but they can be more serious. And the most common bacterial cause of throat infection is strep throat. Often, you develop strep throat within two to seven days of being exposed to someone else with the infection. Children ages 5 to 15 in a classroom setting are the most likely to get it.
-
-Streptococcal bacteria - the cause of strep throat - are highly contagious. They can spread by airborne droplets from a cough or sneeze, or through shared food or drinks. You can also pick up the bacteria from a doorknob or other surface and transfer them to your nose or mouth.
-
-Strep throat, if left untreated, can lead to complications such as kidney inflammation (glomerulonephritis) or rheumatic fever. Strep throat requires medical treatment with antibiotics and pain relievers.
-
-Common signs and symptoms of strep throat include:
-
-- Inflamed, swollen tonsils and lymph nodes
-- Pain when swallowing
-- Bright red color with white patches in the throat
-- Fever, generally more than 101 F, and often accompanied by chills
+A sore throat may be caused by a virus, group A strep bacteria, allergies, dry air or irritation. Viruses are the most common cause, and many sore throats improve within about a week. Symptoms alone do not reliably distinguish strep from other causes; testing may be needed. Antibiotics treat confirmed strep infection, not viral sore throats.
 
 ## Medical help
 
-Seek emergency care if your sore throat is accompanied by any of the following symptoms:
-
-- Drooling
-- Difficulty or pain on swallowing or breathing
-- Stiff, rigid neck and severe headache
-- Temperature higher than 101 F in babies under age 6 months
-- Rash
-- Persistent hoarseness or mouth ulcers lasting two weeks or more
+Seek emergency care for difficulty breathing, inability to swallow, drooling because swallowing is difficult, or rapidly worsening symptoms. Contact a healthcare professional for dehydration, blood in saliva, a rash, severe or persistent symptoms, recurrent sore throats, or symptoms that worsen or do not improve after a few days. A baby younger than 3 months with a temperature of 100.4 F (38 C) or higher needs immediate medical advice. A clinician can decide whether a strep test is appropriate.
 
 ## Home remedies
 
-Until your sore throat has run its course, try these tips:
+Drink fluids to stay hydrated and rest your voice. Warm or cool drinks, ice chips, a clean humidifier, or gargling warm salt water may soothe discomfort; gargling is only for people old enough to do it safely and spit it out. Lozenges or hard candy can ease a scratchy throat in adults and older children, but are choking hazards for young children. Honey may soothe a cough or throat in adults and children over 1 year; never give honey to an infant under 1 year.
 
-- Double your fluid intake. Fluids such as water, juice, tea and warm soup help keep your mucus thin and easy to clear. Avoid caffeine and alcohol, which can dehydrate you.
-- Gargle with warm salt water. Mix about 1/2 teaspoon of salt in a full glass of warm water and gargle. This helps soothe your throat and clear it of mucus.
-- Suck on a lozenge or hard candy. Chewing sugarless gum also helps. These actions stimulate saliva production, which bathes and cleanses your throat.
-- Drink honey mixed with warm tea or warm lemon water. This is a time-honored method for soothing a sore throat. Due to the risk of infant botulism, a rare form of food poisoning, never give honey to a child younger than age 1.
-- Take pain relievers. Over-the-counter medications, such as acetaminophen (Tylenol, others), ibuprofen (Advil, Motrin IB, others) and aspirin, relieve sore throat pain for four to six hours. Don't give aspirin to children or teenagers.
-- Rest your voice. If a sore throat affects your voice box (larynx), talking may lead to more irritation and temporary loss of your voice - a condition known as laryngitis. Talking as little as possible may help avoid this.
-- Humidify the air. Adding moisture to the air prevents the mucous membranes in your sinuses and throat from drying
-- out. This can reduce irritation and promote sleep. Saline nasal sprays also are helpful.
-- Avoid smoke and other air pollutants. Smoke irritates a sore throat. Stop smoking and avoid environmental smoke, as well as fumes from household products. Keep children away from secondhand smoke.
-
-## Prevention
-
-To prevent sore throats, follow some age-old advice:
-
-- Wash your hands frequently or use an alcohol-based hand cleanser, especially during the cold and flu seasons.
-- Keep your hands away from your face to avoid getting bacteria and viruses into your mouth or nose.
+Acetaminophen or ibuprofen may help pain or fever when used according to the label. Check with a clinician or pharmacist before giving medicine to a child, during pregnancy, or if you have medical conditions or take other medicines. Do not give aspirin to children or teenagers unless a clinician directs it. Avoid smoke and other irritants.
 
 # Sprains
 
