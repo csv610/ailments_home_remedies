@@ -2804,13 +2804,16 @@ If you're concerned about the appearance of your skin, see your dermatologist. H
 These measures may help slow the process of aging skin:
 
 - Protect your skin from the sun. Shield your skin - and help prevent future wrinkles - by limiting the amount of time you spend in the sun. Always wear protective clothing and hats outdoors. Also, use sunscreen when outdoors, even in winter.
-- Choose products with built-in sunscreen. When selecting skin-care products, choose those with a built-in sun protection factor (SPF) of at least 15. Also, be sure to select products that block both types of ultraviolet (UVA and UVB) rays.
+
+- Choose a broad-spectrum, water-resistant sunscreen with an SPF of 30 or higher on exposed skin. Reapply it as directed on the label, especially after swimming or sweating. Sunscreen helps reduce further sun damage; it does not erase existing wrinkles.
+
 - Use moisturizers. Dryness turns plump skin cells into shriveled ones, creating fine lines and wrinkles long before you're due. Though moisturizers can't prevent wrinkles, they may temporarily mask tiny lines and creases. Also avoid harsh soaps and hot water when bathing.
+
 - Don't smoke. Even if you've smoked for years or smoked heavily when you were younger, you can still improve your skin tone and texture and prevent future wrinkles by quitting smoking.
 
 ## Not all wrinkle creams are equal
 
-The effectiveness of anti-wrinkle creams depends in part on the active ingredient or ingredients they contain. Retinol, alpha hydroxy acid, kinetin, coenzyme Q10, copper peptides and antioxidants may result in slight to modest improvements in wrinkles. However, wrinkle creams containing these ingredients that are sold over-the-counter contain lower concentrations of these active ingredients than do prescription creams. Therefore, the results - if any - are limited and usually short-lived.
+The effectiveness of anti-wrinkle creams depends in part on the active ingredient or ingredients they contain. Retinol, alpha hydroxy acid, kinetin, coenzyme Q10, copper peptides and antioxidants may result in modest improvements in fine lines, but the evidence and effect vary by ingredient and product. Results are usually limited, and moisturizers may only make lines look less noticeable temporarily. Retinol and alpha-hydroxy acids can irritate skin; introduce products gradually and stop if you develop a persistent reaction. Ask a clinician before using retinoids during pregnancy or when trying to become pregnant. Use sun protection, since irritation can make sun exposure harder on the skin.
 
 # Wrist and hand pain
 
@@ -2822,32 +2825,40 @@ The amount of pain may vary, depending on what's causing it. For example, pain f
 
 ## Ganglion cysts
 
-Ganglion cysts are fluid-filled lumps that usually appear along tendons and joints of your wrists and hands. Ganglions are sometimes painful and, if bothersome, may require treatment. Seek medical care immediately if a lump becomes painful and inflamed or if a cyst breaks through the skin and begins to drain.
+Ganglion cysts are fluid-filled lumps that usually appear near tendons and joints of the wrists and hands. They are often harmless, but a painful lump that becomes red, hot or rapidly swollen, or a lump that opens and drains, needs prompt medical assessment because infection or another problem may be present. Do not try to puncture or drain a cyst yourself.
 
 ## Medical help
 
-Minor sprains and strains usually respond to rest, ice and overthe-counter pain medications. But if pain and swelling last longer than a few days or becomes worse, see your doctor. Seek medical care immediately if:
+For a mild injury, rest the wrist and use a wrapped cold pack for up to 20 minutes at a time. Seek medical advice if pain is worsening, limits normal activity, or does not begin to improve. Get urgent care after an injury if:
 
-- You suspect a fracture
-- A fall or accident has caused rapid swelling and moving the area is painful
-- The area is hot and inflamed and you have a fever
+- You suspect a fracture, particularly if the wrist or hand is deformed, badly swollen or difficult to move
+
+- The hand or wrist becomes numb, tingles, changes color, or has a deep or heavily bleeding wound
+
+- The area is hot, red and swollen, especially with a fever
 
 ## Home remedies
 
 To relieve wrist and hand pain:
 
-- Follow the instructions for P. R.I.C.E. (see this discussion).
-- Use over-the-counter pain medications, if needed.
+- Rest from activities that worsen pain, use a cold pack wrapped in cloth for up to 20 minutes at a time, and elevate the hand if comfortable. Remove rings before swelling increases. Keep the fingers moving gently as pain allows; avoid tight wraps or splints.
+
+- Use over-the-counter pain medicines if needed; follow the label andask a pharmacist or clinician if you are unsure whether one is safefor you.
 
 ## Prevention
 
 To prevent wrist and hand problems:
 
-- Build bone strength with a diet that includes adequate amounts of calcium and vitamin D to prevent fractures.
+- Support bone health with adequate calcium and vitamin D from food or supplements when advised; these nutrients do not by themselves guarantee fracture prevention.
+
 - Use tools with large handles so you don't have to grip them as hard.
-- Remove rings from your fingers before doing manual labor. If you injure your hand,remove rings before your fingers become swollen.
+
+- Remove rings from your fingers before doing manual labor. If you injure your hand, remove rings before your fingers become swollen.
+
 - Take frequent breaks to rest muscles you're using regularly, and try to vary activities so you're not always using the same muscles.
+
 - Do flexibility and strengthening exercises.
+
 - Try out special ergonomic devices that can make you more comfortable, improve posture and protect your wrists and hands.
 
 # Emergency care
@@ -2858,7 +2869,7 @@ Emergencies don't happen every day, but when they do, there is usually little ti
 
 Take a certified first-aid training course to learn lifesaving skills, such as cardiopulmonary resuscitation (CPR) and the Heimlich maneuver, and to recognize signs of heart attack, shock and traumatic injury. Check with your local American Red Cross, county emergency services, public safety office or the American Heart Association for information on first aid and related courses that are offered in your community.
 
-In this section, we discuss some of the basic steps you may take in case of an emergency until medical help arrives.
+In this section, we discuss basic first-aid steps to use until medical help arrives. Call the emergency number used where you are; numbers and poison-information services vary by country. Follow the emergency dispatcher's instructions. These steps do not replace hands-on first-aid and CPR training.
 
 ## Allergic reaction (anaphylaxis)
 
@@ -2866,7 +2877,7 @@ Anaphylaxis is a severe, potentially life-threatening allergic reaction. It can 
 
 Normally, your immune system functions by producing chemicals that help protect you from foreign substances, including bacteria and viruses. Infrequently, however, your system overreacts. During anaphylaxis, your immune system releases a flood of chemicals that puts your entire body into shock. Your blood pressure drops suddenly and your airways constrict, preventing you from breathing normally.
 
-Anaphylaxis requires an immediate trip to the emergency room and an injection of epinephrine to reduce your body's allergic response. If your condition isn't treated quickly, it can lead to unconsciousness or death.
+Anaphylaxis is an emergency. Use an epinephrine auto-injector promptly if one is available, then call the local emergency number even if symptoms improve. A second dose may be needed if symptoms continue or return; follow the device instructions or dispatcher's advice. Do not delay epinephrine while seeking other treatment.
 
 ## Signs and symptoms
 
@@ -2877,9 +2888,13 @@ Signs and symptoms of a reaction usually occur within seconds or minutes of expo
 Anaphylactic signs and symptoms include:
 
 - Skin reactions, such as hives, swollen eyes, itching and skin that is flushed, pale or cool and clammy
+
 - Constricted airways and swollen lips, tongue or throat, which can cause wheezing and trouble breathing
+
 - Weak and rapid pulse
+
 - Nausea, vomiting or diarrhea
+
 - Dizziness or fainting
 
 ## Triggers
@@ -2887,16 +2902,22 @@ Anaphylactic signs and symptoms include:
 A number of allergens can trigger anaphylaxis, depending on how sensitive you are to different substances. Some common triggers include:
 
 - Foods such as peanuts, tree nuts (walnuts, pecans), fish, shellfish, milk and eggs
+
 - Insect stings from bees, yellow jackets, wasps, hornets and fire ants
+
 - Certain medications, especially penicillin
 
 ## What to do
 
-If someone is having a severe allergic reaction and showing signs of shock, quick action is essential. Even if you're not positive of the cause, take the following steps immediately:
+If someone has possible anaphylaxis, use their epinephrine auto-injector promptly if available and call the local emergency number. If another person is present, have them call while you give the medicine.
 
-- Call 911 or emergency medical help.
-- Check the person's pulse and breathing and, if necessary, use CPR or other first aid.
-- If the person has medications to treat an allergy attack, such as an epinephrine auto-injector, give it immediately.
+- Call the local emergency number, or ask someone nearby to call.
+
+- Help the person use their prescribed epinephrine auto-injector in the outer thigh according to its instructions. If symptoms persist and a second device is available, follow the person's action plan or dispatcher's instructions.
+
+- Check whether the person is responsive and breathing normally. If not, begin CPR and use an AED if available.
+
+- Have the person lie flat with legs raised if this does not make breathing harder or worsen an injury. If breathing is difficult, let the person sit with legs outstretched; if unconscious but breathing, place them on their side. Do not let them stand or walk suddenly.
 
 ## Using an autoinjector
 
@@ -2906,36 +2927,19 @@ If you require an autoinjector, make sure that you, as well as the people closes
 
 ## Bleeding
 
-Bleeding may occur externally through cuts and tears in the skin or internally from ruptured blood vessels, sometimes exiting through natural openings of the body such as the mouth. Most injuries don't cause life-threatening bleeding, but in situations where substantial blood is lost, shock, unconsciousness and death may result.
+Severe bleeding can lead to shock and death. Call the local emergency number for life-threatening bleeding. Apply firm, continuous direct pressure with a dressing or clean cloth, using gloves or another barrier if available. If blood soaks through, add material on top and keep pressing. Do not remove an embedded object; press around it. For life-threatening bleeding from an arm or leg that does not stop with direct pressure, use a commercial tourniquet if available and follow its instructions or the dispatcher's guidance. Do not delay emergency care.
 
-To stop severe bleeding, follow these steps:
-
-1. Lay a bleeding person down and, if possible, cover his or her body with a blanket or jacket to prevent the loss of heat.
-2. If possible, position the person's head slightly lower than his or her trunk or elevate the legs. This position reduces the risk of fainting by increasing blood flow to the brain. If possible, elevate the site that's bleeding.
-3. While wearing gloves, remove any obvious dirt or debris from the wound. Don't remove objects that are embedded in the skin. Don't probe into the wound or attempt to clean or rinse it out. Your primary concern is to stop the bleeding.
-4. Apply direct pressure on the wound, using a sterile bandage, clean cloth, article of clothing or, if nothing else, your hands.
-5. Hold continuous pressure on the wound for at least 20 minutes without checking to see if the bleeding has stopped. Then, maintain pressure by binding the wound with a bandage or clean cloth and adhesive tape. Don't apply a tourniquet except as a last resort.
-6. Don't remove the gauze or bandage. If bleeding continues and begins to seep through the material you're holding on the wound, add more
-7. absorbent layers of material on top of it.
-7. If direct pressure on the wound doesn't stop the bleeding, you can apply pressure to the main artery that delivers blood to the area of the wound. Squeeze the artery against nearby bone while keeping your fingers flat. With the other hand, continue to apply pressure on the wound.
-8. Immobilize the body part that's injured - in other words, try to keep it in a stable position - once the bleeding has been stopped. Leave the bandages in place and call 911 or your emergency medical help. Transport the injured person to an emergency room as soon as possible if there is severe bleeding or signs of shock.
-
-To stop bleeding, apply pressure directly to the wound using a sterile bandage, gauze or clean cloth.
-
-If bleeding continues despite pressure applied directly to the wound, maintain pressure and also apply pressure to the nearest major artery between the injury and the heart.
+Have the person lie down if tolerated and keep them warm. Do not raise the legs when this could worsen pain, breathing, or an injury. Do not probe or clean a serious wound before bleeding is controlled. Secure a dressing only after bleeding is controlled, and do not make it so tight that circulation is impaired. Pressure-point techniques are not a substitute for direct pressure or a tourniquet.
 
 ## Burns
 
-The most serious burns - third-degree burns - are an emergency involving all layers of skin and causing permanent tissue damage (see this discussion). The burned areas may be charred black or appear dry and white. If smoke inhalation accompanies the burn, breathing may be difficult. You may have carbon monoxide poisoning or other toxic effects.
+A full-thickness burn (sometimes called a third-degree burn) damages all layers of skin and needs urgent medical care. The burned areas may be charred black or appear dry and white. If smoke inhalation accompanies the burn, breathing may be difficult. You may have carbon monoxide poisoning or other toxic effects.
 
 ## For severe burns
 
-Call 911 or emergency medical help. Until an emergency unit arrives, follow these steps:
+Call the local emergency number for a large, deep or serious burn, a burn involving the face, hands, feet, genitals or a major joint, or any burn with breathing difficulty. Move away from the source if it is safe. Cool the burn with cool running water for 20 minutes if possible; do not use ice or very cold water over a large area. Remove jewelry and loose clothing near the burn, but do not pull off anything stuck to the skin. Cover loosely with a clean, dry dressing or clean cloth while waiting for help.
 
-- Don't try to remove burned clothing. However, do make sure the victim is not in contact with smoldering materials or exposed to smoke or heat.
-- Don't immerse large burns in cold water or ice. Doing so could cause a drop in body temperature and reduce blood pressure and circulation, putting the body in shock.
-- Elevate the body part or parts that are burned. Raise them above heart level, if possible.
-- Gently cover the burned area. Use a cool, moist, sterile bandage, cloth or towel.
+Seek urgent medical assessment for serious burns. Do not apply creams, butter or ice, and do not break blisters.
 
 ## For electrical burns
 
@@ -2943,290 +2947,109 @@ An electrical burn may appear minor or not show on a person's skin, but the dama
 
 Sometimes the jolt associated with an electrical burn can throw a person to the ground or against a wall, resulting in fractures or other injuries.
 
-Call 911 or emergency medical help if the person who has been burned is in pain, is confused, or is experiencing any changes in breathing, pulse or consciousness.
+Call the local emergency number after a significant electric shock or if there is pain, confusion, altered breathing or consciousness. Do not touch the person until the power is off and the scene is safe. For a downed power line or high-voltage source, stay well away and call emergency services or the utility; do not try to move the source.
 
 While waiting for medical help to arrive, follow these steps:
 
-1. Don't touch. The person may still be in contact with the electrical source. Touching the person may pass the current through you.
-2. Turn off the power source, if possible. If you're unable to do so, try to move the source away from both you and the injured person using a dry, nonconducting object made of cardboard, plastic or wood. Don't attempt this if the voltage is over 600 volts, such as a downed power line.
-3. Check for breathing and pulse. If absent, begin CPR on the individual immediately.
+1.  Do not touch the person while they may still be in contact with the electrical source.
+
+2.  Turn off the power only if you can do so safely. Do not approach or move high-voltage equipment or a downed power line.
+
+3.  If the person is unresponsive and not breathing normally, call for help, begin CPR if able, and use an AED as soon as available.
 
 ## For chemical burns
 
-Make sure the cause of the burn has been removed. Flush chemicals off the skin's surface with cool running water for at least 10 minutes. If the burning chemical is a powderlike substance such as lime, brush it off your skin before flushing.
+Protect yourself from the chemical and remove the person from exposure only if it is safe. Brush dry chemicals off the skin carefully, then flush skin or eyes with copious cool running water for at least 20 minutes. Remove contaminated clothing and jewelry while flushing if it can be done safely. Call the local emergency number or poison center for advice, especially for eye exposure, a large area, a strong chemical or any symptoms. Do not apply another chemical to neutralize it.
 
-Remove clothing and jewelry that has been contaminated by the chemical. Then, wrap the area with a dry, sterile dressing (if possible) or clean cloth. Seek emergency assistance if:
-
-- The person shows signs of shock, such as fainting, pale complexion or breathing in a notably shallow manner
-- The chemical burn has penetrated through the upper skin layer, and the burned area exceeds 3 inches in diameter
-- The chemical burn occurred on an eye, face, hand, foot, groin or buttock, or over a major joint
-
-If you need to seek medical care, bring the container if possible so that medical personnel know the type of chemical causing the burn.
+Keep flushing until medical advice is available. Bring the product container or its name to the medical team if this can be done safely.
 
 ## Cardiopulmonary resuscitation (CPR)
 
-Cardiopulmonary resuscitation (CPR) can save lives in a range of emergencies, such as a heart attack or near drowning, in which someone's breathing or heartbeat has stopped.
+If a person is unresponsive and is not breathing normally or is only gasping, call the local emergency number, send someone for an automated external defibrillator (AED), and start CPR. Do not spend time checking for a pulse. If you are alone and have a phone, use speakerphone and follow the dispatcher's instructions. If you are not trained or are unwilling to give breaths, give hands-only CPR to an adult or adolescent: push hard and fast in the center of the chest.
 
-Ideally, CPR involves two separate elements: chest compressions combined with mouth-to-mouth rescue breathing. But what you are able to perform in an emergency situation depends on your knowledge and comfort level. If you're untrained or unsure of your skills, you may do 'hands-only' CPR (chest compressions) and not mouth-to-mouth rescue breathing (see this discussion).
+For an adult, place the heel of one hand on the center of the chest, put the other hand on top, and press at a rate of 100 to 120 times per minute, about 5 to 6 cm (2 to 2.4 inches) deep. Let the chest rise fully between compressions. If trained, use cycles of 30 compressions and 2 breaths. Continue until the person moves, trained help takes over, or you are too exhausted to continue.
 
-The bottom line is: It's far better to do something than to do nothing at all - the difference could save a person's life.
+For a child or infant, call for help and begin CPR; rescue breaths are especially important. If alone without a phone and the collapse was not witnessed, give about 2 minutes of CPR before leaving to call for help and get an AED. Follow the dispatcher and AED prompts. In children, use one or two hands as appropriate and compress about one-third of the chest depth. In infants, use the heel of one hand or the two-thumb encircling technique and compress about one-third of the chest depth. Do not use the two-finger infant compression technique. CPR ratios and techniques differ by age and number of rescuers; take certified training and follow dispatcher instructions.
 
-## How AEDs work
-
-An automated external defibrillator (AED) is a device that senses your heart's rhythm during cardiac arrest and, in some cases, delivers an electric shock to get your heart beating again.
-
-A short instructional video typically accompanies the AED that explains how to use and maintain the device. Watch the video after your purchase, and periodically review how to use it later on.
-
-In an emergency, the AED will essentially make decisions for you. Voice instructions guide you through the defibrillation process, explaining how to check for breathing and pulse, and how to position electrode pads on the person's chest.
-
-Once the pads are in place, the AED automatically measures the heart rhythms. If a shock is needed, the device will instruct you on delivering it. The AED will also guide you through CPR. The process can be repeated as needed until emergency responders take over.
-
-## Before you begin
-
-Before starting CPR, check:
-
-- Is the environment safe for the person?
-
-- Is the person conscious or unconscious?
-- If the person is unresponsive and appears to be unconscious, tap or shake the shoulder and ask loudly, 'Are you OK?'
-- If there's no response, and another person is able to help you, one of you should call 911 or emergency medical help while the other begins CPR. If you're alone but have immediate access to a telephone, call the emergency number before starting CPR.
-- If an automated external defibrillator (AED) is immediately available, bring it near the unconscious person. Voice prompts from the device will guide you step by step on its use (see box below for more). If advised to do so by the voice prompts, deliver one shock, and then begin CPR.
-
-## CPR
-
-When performing CPR, your actions should be performed in a specific sequence that's best described as the CAB method - which stands for compressions, airway and breathing.
-
-## C. Compressions to restore circulation
-
-After you've delivered one shock from an AED, or if an AED is unavailable, begin CPR by starting chest compressions:
-
-1. Put the person on his or her back on a firm surface.
-2. Kneel next to the person's neck and shoulders.
-3. Place the heel of one hand over the center of the person's chest, between the nipples. Place your other hand on top of the first hand. Keep your elbows straight and position your shoulders directly above your hands.
-4. Use your upper body weight (not just your arms) as you push straight down on (compress) the chest 2 to 2.4 inches. Push hard at a rate of 100 to 120 compressions a minute.
-5. If you haven't been trained in CPR, continue chest compressions until there are signs of movement or until emergency medical personnel take over. If you have been trained in CPR, go on to checking the airway and rescue breathing.
-
-## A. Clear the airway
-
-1. If you're trained in CPR and you've performed 30 chest compressions, open the person's airway using the head-tilt, chin-lift maneuver. Put your palm on the person's forehead and gently tilt the head back. Then with the other hand, gently lift the chin forward to open the airway.
-2. Check for normal breathing, taking no more than five or 10 seconds. Look for chest motion, listen for normal breath sounds, and feel for the person's breath on your cheek and ear. Gasping is not considered to be normal breathing. If the person isn't breathing normally and you are trained in CPR, begin mouth-to-mouth breathing. If you believe the person is unconscious from a heart attack and you haven't been trained in emergency procedures, skip mouth-to-mouth breathing and continue chest compressions.
-
-## B. Breathe for the person
-
-Rescue breathing can be mouth-to-mouth or mouth-to-nose if the mouth is seriously injured or can't be opened.
-
-1. With the airway open (head tilted, chin lifted) pinch the nostrils shut and cover the person's mouth with yours, making a seal.
-2. Prepare to give two breaths. Give the first breath, lasting one second. If the chest rises, give the second breath. If the chest doesn't rise, repeat the head-tilt, chin-lift maneuver, and then give the second breath. Thirty chest compressions followed by two rescue breaths is considered one cycle. Be careful not to provide too many breaths or to breathe with too much force.
-3. Resume chest compressions to restore circulation at the same rate as before.
-4. If the person has not begun moving after five cycles (about two minutes) and an automated external defibrillator (AED) is available, apply it and follow the prompts. Administer one shock, and then resume CPR starting with chest compressions - for two more minutes before administering a second shock. If you're not trained to use an AED, a 911 or other emergency medical operator may be able to guide you in its use. If an AED isn't available, go to step 5 below.
-5. Continue CPR until there are signs of movement or until emergency medical responders can take over.
-
-Use your upper body weight as you push straight down (compress) the chest about 2 inches.
-
-Take no more than 10 seconds to check for normal breathing. Look for chest motion, listen for breath sounds, and feel for breath on your cheek and ear.
-
-Put your palm on the forehead and gently tilt the head back. With your other hand, gently lift the chin forward to open the airway.
-
-With the airway open, pinch the nostrils shut and cover the person's mouth with yours. Give the breath.
-
-## CPR for children
-
-For children ages 1 to puberty, perform CPR first, and then call 911 or emergency medical help. If you're alone with an infant or a child, perform five cycles (two minutes) of CPR before calling for help or using an AED. Use one or two hands (depending on the child's size) and breathe more gently.
-
-## Hands-only CPR saves lives
-
-The American Heart Association (AHA) states that bystanders can effectively use hands-only CPR - chest compressions without rescue breaths - on adults or adolescents in emergency situations if the bystanders have witnessed the event. Hands-only CPR involves:
-
-1. Calling 911 or emergency medical help
-2. Giving chest compressions, pushing hard and fast in the center of the chest and avoiding interruptions. The compressions continue until emergency medical responders arrive and say to stop.
-
-Bystanders should also try to perform traditional CPR (with rescue breaths) if they don't witness the event.
-
-## CPR for infants
-
-The procedure for giving CPR to an infant (under 12 months old) is similar to the one used for adults. Loudly call out the infant's name and stroke or gently tap the shoulder. Do not shake the child. If there's no response, have someone call 911 or emergency medical help while you follow:
-
-## Compression
-
-1. Place the infant on his or her back on a firm, flat surface, such as a table or the floor.
-2. Image a horizontal line drawn between the baby's nipples. Place two fingers of one hand just below this line, in the center of the chest.
-3. Gently compress the chest about 1.5 inches. Count aloud as you push in fairly rapid rhythm (a rate of about 100 compressions a minute).
-
-## Airway
-
-1. After 30 compressions, gently tip the head back by lifting the chin with one hand and pushing down on the forehead with the other hand.
-2. In no more than 10 seconds, check for signs of breathing: Look for chest motion, listen for breath sounds, and feel for breath on your cheek and ear.
-
-## Breathing
-
-1. Cover the mouth and nose with your mouth.
-2. Prepare to give two gentle breaths. Use the strength of your cheeks to deliver puffs of air instead of deep breaths from your lungs.
-3. After the first breath, watch to see if the chest rises. If it does, give a second breath. If it doesn't, repeat the head-tilt, chin-lift maneuver and give the second breath.
-4. If the baby's chest still doesn't rise, examine the mouth to make sure no foreign material is inside. If an object is seen, sweep it out with your finger. If the airway seems blocked perform first aid for a choking baby (see this discussion).
-5. Give two rescue breaths after every 30 chest compressions. If someone else can help you provide CPR, one person does 15 chest compressions and the other person delivers the two rescue breaths.
-6. Perform CPR for two minutes before making an emergency call for help, unless someone else can make the call while you attend to the infant.
-7. Continue CPR until you see signs of life or until emergency responders arrive.
-
-Tilt the child's head back to open the airway. If you see an object in the infant's mouth, remove it with a sweep of your finger. Alternate compression of the infant's chest with gentle breaths from your mouth.
+An AED analyzes heart rhythm and tells you whether a shock is needed. Turn it on, attach the pads as shown, and follow its voice prompts. Do not touch the person while the AED analyzes or delivers a shock. Resume CPR immediately when instructed.
 
 ## Choking
 
-Choking occurs when an object becomes lodged in your throat or windpipe, stopping the flow of air to your lungs. The blockage, in turn, cuts off the circulation of oxygen-rich blood to your brain and other vital organs. If the blockage isn't cleared rapidly, the condition can prove fatal.
-
-A common cause of blockage is food - often from eating too fast or while laughing, talking or doing some form of physical activity.
-
-The universal sign of choking is hands clutched to the throat. If a person in distress doesn't give this indication, look for other signs:
-
-- Inability to talk
-- Difficulty breathing or noisy breathing
-- Inability to cough forcefully
-- Skin, lips and nails turning blue or dusky
-- Loss of consciousness
+A person with a severe airway blockage may be unable to speak, breathe or cough effectively. If the person can cough forcefully, encourage coughing and watch closely. Call the local emergency number for a severe blockage or ask someone to call while you help.
 
 ## Five-and-five approach
 
-For situations in which a person is choking, the Red Cross recommends that you take a 'five-and-five' approach:
-
-1. Give five blows to the back between the shoulder blades using the heel of your hand.
-2. Deliver five abdominal thrusts. These thrusts are known as the Heimlich maneuver.
-3. Continue to alternate between five back blows and five abdominal thrusts until the blockage is dislodged.
-
-If you're alone, do the five-and-five approach before calling 911 or emergency medical help. If another person is present, have that person call for help while you give first aid. If the person becomes unconscious during the procedure, perform CPR with chest compressions (see this discussion).
-
-Typically, a person who is choking is unable to communicate except by hand motions.
-
-
-The Heimlich maneuver should be performed if the person can't speak, cough or effectively breathe.
+For a responsive adult or child older than 1 year with severe choking, alternate five firm back blows with five abdominal thrusts. Repeat until the object comes out or the person becomes unresponsive. For a pregnant person or someone whose abdomen you cannot encircle, use chest thrusts instead of abdominal thrusts. Follow dispatcher instructions.
 
 ## The Heimlich maneuver
 
-The Heimlich maneuver is perhaps the best known technique for clearing an obstructed airway. It should be used on someone only if there's a complete or near-complete blockage of the airway. To perform the maneuver:
-
-1. Stand behind the person. Wrap your arms around the person's waist. Tip the person forward slightly.
-2. Make a fist with one hand. Place it slightly above the person's navel.
-3. Grasp the fist with your other hand. Press hard into the abdomen with a quick, upward thrust, as if trying to lift the person up.
-4. Continue the five-and-five cycle until the blockage is dislodged.
+Abdominal thrusts are one part of choking first aid for a responsive adult or child over 1 year. Stand behind the person, place a fist just above the navel, grasp it with the other hand, and give quick inward and upward thrusts. Alternate five thrusts with five back blows. Do not use abdominal thrusts on an infant.
 
 ## When a child is choking
 
-If the child is older than 1 year, use the Heimlich maneuver. If the child is under 1 year, sit down and hold the child face down on your forearm, which should be resting on your thigh. The infant's head is slightly lower than the chest.
-
-Gently but firmly thump between the shoulder blades with the heel of your hand five times. The combination of gravity and force should release the object that's blocking the airway.
-
-If the blockage isn't released, hold the infant on your forearm, face up with the head lower than the trunk. Place two fingers on the breastbone and give five quick chest compressions.
-
-Repeat the back thumps and chest compressions if breathing doesn't resume. Call for emergency help. If you open the airway but there's no breathing, begin CPR for infants (see this discussion).
-
-
-A gentle thump on the back can help clear the airway of a choking infant.
-
-If help is unavailable, you can perform the Heimlich maneuver on yourself.
+For an infant younger than 1 year with severe choking, alternate five back blows with five chest thrusts. Support the infant face down with the head lower than the chest for back blows; turn the infant face up for chest thrusts. Use the heel of one hand on the breastbone. Never use abdominal thrusts on an infant. If the infant or child becomes unresponsive, carefully lower them to a firm surface, call for help, and start CPR. Each time you open the airway to give breaths, look for an object and remove it only if you can see it. Never perform a blind finger sweep.
 
 ## When a person is unconscious
 
-1. Lower the person on his or her back to the floor, if he or she isn't already lying down.
-2. Try to clear the airway. If there is visible blockage in the throat, reach a finger into the mouth and sweep out the cause of the blockage. Be careful not to push the object deeper into the airway.
-3. Begin CPR if the object remains lodged and the person doesn't respond to the above measures. Chest compressions used in CPR could help to dislodge the object. Remember to recheck the mouth periodically.
+If a choking person becomes unresponsive, call the local emergency number, begin CPR with chest compressions, and use an AED as soon as available. Each time you open the airway before breaths, look for an object and remove it only if visible. Do not make blind finger sweeps.
 
 ## When you're alone
 
-If you're alone and choking, back blows aren't an option. However, you can perform abdominal thrusts to dislodge the blockage.
-
-1. Make a fist and place it above your navel, with the thumb side toward your abdomen.
-2. Grasp your fist with the other hand and bend over a hard surface - a chair or countertop will do.
-3. Shove your fist inward and upward. Continue to do so until the object dislodges.
+If you are alone and choking, call the local emergency number as soon as possible, preferably on speakerphone. Give yourself abdominal thrusts using your hands or by pressing your upper abdomen against a firm edge such as the back of a chair. Continue until the blockage clears or help arrives.
 
 ## Fracture
 
-A bone fracture usually occurs as a result of a fall, blow or other traumatic event. If you suspect a fracture, protect the injury from further damage. Don't try to realign the injured bone. Instead, try to immobilize it in a stable position - including any joint above and below the injury. A firm pillow or other firm item may help you.
+A fracture may follow a fall, blow or other injury. If you suspect one, keep the injured area still and protect it from further harm. Do not try to straighten a deformed limb or push a bone back through the skin. Call the local emergency number for major trauma, an open fracture, severe bleeding, deformity, numbness, or a pale, blue or cold hand or foot. Otherwise arrange prompt medical assessment; a fracture can be hard to distinguish from a sprain.
 
-A fracture requires medical attention. If a broken bone is the result of major trauma, call 911 or emergency medical help.
+If the skin is broken, cover the wound with a clean dressing. Apply pressure around, not directly on, a protruding bone. Do not give food or drink if emergency treatment may be needed. A trained person may use a padded splint, but do not let splinting delay care or force the limb into a new position. Check that fingers or toes remain warm and normally colored.
 
 ## Signs and symptoms
 
-Signs and symptoms of a fracture may include:
-
-- Swelling or bruising over a bone
-- Limb deformity
-- Sharp pain that intensifies when the affected area is moved or pressure is put on it
-- Loss of function in injured area
-- Broken bone that has poked through the skin
-
-If bleeding occurs with the broken bone, apply pressure to stop the bleeding. If possible, elevate the wound to lessen blood flow. Maintain pressure on the wound for at least 15 minutes. If bleeding continues, reapply pressure until it stops.
-
-If you've been trained in the procedure and professional help isn't available, you may use a simple splint to immobilize a fractured area. A sling may help immobilize a fractured arm. An open fracture can get infected, so cover the wound with sterile gauze before applying a splint.
-
-If the person appears faint or pale, or is breathing in a shallow, rapid fashion, treat the person for shock (see this discussion). Lay the person down, elevate the legs, and cover him or her with a blanket to keep warm. Lay the person on the uninjured side if vomiting occurs.
-
-A simple sling can effectively immobilize an injured elbow.
-
-A splint can be made of wood, metal or any rigid material. Pad the splint with gauze or cloth, and then fasten the splint to the limb with gauze or strips of cloth, tape or other material.
+Signs can include swelling, bruising, deformity, severe pain with movement or pressure, loss of function, or bone visible through the skin. Seek medical care for suspected fractures even if the injury seems minor.
 
 ## Heart attack
 
-Some heart attacks occur suddenly, but most start slowly, with mild pain or discomfort. The symptoms may come and go, over minutes or over hours.
-
-If you suspect you're having a heart attack, call 911 or emergency medical help immediately. Most people wait several hours before seeking assistance - either because they don't recognize the signs and symptoms or because they deny something could be wrong.
-
-Each year, more than a million Americans have heart attacks - and many die because of delayed treatment. Among those who survive, most permanent damage to the heart happens in the first few hours after onset.
+A heart attack is an emergency caused by reduced blood flow to the heart muscle. Symptoms can start gradually, come and go, or be mild. Call the local emergency number immediately if a heart attack is possible; do not wait to see whether symptoms pass.
 
 ## Minutes matter
 
-A heart attack occurs when an artery that supplies oxygen to your heart muscle becomes blocked. Arterial blockage is often caused by a buildup of fatty deposits called plaques. Without oxygen, heart cells are destroyed, causing pain or pressure. With each passing minute, more of the heart muscle is deprived of oxygen and deteriorates or dies.
-
-The symptoms of a heart attack vary, but you may experience pain, pressure or a squeezing sensation in your chest along with sweating and shortness of breath.
+Prompt treatment can limit heart damage. Emergency responders can begin care on the way to hospital, so do not drive yourself.
 
 ## Signs and symptoms
 
-About half the people who have heart attacks experience warning signs hours, days or even weeks in advance. Not all of the signs and symptoms listed here will occur, but the more of them you have, the more likely it's a heart attack.
-
-- Pain, pressure, tightness, squeezing or burning in the chest lasting more than a few minutes (the sensation may come and go, triggered by exertion and relieved by rest)
-- Pain in one or both arms, neck or jaw, or between the shoulder blades (with or without chest pain)*
-- Shortness of breath (with or without chest pain)* †
-- Stomach pain or discomfort*
-- Nausea or vomiting*
-- Rapid, fluttering or pounding heartbeats
-- Lightheadedness or dizziness
-- Sweating
-- Unusual fatigue for no apparent reason
-- Anxiety or sense of doom
-
-Signs and symptoms of heart attack vary widely and may differ between sexes. Some people, especially those with diabetes, have 'silent' heart attacks - mild symptoms or none at all.
-
-* These symptoms are slightly more common in women than in men. Most women have some form of chest discomfort with a heart attack, but it might not be the main symptom.
-
-† Shortness of breath without chest pain is a more common symptom of heart attack in people over age 65 and in people with diabetes.
+Symptoms vary. They may include chest pressure, pain, tightness or burning; discomfort in one or both arms, the back, neck, jaw or upper abdomen; shortness of breath; nausea; cold sweat; lightheadedness; or unusual fatigue. Some people, including people with diabetes, may have mild or no chest discomfort. Do not wait for a particular symptom pattern before seeking help.
 
 ## Get help fast
 
-Don't wait if you suspect a heart attack. Immediately call 911 or emergency medical help. Paramedics can treat you on the way to the hospital. If you can't access an emergency number, have someone drive you to the nearest hospital. Driving yourself can put others at risk.
+Call the local emergency number at once. Do not drive yourself or delay the call to try home treatment.
 
 ## While waiting for help
 
-- Chew aspirin, if recommended by the paramedic - either one regularstrength (325 mg) tablet or four baby (81 mg each) tablets. This may help reduce the damage to your heart by making your blood less likely to clot. Chew even if you're on daily aspirin therapy because chewing (versus swallowing) speeds absorption. Don't follow this step if you're allergic to aspirin, or you have bleeding problems, or your doctor previously told you not to take aspirin.
-- Take nitroglycerin, if prescribed. Using this medication according to instructions can temporarily open your blood vessels and improve blood flow to your heart. Never take anyone else's nitroglycerin medication.
+Rest in a comfortable position and follow the dispatcher's instructions. Take nitroglycerin only if it was prescribed to you and use it as directed. Ask the dispatcher whether aspirin is appropriate; do not take it if you are allergic, have active bleeding, or have been told to avoid it. Do not take someone else's nitroglycerin.
 
 ## When providing assistance
 
-If you're helping someone while waiting for paramedics to arrive:
-
-- Have the person chew aspirin as described in the section above.
-- If the person becomes unconscious, begin CPR (see this discussion). If you're not fully trained in the procedure, you can do hands-only CPR. Most emergency medical dispatchers can instruct you in how to proceed with CPR until help arrives.
-- In the initial minutes, a heart attack can trigger ventricular fibrillation, a condition in which the heart quivers uselessly. Without immediate attention, ventricular fibrillation leads to sudden death. The timely use of an automated external defibrillator (AED) - which helps shock the heart back into a normal rhythm - can provide emergency assistance before the person having a heart attack reaches a hospital. For more on AEDs, see this discussion.
+Keep the person resting and reassure them while help is on the way. Ask the dispatcher whether aspirin is appropriate. If the person becomes unresponsive and is not breathing normally or is only gasping, begin CPR and use an AED as soon as available.
 
 ## Prevention
 
 A healthy lifestyle can help you prevent a heart attack by controlling risk factors that contribute to the narrowing of the arteries that supply blood to your heart. Aspects of a healthy lifestyle include:
 
 - Not smoking and avoiding secondhand smoke
+
 - Staying physically active
+
 - Eating a heart-healthy diet
+
 - Maintaining a healthy weight
+
 - Managing stress
+
 - Getting regular medical checkups
+
 - Controlling blood pressure and cholesterol
 
-You may also be advised to take a daily aspirin.
+Ask your clinician whether aspirin is appropriate for you; do not start daily aspirin on your own.
 
 ## Poisoning
 
@@ -3239,132 +3062,81 @@ Pesticides and household cleaning supplies are well-known poisons, but there are
 Poisoning can be a serious medical emergency. Look for these warning signs if you suspect poisoning has occurred:
 
 - Unconsciousness
+
 - Burns or redness around the mouth and lips
+
 - Breath that smells like chemicals or gasoline
+
 - Vomiting, difficulty breathing, drowsiness or confusion
+
 - Uncontrollable restlessness or agitation or having seizures
+
 - Burns, stains and odors on the person, on clothing, or on the furniture, rugs or other objects in the surrounding area
+
 - Empty medication bottles or scattered pills
 
 ## What you can do
 
-If someone is unconscious and you think that he or she has ingested poison, call immediately for emergency medical help.
+For a possible poisoning, contact the local poison center or emergency medical service promptly for case-specific instructions. If the person collapses, has a seizure, has trouble breathing, or cannot be awakened, call the local emergency number immediately.
 
-If the person is awake and alert, take the following steps:
+If safe, move someone exposed to fumes into fresh air without putting yourself at risk. For chemicals on skin or in eyes, remove contaminated clothing and rinse with plenty of running water. Do not induce vomiting or give food, drink, or medicine unless a poison specialist or clinician directs you to do so. Keep the product packaging available and note the person's age, symptoms, substance, amount and time of exposure. Follow the poison center's instructions.
 
-- If the person has been exposed to poisonous fumes, such as carbon monoxide, get him or her into fresh air immediately. Avoid breathing in the fumes yourself.
-- Call Poison Help at 800-222-1222 in the United States.
-- When you call for emergency assistance, have the following information ready, if possible:▪ The person's condition, age and weight.▪ The ingredients listed on the product con- tainer, if available. ▪ The approximate time that the poisoning took place.▪ Your name, phone number and location.
-- Follow the directions provided by Poison Help for treatment.
-- Don't allow the person to eat or drink anything unless instructed to do so. Don't administer ipecac syrup to induce vomiting.
-- Monitor vital signs and changes in the person. who was poisoned. If breathing stops, begin CPR (see this discussion). Watch for symptoms of shock (see this discussion).
-- If poison has spilled on the person's clothing, skin or eyes, remove the clothing, using gloves. Rinse the skin in a shower or flush the eyes with water.
-- Take the poison container or packaging with you to the hospital, if available.
+The number 1-800-222-1222 reaches Poison Help in the United States. Outside the United States, use the local poison information service or emergency department.
+
+## Opioid overdose
+
+Possible signs include inability to wake the person, slow or shallow breathing, choking or gurgling sounds, and blue, gray or pale lips or nails. Call the local emergency number, give naloxone if available, and support breathing. If the person is unresponsive and not breathing normally, begin CPR; rescue breaths are important when you are trained to give them. Use an AED if available. If the person is breathing normally, place them on their side and stay with them. Naloxone can wear off, so emergency medical assessment is needed even if the person wakes up. Avoid contact with unknown powders or drug materials.
 
 ## Caution with kids
 
 Children under age 5 are often exposed to poisons because they're curious and they're unaware of the danger. If infants and toddlers live in or visit your home:
 
 - Keep potential poisons in cabinets located out of reach, or with safety locks.
-- Keep the Poison Help phone number handy: 800-222-1222.
+
+- Keep your local poison center number handy. In the United States, Poison Help is 1-800-222-1222.
 
 ## Seizure
 
-A seizure occurs when sudden, abnormal brain cell activity affects the way your brain coordinates information. A seizure can produce temporary confusion, uncontrollable jerking movements and complete loss of consciousness. Some seizures are more severe than others. However, all seizures should be treated as medical emergencies.
+During a seizure, protect the person from nearby hazards. Cushion the head if possible, loosen tight clothing around the neck, and note how long the seizure lasts. Do not restrain the person and do not put anything in their mouth. When the movements stop, check breathing and place the person on their side if they are breathing and no injury prevents it. Stay with them as they recover.
 
-Seizures caused by epilepsy are perhaps the best known kind, but several other disorders can produce them, including head injury, heart rhythm problem and sudden withdrawal from certain medications.
-
-People with diabetes may experience insulin shock, which may produce a form of seizure that is treated differently than other seizures.
+Call the local emergency number if this is the person's first seizure, it lasts 5 minutes or longer, another seizure starts before full recovery, the person is injured, pregnant, having trouble breathing, or the seizure occurred in water. Also seek emergency help for a seizure in an infant younger than 6 months or if the person does not return to their usual awareness within 5 to 10 minutes. Follow any seizure action plan the person has.
 
 ## What you can do
 
-When you're with a person who is having a seizure:
+Keep the area clear, protect the person's head, and do not hold them down. Do not offer food, drink or medicine until they are fully alert and able to swallow safely. If they have a prescribed rescue medicine, use it only according to their plan and your training.
 
-1. Keep the person from injuring himself or herself. If vomiting occurs, turn the person's head so that the vomit is expelled and isn't breathed in. Clear the area around the person of furniture or other objects to reduce his or her risk of injury during uncontrolled body movements. Although the person may briefly stop breathing, breathing almost invariably returns without need for CPR.
-2. After the seizure is over, position the person on his or her side to allow for normal breathing and for vomit, blood and other fluids to drain from the mouth. Blood may be present if he or she bit the tongue or cheek. The person may be confused for a while. Monitor changes until there's a complete return of mental function.
-3. Seek emergency assistance during a seizure if necessary. Call for immediate help if:
-4. The person has never had a seizure before
-5. The episode lasts more than a few minutes
-6. The seizure reoccurs
-4. Treat any bumps, bruises or cuts that may have occurred during the seizure, particularly if there was a fall.
+## Low blood sugar
 
-## Insulin shock
-
-A person with diabetes may experience a seizure if his or her blood sugar drops too low. This form of seizure is called insulin shock.
-
-If you're with someone experiencing insulin shock, give the person some kind of carbohydrate or sugar, if possible. Fruit juices, candy or sugarcontaining soft drinks are effective.
-
-If the person is unable to swallow, try putting a teaspoon of syrup in his or her cheek every few minutes. If the person is unconscious, you may need to administer a glucagon injection under the skin using a special injector. If recovery isn't prompt, seek immediate medical attention.
+Low blood sugar can cause confusion, seizure or unconsciousness in a person with diabetes. If the person is awake, able to swallow, and has a known low blood sugar episode, give fast-acting glucose or sugar according to their diabetes plan. Do not put food, liquid or syrup in the mouth of someone who is drowsy, having a seizure, or unconscious. Use prescribed glucagon only if available and you know how. Call the local emergency number if the person is unconscious, having a seizure, cannot swallow safely, or does not improve promptly.
 
 ## Seizure in a child
 
-Sometimes, a high fever in an infant or child can cause what's known as a febrile seizure. If this situation occurs, stay calm and follow these steps:
-
-- Place your child on his or her side, at a location where there's no chance of falling.
-- Stay close to watch and comfort your child.
-- Remove any hard or sharp objects near your child.
-- Loosen any tight or restrictive clothing.
-- Don't restrain your child or interfere with your child's movements.
-- Don't attempt to put anything in your child's mouth.
-
-A first-time seizure should be evaluated by your doctor as soon as possible, even if it lasts only a few seconds. If the seizure lasts longer than five minutes or is accompanied by vomiting, stiff neck, breathing difficulty or extreme sleepiness, seek emergency medical attention.
+During a child's seizure, place them on a safe flat surface, turn them onto their side if possible, remove nearby hazards, and time the seizure. Do not restrain the child or put anything in their mouth. Seek urgent medical assessment for a first seizure. Call the local emergency number if it lasts 5 minutes or longer, breathing is difficult, the child is injured, or another seizure follows without recovery. A seizure with fever also needs medical advice, especially in a young child.
 
 ## Shock
 
-Shock may result from trauma, heatstroke, allergic reaction, severe infection, poisoning, dehydration or other causes. When you're in shock, there's a reduction of blood flow throughout your body - a change that lowers your blood pressure and reduces the supply of oxygen to organs and other vital tissues. Shock can come on suddenly or it can have a delayed onset. The condition can be life-threatening.
+Shock is a life-threatening state in which the body does not receive enough blood flow to its organs. It may follow severe bleeding, injury, allergic reaction, infection, poisoning or other serious illness.
 
 ## Signs and symptoms
 
-Various signs and symptoms may appear when a person is in shock:
-
-- Change in skin color and feel. The skin may look pale or gray, and feel cool and clammy.
-- The pulse may be weak and rapid as blood pressure drops. Breathing may be slow and shallow, or rapid and deep (hyperventilation).
-- The eyes lack luster and seem to stare. Sometimes the pupils are dilated.
-- The person may become unconscious. If not, the person may feel faint, dizzy or weak, or become confused, or extremely anxious or agitated.
+Possible signs include pale, cool or clammy skin, a rapid weak pulse, abnormal breathing, confusion, faintness or unconsciousness.
 
 ## What you can do
 
-If you suspect that a person is going into shock, even if there were no warning signs immediately after an injury, call 911 or emergency medical help. There may be a delayed reaction. While waiting for emergency responders to arrive:
-
-1. Lay the person down on his or her back with a cushion or other prop elevating the feet higher than the head. If raising the legs will cause pain or further injury, keep the body flat. Keep movement to a minimum.
-2. Keep the person warm and comfortable. Loosen tight collars, belts and clothing that constricts. Cover the person with a blanket. If the ground or floor is cold, place a blanket underneath. If it's hot, place the person in the shade or a cool area, if possible. Even if the person complains of thirst, give nothing to drink.
-3. Watch for warning signs of shock. Check for breathing and a pulse. If the signs are absent, begin CPR (see this discussion).
-4. If the person vomits or bleeds from the mouth, turn the person on his or her side to prevent choking.
-5. Start treatment for bleeding or injuries, such as broken bones, if you can. Immobilize a fracture or take other first-aid steps.
-
-With the onset of shock, keep the person warm, and elevate legs and feet above the level of the heart in order to maximize the flow of blood to the head.
+Call the local emergency number. Have the person lie flat if that position is comfortable and does not worsen breathing or an injury. Keep them warm, loosen tight clothing, and control visible bleeding. Do not give food or drink. If they vomit or are unconscious but breathing, place them on their side unless an injury makes movement unsafe. If they stop breathing normally, begin CPR and use an AED if available. Do not routinely raise the legs; this can worsen some injuries or breathing problems. Stay with the person, monitor their breathing and responsiveness, and follow the emergency dispatcher's instructions.
 
 ## Stroke
 
-In the United States, stroke is the fifth-leading cause of death, resulting in one out of every 20 deaths. It's also a leading cause of adult disability.
-
-A stroke is a 'brain attack' - it happens when blood supply to a part of your brain is interrupted or severely reduced. Within a few minutes of being deprived of oxygen and nutrients, brain cells in that area begin dying.
-
-A stroke is a medical emergency, and prompt treatment is crucial. Almost 2 million brain cells die each minute during a typical stroke. As the American Heart Association notes, 'With a stroke, time lost is brain lost.'
+A stroke occurs when blood flow to part of the brain is interrupted or bleeding occurs in the brain. It is a medical emergency. Treatment is time-sensitive, so call the local emergency number immediately if stroke is possible, even if symptoms are mild or go away.
 
 ## Signs and symptoms
 
-To help you recognize a stroke, think 'FAST:'
-
-- Face. Ask the person to smile. Does one side of the face droop?
-- Arms. Ask the person to raise both arms. Does one arm drift downward? Or is the person unable to lift one arm?
-- Speech. Ask the person to repeat a simple phrase. Is his or her speech slurred or strange?
-- Time. If you observe any of these signs, call 911 or emergency medical help immediately.
-
-Signs and symptoms may last only minutes, or they may persist for hours. Warning signs should be taken very seriously.
+Remember BE FAST: sudden loss of balance, vision changes, facial drooping, weakness or numbness in an arm or leg, or slurred or difficult speech may signal a stroke. Note the time symptoms began or when the person was last known to be well. Do not wait to see if symptoms improve.
 
 ## What you can do
 
-If you suspect that you're experiencing warning signs of stroke, call 911 or emergency medical help immediately.
-
-If you're calling for another person, monitor him or her closely while waiting for the emergency responders. Be ready to take these actions, if necessary:
-
-- If breathing stops, begin CPR (see this discussion). Minor breathing difficulty may be relieved simply by resting the person's head and shoulders on a pillow.
-- If vomiting occurs, turn the person's head to the side so that the vomit can drain out of the mouth instead of into the lungs. Don't allow the person to eat or drink anything.
-- If paralysis occurs, protect the paralyzed limbs from injury that might occur when the person moves about or is transported.
+Call emergency services; do not drive the person yourself. Keep them safe and comfortable, monitor breathing, and give nothing to eat or drink. If they become unresponsive but are breathing, place them on their side if there is no suspected injury. If they stop breathing normally, begin CPR.
 
 ## What's a TIA?
 
-A transient ischemic attack (TIA) has the similar signs and symptoms of a stroke but usually lasts only a few minutes and causes no permanent damage. Often called a ministroke, a TIA can serve as a warning - each TIA attack increases your risk of a stroke.
-
-If you think you've had a TIA, call your doctor immediately. After a TIA, your risk of a stroke increases immediately and may be as high as 10 to 20 percent over the next three months. The doctor may identify potentially treatable conditions that may help you prevent a future stroke - for example, high blood pressure, high cholesterol or diabetes. The doctor may also prescribe medication to prevent blood clots or a procedure to remove the buildup of plaques in your arteries.
+A transient ischemic attack (TIA) causes stroke-like symptoms that resolve, often within minutes. It cannot be reliably distinguished from a stroke at home and is an emergency warning. Call the local emergency number immediately even if symptoms have stopped; do not wait for a routine appointment.
