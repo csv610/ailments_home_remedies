@@ -364,29 +364,28 @@ Choose cold or heat based on which gives you more relief.
 
 # Bad breath
 
-There are many causes of bad breath. Your mouth itself may be a source. The breakdown of food particles and other debris by bacteria in and around your teeth can cause a foul odor.
+Persistent bad breath (halitosis) usually starts in the mouth. Bacteria on the tongue and around the teeth and gums can produce odor, especially when oral hygiene is poor or dental disease is present.
 
-If your mouth becomes dry, such as occurs during sleep or after smoking, dead cells can accumulate and decompose on your tongue, gums and cheeks, causing odor.
+Reduced saliva can allow odor-causing substances to remain in the mouth. Dry mouth may occur during sleep and can also be related to smoking, some medicines or health conditions.
 
-Eating foods containing oils with a strong odor, such as onions and garlic, can lead to bad breath. Foul-smelling breath may also be a symptom of illness, such as lung disease, diabetes or liver failure.
+Strong-smelling foods, such as onions and garlic, can temporarily affect breath. Less commonly, persistent bad breath may be associated with conditions outside the mouth, such as sinus or throat problems, reflux or diabetes. Bad breath alone does not identify the cause of an illness.
 
 ## Medical help
 
-If your breath is still bad after trying the approaches in the box at right, talk to your doctor or dentist.
+If bad breath continues after a few weeks of good oral care, make an appointment with a dentist. See a dentist sooner for painful, swollen or bleeding gums, toothache, loose teeth or denture problems. If dental causes have been addressed but the problem continues, or if you have persistent dry mouth or other symptoms, talk with a health care professional.
 
 ## Home remedies
 
 The following steps may help improve or prevent bad breath:
 
-- Brush your teeth after you eat. Keep a toothbrush at work to brush after eating. Be sure to brush at least twice a day for two to three minutes at a time.
-- Brush your tongue. Give your tongue a gentle brushing to remove dead cells, bacteria and food debris. Use a softbristled toothbrush or flexible tongue scraper. Try to clean as far back as you can because bacteria tend to collect toward the back of your mouth.
+- Brush your teeth gently for two minutes at least twice a day with fluoride toothpaste.
+- Clean your tongue gently once a day with a soft-bristled toothbrush or tongue scraper to remove bacteria and food debris. Do not scrape so far back or forcefully that you gag or irritate your tongue.
 - Floss daily. Proper flossing removes food particles and plaque from between your teeth.
-- Clean your dentures well. If you wear a bridge or a partial or complete denture, clean it thoroughly at least once a day or as directed by your dentist.
-- Avoid strong foods that cause bad breath. These include onions, garlic and hot peppers. The odors from these types of foods generally linger in your mouth.
-- Drink plenty of water. To keep your mouth moist, be sure to consume plenty of water, and not coffee, soft drinks or alcohol.
-- Grab some gum or a mint. Chewing a piece of gum (preferably sugarless) or sucking on candy (preferably sugarless) stimulates saliva, washing away food particles and bacteria. If you have chronic dry mouth, your dentist or
-- doctor may prescribe an artificial saliva preparation or an oral medication that stimulates the flow of saliva.
-- Chew fresh parsley. Chewing on parsley may temporarily improve bad breath.
+- Clean removable dentures daily as directed by your dentist, and remove them at night. Ask your dentist how to clean a fixed bridge.
+- Limit strong-smelling foods if they affect your breath. Onions, garlic and some spices can temporarily cause odor.
+- Sip water regularly. If your mouth feels dry, water may help. Limit tobacco and alcohol, which can contribute to dry mouth; sugary drinks can also harm teeth. You do not need to avoid coffee or other drinks completely unless they worsen your symptoms or your clinician has advised you to limit fluids.
+- Try sugar-free gum or mints. These can stimulate saliva and may temporarily improve breath. If you have persistent dry mouth, ask a dentist or doctor about its cause and options such as saliva substitutes or other treatment. Do not stop or change a prescribed medicine without advice from the prescriber.
+- Parsley. Chewing parsley may briefly mask odor, but it does not treat an underlying dental or medical cause.
 
 # Bedbugs
 
