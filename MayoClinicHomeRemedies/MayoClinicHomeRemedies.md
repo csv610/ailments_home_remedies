@@ -1080,37 +1080,39 @@ Over-the-counter cough and cold medicines may provide temporary symptom relief, 
 
 # Cramps and charley horses
 
-A cramp, sometimes called a charley horse, is actually a muscle spasm - a sudden, involuntary contraction of one or more muscles into a painful knot. Overuse or strain of a muscle, dehydration, or simply holding a single position for a prolonged period may result in the muscle cramp.
+A muscle cramp, sometimes called a charley horse, is a sudden, involuntary tightening of a muscle that can cause pain and make the muscle feel hard. Cramps may occur after muscle overuse or strain or after holding a position for a long time. Dehydration, mineral imbalances, some medicines and certain health conditions may also contribute, but a cause is not always found.
 
-Almost everyone gets a cramp at some point in the course of day-to-day activities. For example, people who become fatigued and dehydrated while participating in sports in warm weather often complain of muscle cramps.
+Muscle cramps are common during or after exercise. In hot weather, cramping may occur along with heavy sweating and fluid loss, but dehydration is not the cause of every exercise-related cramp.
 
-Writer's cramp affecting the thumb and first two fingers of your writing hand results from using the same muscles to grip a pen or pencil for long periods. At home, you can develop cramps in your hand or arm after spending long hours using a paintbrush or garden tool.
+Writer's cramp is different from an ordinary muscle cramp. It is a task-specific movement disorder that can cause involuntary tightening or unusual postures of the hand or forearm while writing. If writing repeatedly causes involuntary hand movements or tightening, ask a health care provider for an evaluation. Prolonged gripping of a paintbrush or garden tool can also strain the hand or arm muscles.
 
 A common type of cramp - nocturnal cramps - occurs in your calf muscles or toes during sleep. The cause of this type of cramp is unknown but frequency seems to increase with age.
 
 ## Medical help
 
-Muscle cramps usually disappear on their own, and are rarely serious enough to require medical care. However, if you experience frequent and severe muscle cramps or if your cramps disturb your sleep, see your doctor.
+Muscle cramps are usually brief and improve on their own. Contact a health care provider if cramps are severe, frequent, last longer than about 10 minutes, disturb your sleep, or do not improve with stretching. Also seek advice if cramps come with numbness, muscle weakness, swelling, redness or warmth, or begin after starting or changing a medicine. Do not stop a prescribed medicine without medical advice.
+
+For heat-related cramps, seek medical care if they do not ease within an hour or if you have heart problems or follow a low-sodium diet. Confusion, fainting or altered behavior in the heat is an emergency; call emergency services.
 
 ## Home remedies
 
 If you have a muscle cramp, these actions may provide relief:
 
-- Gently stretch and massage a cramping muscle.
-- For lower leg (calf) cramps, put your weight on the leg and bend your knee slightly.
+- Stop the activity and gently stretch and massage the cramping muscle.
+- For a calf cramp, straighten the leg and gently pull your toes toward your shin. If you can stand safely, putting your weight on the cramped leg may also help.
 - For upper leg (hamstring) cramps, straighten your legs and lean forward at your waist. Steady yourself with a chair.
 - Apply heat to relax tense, tight muscles.
 - Apply cold to sore or tender muscles.
-- Drink plenty of water. Fluid helps your muscles function normally.
+- If you may be dehydrated, drink fluids. For cramps during exercise in hot weather, rest in a cool place and sip water or a sports drink. Avoid returning to strenuous activity for a few hours after heat cramps ease.
 
 ## Prevention
 
 To prevent muscle cramps:
 
-- Stretch your leg muscles daily, using the stretches for the Achilles tendon and calf as shown on here.
+- Stretch your calf muscles regularly. To stretch a calf, stand facing a wall with your hands on it. Step one foot back, keep that heel on the floor and lean toward the wall until you feel a gentle stretch. Hold briefly, then relax and repeat. Stretching before bed may help if you often get leg cramps at night.
 - Stretch your muscles carefully and gradually warm up before participating in vigorous activity.
-- Stop exercising as soon as a cramp begins.
-- Drink plenty of liquids every day. Fluids help your muscles contract and relax and keep muscle cells hydrated and less irritable. Drink fluids before any exercise activity.
+- If a cramp starts during exercise, stop and gently stretch the muscle before resuming activity.
+- Drink enough fluids to replace losses from sweating, especially during prolonged exercise or in hot weather. Staying hydrated is helpful for health, but it may not prevent every exercise-related cramp.
 
 # Croup
 
