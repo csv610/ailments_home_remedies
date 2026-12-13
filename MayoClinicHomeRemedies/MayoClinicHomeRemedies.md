@@ -2221,352 +2221,145 @@ Ask a healthcare professional or pharmacist before using motion-sickness medicin
 
 Choose a seat with less motion when possible: near the wings on a plane, near the center of a boat, or in the front passenger seat of a car. Face forward, look at the horizon or a stable distant object, keep your head supported and avoid reading or looking at screens. Fresh air and small, light meals may help; avoid excess alcohol and heavy, greasy meals. If you use a medicine, it generally works best before travel begins; follow the product label and ask a professional about timing and age-specific use.
 
-# Muscle strain
+# Muscle Strain
 
-A muscle can become strained or pulled - or even torn - when it is stretched unusually far or abruptly. This type of injury may also happen when muscles suddenly and powerfully contract.
-
-Muscle strains often occur in the lower back, in the hamstring muscle in the back of your thigh, or in the shoulder. A slip on the ice or lifting from an awkward position may cause the muscle strain. Strains can vary in their severity:
-
-- Mild. Causes pain and stiffness when you move. Symptoms will last a few days.
-- Moderate. Causes small muscle tears and more-extensive pain, swelling and bruising. Pain may last one to three weeks.
-- Severe. Muscle is torn or ruptured completely. You may have significant internal bleeding, swelling and bruising around the muscle. The muscle may not function at all. Seek immediate medical attention.
+A muscle strain is an injury to a muscle or tendon. It can happen when a muscle is stretched too far or contracts forcefully. Symptoms may include pain, tenderness, swelling, bruising, muscle spasms, weakness or limited movement. A severe tear can make it difficult or impossible to use the muscle.
 
 ## Medical help
 
-Seek medical help immediately if the area quickly becomes swollen and is intensely painful. Call your doctor if the pain, swelling and stiffness don't improve in two to three days or if you suspect a ruptured muscle or broken bone.
+Seek urgent medical care for severe or rapidly increasing pain or swelling, a visible deformity, inability to use or bear weight on the affected limb, numbness or tingling, or an injury that may involve a broken bone or complete tear. Arrange medical advice if symptoms worsen or are not improving after a few days.
 
 ## Home remedies
 
-To relieve symptoms of muscle strain:
+For a recent mild strain, protect the area and stop activities that worsen pain. For the first few days, apply a cold pack wrapped in cloth for 15 to 20 minutes at a time; never put ice directly on skin. A comfortable elastic wrap and raising the area may reduce swelling. The wrap should not cause numbness, tingling, increased pain or color change. Gentle movement is appropriate as symptoms allow; avoid prolonged complete rest. Return gradually to normal activity when movement is comfortable and strength is returning.
 
-- Follow the instructions for P.R.I.C.E. (see this discussion). The earlier the treatment, the speedier and more complete your recovery.
-- For extensive swelling, use cold packs several times each day throughout your recovery.
-- Don't apply heat when the area is still swollen.
-- Avoid the activity that caused the strain while the muscle heals.
-- Use over-the-counter pain medications as needed, such as ibuprofen (Advil, Motrin IB, others), naproxen (Aleve) and acetaminophen (Tylenol, others). Avoid using aspirin in the first few hours after the strain because aspirin may make bleeding more extensive. Don't give aspirin to children.
+Acetaminophen or a nonsteroidal anti-inflammatory drug such as ibuprofen may help, but follow the label and check with a clinician or pharmacist if you have other conditions, take other medicines, are pregnant, or are unsure what is safe for you. NSAIDs are not suitable for everyone. Do not give aspirin to children or teenagers unless a clinician directs it.
 
-# Nausea and vomiting
+# Nausea And Vomiting
 
-Nausea is a queasy feeling in your stomach that can be caused by many things, including a viral infection, headache, gallstones, food poisoning, motion sickness, radiation therapy, general anesthesia, pregnancy, dizziness, fear and anxiety, overeating, and exposure to strong odors. The list of potential causes goes on and on.
-
-Nausea often, but not always, leads to vomiting - a violent, forceful ejection of stomach contents through your mouth. With repeated vomiting, there comes a risk of dehydration and losing important electrolytes.
-
-Nausea and vomiting are common and uncomfortable but generally not serious. Infectious causes, such as viruses, can cause nausea and can also be associated with vomiting. Diarrhea, abdominal cramps, bloating and fever may accompany this condition.
+Nausea is an unsettled feeling in the stomach; vomiting is forceful emptying of the stomach through the mouth. Many conditions and medicines can cause these symptoms, including infections, food poisoning, migraine, motion sickness, pregnancy and medication effects. Repeated vomiting can lead to dehydration. Do not assume that vomiting is a stomach infection, particularly when it is severe, unusual or follows an injury.
 
 ## Medical help
 
-Contact your doctor if you're unable to drink anything for 24 hours, if vomiting persists beyond two or three days, if you become dehydrated, or if you vomit blood. Signs of dehydration include excessive thirst, dry mouth, little or no urination, severe weakness, dizziness, or lightheadedness. Vomiting may be a warning of more-serious underlying problems such as a concussion, gallbladder disease, ulcers, bowel obstruction or meningitis.
+Seek urgent medical care for blood or material that looks like coffee grounds in vomit, green vomit, severe or persistent abdominal pain, a severe headache or stiff neck, confusion, chest pain, fainting, or vomiting after a head injury. Get prompt advice if you cannot keep fluids down, have signs of dehydration (very little or dark urine, dry mouth, marked thirst, unusual sleepiness, weakness or dizziness on standing), symptoms are worsening, or vomiting lasts more than two days in an adult. Seek advice sooner for children and infants. Infants and young children can become dehydrated quickly. Seek prompt advice for repeated vomiting in an infant, fewer wet diapers, no tears, unusual drowsiness, or a sunken soft spot. Pregnancy, older age and significant medical conditions may also warrant earlier advice.
 
 ## Home remedies
 
-If a viral infection is the culprit, nausea and vomiting may last from a few hours to two or three days. Diarrhea and mild abdominal cramping also are common. To stay comfortable and prevent dehydration while you recover, try the following:
-
-- Don't eat or drink anything for a few hours until your stomach has had time to settle.
-- Try ice chips or small sips of weak tea, broths, clear soda (such as 7Up or Sprite) or noncaffeinated clear sports drinks to prevent dehydration. Consume 2 to 4 quarts (eight to 16 glasses) of liquid for 24 hours, taking frequent, small sips.
-- Try adding semisolid and low-fiber foods gradually - but stop eating if the vomiting returns. Try soda crackers, gelatin, plain toast, eggs, rice or chicken.
-- Avoid dairy products, caffeine, alcohol, nico-tine, and fatty or highly seasoned foods for a few days.
+Rest and take frequent small sips of water or an oral rehydration solution. A pharmacist or clinician can advise which solution is suitable, especially for a child. Drinking large amounts quickly may trigger more vomiting. When fluids stay down and appetite returns, resume food as tolerated; there is no need to fast or follow a restrictive diet. Avoid alcohol and foods or smells that worsen nausea. Do not give children sugary soft drinks or sports drinks as a substitute for oral rehydration solution.
 
 ## Infant care
 
-Most babies spit up food at least occasionally. Vomiting is a more forceful and disturbing action to your baby. It may lead to dehydration and weight loss if it's persistent.
+Continue breastfeeding, offering shorter, more frequent feeds if needed. For a formula-fed baby, ask a clinician about oral rehydration solution and how to use it; do not dilute formula. Because vomiting in babies can have causes that need medical assessment, contact the child's healthcare professional for repeated or forceful vomiting, green or bloody vomit, poor feeding, fewer wet diapers or unusual sleepiness. Do not withhold fluids for a prolonged period.
 
-- To prevent dehydration, let the baby's stomach rest for 30 to 60 minutes and then offer small amounts of liquid. If you're breast-feeding, let your baby nurse smaller amounts
-- more frequently. Offer bottle-fed babies a small amount of formula or an oral electrolyte solution such as Pedialyte.
-- If the vomiting doesn't recur, continue to offer small sips of liquid or the breast every 15 to 30 minutes.
+# Neck Pain
 
-# Neck pain
-
-Neck pain may involve muscles and nerves as well as cervical vertebrae and the disks that cushion them. Fortunately, most causes of neck pain aren't serious and can be treated with self-care.
-
-Common causes of neck pain include:
-
-- Poor posture. Whether leaning over a computer or hunched over a workbench, poor posture can strain muscles.
-- Muscle strain. Overuse, such as twisting and turning your head, can trigger muscle strains. Even gritting your teeth can strain neck muscles.
-- Worn joints. Your neck joints tend to experience wear and tear with age, which can cause osteoarthritis.
-- Nerve compression. A so-called 'pinched nerve' can occur when the space around your neck's vertebrae is reduced.
-- Injury. Whiplash injuries, when the head is jerked sharply back and forth, stretches the soft tissues of the neck beyond their typical range of motion.
-- Disease. Neck pain may be a symptom of disease, such as rheumatoid arthritis or meningitis.
+Neck pain may involve muscles, nerves, joints, vertebrae or the disks between them. Common causes include muscle strain from posture or overuse, age-related joint changes, nerve compression and injury. Less often, neck pain is related to another illness.
 
 ## Medical help
 
-Sometimes neck pain can signify something more serious. Seek immediate medical care if you experience:
-
-- Shooting pain into your shoulder or down your arm
-- Numbness or loss of strength in your arms or hands
-- Change in bladder or bowel habits
-- Inability to touch your chin to your chest
+Seek emergency care for severe neck pain after an accident or fall, new arm or leg weakness, trouble walking, sudden loss of coordination, or severe neck stiffness with fever, severe headache, confusion or light sensitivity. Seek prompt medical advice for numbness or tingling, pain radiating into an arm, or worsening symptoms. New bladder or bowel problems with neck pain require emergency assessment. Arrange an evaluation if pain is not improving after a few weeks or substantially limits daily activities.
 
 ## Home remedies
 
-Self-care measures to relieve neck pain include:
+Keep gently active as tolerated; prolonged bed rest can increase stiffness. Try a wrapped cold pack or gentle heat for short periods, choosing whichever feels better and protecting your skin. Gentle, comfortable neck movement may help; stop if it causes sharp pain, dizziness, numbness or weakness. Take breaks from prolonged computer or phone use and keep the screen near eye level. Avoid holding a phone between your ear and shoulder. A supportive pillow and a comfortable sleep position may help.
 
-- Pain relievers. Try over-the-counter pain relievers, such as aspirin, ibuprofen (Advil, Motrin, others), naproxen (Aleve) and acetaminophen (Tylenol, others).
-- Alternate heat and cold. Reduce inflammation by applying an ice pack or ice wrapped in a towel for up to 20 minutes several times a day. Or alternate the cold treatment with heat. Try taking a warm shower or using a heating pad on a low setting. Heat can help relax sore muscles, but it sometimes aggravates inflammation, so use it with caution.
-- Rest. Lie down from time to time to give your neck a rest from holding up your head. Avoid prolonged rest, since too much inactivity can increase stiffness in the neck muscles.
-- Do gentle stretching. Gently move your neck to one side and hold it for 30 seconds. Stretch your neck in as many directions as the pain allows. This may help alleviate some of the pain.
-- Take frequent breaks. This is especially helpful if you drive long distances or work long hours at your computer. Keep your head back, over your spine, to reduce strain. Avoid gritting your teeth.
-- Adjust your computer. Make sure your desk, chair and computer are aligned so the computer monitor is at eye level. When you sit, your knees should be slightly lower than your hips. Use your chair's armrests.
-- Be wise with your phone. Avoid tucking the phone between your ear and shoulder as you talk. If you use the phone a lot, get a headset.
-- Avoid sleeping on your stomach. This position puts stress on your neck. Choose a pillow that supports the natural curve of your neck.
+Over-the-counter pain relievers may help, but use them only as directed and check with a clinician or pharmacist if you have medical conditions, take other medicines, are pregnant, or are uncertain whether they are safe. Do not force stretches or manipulate the neck after an injury.
 
 # Nosebleeds
 
-The lining of your nose contains tiny blood vessels that lie close to the surface and are easily damaged, which may cause bleeding. Most often, nosebleeds are a nuisance and not a true medical problem.
-
-The most common causes of nosebleeds are:
-
-- Dry air - when your nasal membranes are dry, they're more susceptible to bleeding
-- Nose picking
-
-Other causes of nosebleeds include sinusitis, allergies, the common cold, a foreign body in the nose, trauma, exposure to chemical irritants, such as ammonia, and taking blood thinners, such as warfarin (Coumadin) and heparin.
-
-Rarely, frequent nosebleeds may indicate a serious condition such as a bleeding disorder or leukemia. See your doctor to rule out these conditions if you experience frequent nosebleeds along with easy bruising and bleeding elsewhere in your body.
+Small blood vessels near the surface inside the nose can bleed when irritated or injured. Dry air, nose picking, forceful nose blowing, colds and allergies are common triggers. Injury and medicines that affect blood clotting can also contribute. Frequent nosebleeds deserve assessment, especially if you also bruise easily or bleed elsewhere.
 
 ## Medical help
 
-Seek medical care if:
-
-- You have frequent nosebleeds
-- The bleeding lasts for more than 20 minutes and is not slowing
-- The bleeding is rapid or the amount of blood loss is great
-- Bleeding begins by trickling down the back of your throat
-- Other body sites are bruised or bleeding
-- The nosebleed follows an accident, a fall or an injury to your head, including trauma that may have broken your nose
+Seek urgent medical care if bleeding is heavy, causes weakness or dizziness, follows a significant head injury, or has not stopped after 15 to 20 minutes of uninterrupted firm pressure. Get medical advice for recurrent nosebleeds, a bleeding disorder, or use of a blood-thinning medicine. Do not stop a prescribed blood thinner without medical advice.
 
 ## Home remedies
 
-## To treat a nosebleed:
+To stop a nosebleed, sit upright, lean forward and breathe through your mouth. Pinch the soft part of the nose just above the nostrils continuously for 10 to 15 minutes by the clock; do not release pressure to check early. Spit out blood that reaches the mouth. If bleeding continues, keep pressure on and seek urgent care; do not tilt the head back or lie flat.
 
-- Sit upright and lean forward. By remaining upright, you reduce blood pressure in the veins of your nose. This discourages further bleeding. Sitting forward will help you avoid swallowing blood, which can irritate your stomach.
-- Pinch the soft part at the bottom of your nose with your thumb and index finger and breathe through your mouth. Continue to pinch for five to 10 minutes. This maneuver puts pressure on the bleeding point and often stops the flow of blood.
+After it stops, avoid picking or blowing the nose and strenuous activity for the rest of the day if possible. To reduce dryness, consider a saline nasal spray or gel and use a clean humidifier. Avoid putting tissues or cotton swabs into the nostril. If nosebleeds recur, ask a clinician about prevention and whether medicines or nasal products could be contributing.
 
-## To prevent a resumption of bleeding:
+# Object In Ear
 
-- Don't blow your nose or bend down until several hours after the bleeding episode. Keep your head higher than the level of your heart. Don't pick your nose.
-- If re-bleeding occurs, gently blow out to clear your nose of blood clots, and spray both nostrils with a decongestant nasal spray containing oxymetazoline (Afrin, others) or phenylephrine (Neo-Synephrine). Pinch your nose again for 10 minutes.
-
-## To prevent nosebleeds:
-
-- Increase the humidity of the air you breathe in your home. A humidifier or vaporizer can help keep your nasal membranes moist.
-- Over-the-counter saline nasal spray or gel may help, especially during winter months.
-- Avoid placing anything in your nose, including tissue, cotton swabs or fingers.
-
-# Object in ear
-
-A foreign object becoming stuck in the ear is a relatively common problem. Children, in particular, have a penchant for sticking eraser tips, small toys, dried beans or other pieces of food into their ear canals - they may not know any better or they're simply curious about what will happen.
-
-When an object becomes stuck in the ear, it's important for you and your child to stay calm and assess the situation. There may be some pain and temporary hearing loss but, in general, the object can be safely removed with minimal discomfort.
+Small objects can become lodged in the ear canal, particularly in children. A foreign object can cause pain, bleeding, discharge or reduced hearing. Do not assume that an object is harmless or that it can be safely removed at home.
 
 ## Medical help
 
-If these methods fail or the person continues to experience pain in the ear, hearing loss or a sensation of something lodged in the ear, seek medical assistance.
+Get urgent medical care if a button battery or magnet may be in the ear, or if there is severe pain, bleeding, discharge, sudden hearing loss, dizziness, or concern that the eardrum is injured. A battery in the ear requires immediate assessment even if there are no symptoms. Contact a healthcare professional if an object is lodged or does not come out easily.
 
 ## Home remedies
 
-If an object becomes lodged in the ear, follow these steps:
+Do not insert fingers, cotton swabs, tweezers or other tools into the ear, and do not try to flush the canal. These can push the object deeper or injure the ear. If the object is loose at the opening, tilt the affected ear downward and let gravity help; do not shake or strike the head. Do not use oil or drops unless a healthcare professional specifically advises it. Oil may be unsafe if the eardrum is perforated or the object is not an insect. Arrange professional removal rather than repeated home attempts.
 
-- Don't probe the ear with a tool. Don't attempt to remove the foreign object by probing with a cotton swab, matchstick or any other tool. To do so is to risk pushing the object farther into the ear and damaging the fragile structures of the middle ear.
-- Remove the object if possible. If the object is clearly visible, is pliable and can be grasped easily with tweezers, gently remove it.
-- Try using the pull of gravity. Tilt the head to the affected side. Don't strike the person's head, but shake it gently in the direction of the ground to try to dislodge the object.
-- If the foreign object is an insect, try using oil. Tilt the person's head so that the ear with the offending insect is turned upward. Try to float the insect out by pouring mineral oil, olive oil or baby oil into the ear. The oil should be warm but not hot. You can ease entry of the oil by straightening the ear canal. Pull the earlobe gently backward and upward. The insect should suffocate and may float out in the oil bath. Don't use oil to remove any object other than an insect. Don't use this method if there's any suspicion of a perforation in the eardrum (pain, bleeding or discharge from the ear).
+# Object In Eye
 
-# Object in eye
-
-Most everyone will get a foreign object in an eye at some point. Often, it's a loose eyelash or a dirt speck blown by the wind. The eye often is able to clear itself by tearing up and blinking.
-
-At other times, the eye doesn't clear itself so easily and you may need assistance. On these occasions, follow the guidelines listed on this page.
-
-You may experience minor discomfort, such as a mild scratchy feeling, in the eyeball after the object has been removed. If you continue to feel discomfort after a day or two, seek medical assistance.
-
-If the object is embedded in the eyeball, don't attempt to remove the object and don't rub the eye. Cover both eyes with a soft pad and seek emergency medical care.
+A loose eyelash or dust speck may clear with blinking or gentle rinsing. Scratching of the eye can leave a gritty feeling even after a particle is gone.
 
 ## Medical help
 
-Seek emergency medical help when:
-
-- You can't remove the object
-- The object is embedded in the eyeball
-- The person is experiencing abnormal vision
-- Pain, vision problems or redness persists
+Get emergency care for a sharp or high-speed object, an object embedded in the eye, a cut, severe pain, a change in vision, or inability to open or move the eye. Do not press on or remove an embedded object; loosely shield the eye and seek emergency care. For a chemical splash, begin rinsing immediately with plenty of clean, lukewarm running water for at least 20 minutes while arranging urgent medical advice. Bring the product container if possible. Seek care if discomfort, redness, light sensitivity or blurred vision persists or worsens.
 
 ## Home remedies
 
-## Clearing your own eye
+Wash your hands. For a loose particle, blink several times or gently rinse the open eye with clean, lukewarm water or sterile saline. Use a gentle flow; do not rub the eye or touch its surface with tools, cotton swabs or fingers. If the particle does not rinse away, or closing the eye is difficult, get medical help. Avoid contact lenses until the eye has recovered or an eye-care professional says they are safe to wear.
 
-- If it's a minor issue, such as small particles of dust, blinking several times may remove the particles.
-- If blinking doesn't work, try to flush the object out of your eye with clean, lukewarm water or saline solution. Use an eyecup or small clean glass. Position the glass with its rim resting on the bone of your eye socket and pour the fluid in, keeping the eye open.
+# Oral Thrush
 
-## Clearing someone else's eye
-
-- Wash your hands. Seat the person in a well-lighted area.
-- Examine the eye to find the object. Gently pull the lower lid down and ask the person to look up. Then hold the upper lid while the person looks down.
-- If the object is floating in the tear film or on the surface of the eye, try flushing it out. If you're able to remove the object, flush the eye with a saline solution or clean, lukewarm water.
-
-## Don'ts
-
-- Don't rub the eye, and don't apply patches or ice packs to the eye.
-- Don't try to remove an object that's embedded in the eyeball.
-- Don't try to remove any object that makes closing the eye difficult.
-
-# Oral thrush
-
-Oral thrush (candidiasis) is an infection caused by a fungus that accumulates in your mouth. Symptoms may include creamy-white soft patches in your mouth or throat, lesions with a cottage cheese-like appearance, pain, slight bleeding if the lesions are rubbed or scraped, cracking at the corners of your mouth, a cottony feeling in your mouth, or loss of taste.
-
-Oral thrush is most common among babies, young children and older adults. It often occurs when your immune system is weakened by disease or drugs such as prednisone, or when antibiotics disturb the natural balance of microorganisms in your body.
-
-Oral thrush is a minor disorder if you're healthy, but it may be a sign of a weakened immune system. In this case, symptoms may be more severe and harder to control.
+Oral thrush (oral candidiasis) is an overgrowth of Candida yeast in the mouth. It may cause white patches, soreness, altered taste or cracking at the corners of the mouth. White patches can have other causes, so appearance alone cannot confirm thrush. Risk is higher in infants, people who wear dentures, use antibiotics or inhaled corticosteroids, or have diabetes or a weakened immune system.
 
 ## Medical help
 
-If you or your baby develops painful white lesions inside the mouth, see your doctor or dentist. If thrush develops in older children or adolescents who have no other risk factors, seek medical care. An underlying condition such as diabetes may be the cause.
+Ask a healthcare professional or dentist to assess suspected thrush, especially if it is a first episode, affects an infant, recurs, or occurs with a weakened immune system. Seek prompt advice for pain or difficulty swallowing, poor feeding or dehydration in a baby, or a white patch that does not wipe away or persists. Treatment usually requires an antifungal medicine selected for the person and the cause; do not use leftover prescription medicine.
 
 ## Home remedies
 
-These suggestions may help during an outbreak of oral thrush:
+Keep the mouth and teeth clean, clean dentures as directed and remove them at night if advised. After using an inhaled corticosteroid, rinse the mouth with water and spit it out; use a spacer if recommended for the inhaler. These measures help reduce risk but do not replace antifungal treatment when needed. For an infant, follow the clinician's advice and clean or sterilize bottle nipples and pacifiers according to their instructions. If breastfeeding and either parent or baby has symptoms, ask a clinician about evaluation and care for both. Saltwater rinses may soothe an adult's mouth but should not be swallowed and are not a cure.
 
-- Practice good oral hygiene. Brush at least twice a day and floss at least once. Replace your toothbrush frequently until the infection clears up. Avoid mouthwash or sprays.
-- Try warm saltwater rinses. Dissolve 1/2 teaspoon of salt in 1 cup of warm water. Swish the rinse and then spit it out, but don't swallow.
-- Keep baby equipment clean. If your baby develops thrush, clean pacifiers and bottle nipples with a 50 percent vinegar and water solution. If you use a breast pump, use the vinegar solution to clean detachable parts that come in contact with your milk.
-- Use nursing pads. If you're breast-feeding and develop a fungal infection, this will help prevent the fungus from spreading to your clothes. Look for pads that don't have a plastic barrier, which can encourage growth of the fungus.
-
-## Prevention
-
-The following measures may help prevent fungal infections from occurring:
-
-- Rinse your mouth. If you have to use a corticosteroid inhaler, be sure to rinse your mouth with water or brush your teeth after taking your medication.
-- Eat yogurt. Eat fresh-culture yogurt containing Lactobacillus acidophilus or bifidobacterium or take
-
-acidophilus capsules when you take antibiotics.
-
-- Don't ignore vaginal yeast infections. Treat them immediately.
-- See your dentist regularly - especially if you have diabetes or wear dentures. Ask your dentist how often you need to schedule a visit. Brush and floss your teeth as often as your dentist recommends. If you wear dentures, be sure to clean them every night.
-- Watch what you eat. Try limiting the amount of sugar- and yeast-containing foods you consume. These foods may encourage fungal growth.
+Do not rely on yogurt, probiotic supplements, dietary restrictions or vinegar mixtures to treat or prevent thrush; evidence does not support them as substitutes for diagnosis and appropriate care.
 
 # Osteoporosis
 
-Osteoporosis is a disease that causes your bones to become weak and brittle - so brittle that a minor fall or even mild stress (like bending over or coughing) can fracture a bone. Most of these fractures will occur in the spine, hip or wrist.
-
-Although it's often thought of as a women's disease, osteoporosis affects men as well. And aside from people who have osteoporosis, many others have low bone density that puts them at greater risk of osteoporosis.
-
-To understand osteoporosis, it helps to be aware of the bone remodeling process taking place in your body. Bone continuously changes - new bone is made and old bone is broken down. When you're young, your body builds new bone faster than old bone breaks down.
-
-You generally reach your peak bone mass in your late 20s to early 30s. After that, bone remodeling changes - you begin to lose slightly more bone than you gain. Your likelihood of developing osteoporosis depends on the bone mass you attained by early adulthood, and how rapidly you lose it later.
-
-In the early stages of bone loss, there is usually no indication of a problem. But once your bones are weakened by osteoporosis, signs and symptoms may include:
-
-- Back pain
-- Loss of height
-- Stooped posture
-- Fracture of the vertebra, wrist, hip or other bone
-
-## Daily calcium
-
-The 2015-2020 Dietary Guidelines for Americans lists the following recommended dietary allowances (RDAs) for calcium:
-
-- Ages 1 to 3 years - 700 mg
-- Ages 4 to 8 years - 1,000 mg
-- Ages 9 to 18 years - 1,300 mg
-- Ages 19 to 50 years - 1,000 mg
-- Age 51 to 70 years - 1,000 mg (men) or 1,200 (women)
-- Age 71 and older - 1,200 mg
+Osteoporosis weakens bones and increases the chance of fractures, often in the hip, spine or wrist. It usually causes no symptoms until a fracture occurs. A prior low-trauma fracture, older age, some medical conditions and some medicines can raise risk. Diagnosis and treatment require clinical assessment; lifestyle measures alone are not a substitute for prescribed osteoporosis treatment.
 
 ## Risk factors
 
-A diet lacking in calcium, phosphorus and other minerals (along with vitamin D) is a critical factor in the development of osteoporosis. If your bones have too little of these minerals, they become weak and brittle. You'll have a lower peak bone mass and accelerated bone loss later in life.
-
-A number of other factors increase the likelihood that you'll develop osteoporosis. They include:
-
-- Being female
-- Getting older
-- Having a family history of the disease
-- Being of Caucasian or Asian descent
-
-## Having a small body frame
-
-Other risk factors include being inactive, tobacco use, having an eating disorder, excessive alcohol consumption and the use of certain medications such as corticosteroids.
+Risk depends on factors including age, sex, family history, body size, prior fractures, smoking, alcohol use, nutrition, physical activity, medical conditions and medicines such as long-term glucocorticoids. Screening recommendations vary by country and individual risk. In the United States, the USPSTF recommends screening women 65 and older and postmenopausal women under 65 who are at increased risk; evidence is insufficient for population-wide screening of men. People with a fragility fracture, a bone-affecting condition or long-term bone-affecting medicine should discuss assessment with a clinician.
 
 ## Medical help
 
-Because osteoporosis rarely causes signs and symptoms until it's advanced, bone density testing is recommended if you are:
-
-- A woman older than age 65 or a man older than age 70, regardless of risk factors
-- A postmenopausal woman with at least one risk factor
-- A man between ages 50 and 70 who has at least one risk factor
-- Older than age 50 with a history of a broken bone
-- A man or woman and take medications, such as prednisone, aromatase inhibitors or anti-seizure drugs
-- A postmenopausal woman who has recently stopped taking hormone therapy
-- A woman who experienced early menopause
+Discuss bone-density testing if you are in a group recommended for screening or have risk factors. Seek care after a suspected fracture. New severe back pain, loss of height or a newly stooped posture warrants medical assessment because a spinal fracture can occur with little trauma.
 
 ## Home remedies
 
-The following suggestions may help relieve symptoms and prevent osteoporosis:
+Aim for adequate calcium from food first; supplements may be used to fill a dietary shortfall after discussing individual needs, kidney-stone history and medicine interactions with a clinician. In the United States, the recommended calcium intake is 1,000 mg daily for adults age 19 to 50 and men age 51 to 70, and 1,200 mg for women age 51 and older and all adults over 70; needs differ by age and sex, and these amounts include food and supplements. Avoid routinely exceeding the recommended intake. The U.S. recommended vitamin D intake is 600 IU daily through age 70 and 800 IU after age 70 for healthy adults, but treatment needs vary. Supplementation is not automatically necessary for everyone, and high doses can be harmful. Ask a clinician about testing or supplements when risk or deficiency is a concern.
 
-## Posture
+Use regular weight-bearing and muscle-strengthening activity suited to your ability. Balance training and measures to reduce falls can help lower fracture risk. Avoid smoking and limit alcohol. Good lighting, secure rugs, appropriate footwear and review of medicines that cause dizziness may reduce falls. If osteoporosis is diagnosed, follow the treatment plan and exercise advice from your healthcare team.
 
-Good posture puts less stress on your spine. When you sit or drive, place a rolled towel in the small of your back. Don't lean over while reading or doing handwork. When lifting, bend at your knees, not your waist, and lift with your legs, keeping your upper back straight.
+# Pink Eye
 
-## Calcium
-
-See this table for recommendations for daily amounts of calcium in your diet.
-
-Dairy products are one, but by no means the only, source of calcium. Almonds, broccoli, spinach, cooked kale, canned salmon with the bones, sardines and soy products, such as tofu and tempeh, also are rich in calcium.
-
-If you find it difficult to get enough calcium, consider taking calcium supplements. The Institute of Medicine recommends taking no more than 2,500 mg of calcium daily.
-
-## Vitamin D
-
-Getting adequate amounts of vitamin D is just as important as calcium. Scientists don't yet know the optimal daily dose of vitamin D, but experts generally recommend that adults get between 800 and 1,200 international units (IUs) daily.
-
-Many people get enough vitamin D from sunlight, but this may not be a good source for everyone. Although vitamin D is present in oily fish, such as tuna and sardines, and in egg yolks, you probably don't eat these on a daily basis. Vitamin D supplements are a good alternative. Exercise Exercise will benefit your bones no matter at what age you start, but you'll gain the most benefits if you start exercising regularly when you're young and continue to exercise throughout your life. Combine strength training with weight-bearing exercises. Strength training will help strengthen your arms and upper spine. Weight-bearing exercises, such as walking, jogging, stair climbing, skipping rope, skiing and impact-producing sports, mainly affect your legs, hips and lower spine. Don't smoke Smoking may increase bone loss. Avoid excessive alcohol Drinking more than two alcoholic drinks daily may decrease bone formation and reduce your body's ability to absorb calcium.
-
-# Pink eye
-
-Pink eye, also known as conjunctivitis, is an inflammation or infection of the transparent membrane lining your eyeball. The inflammation causes small blood vessels in the membrane to become more prominent, causing the whites of your eyes to take on a pink or red color.
-
-The condition generally results from a virus or bacteria. Sometimes, it may be due to an allergic reaction. Both viral and bacterial forms are very contagious. Adults and children can develop either type of pink eye, but the bacterial form is more common in children than in adults.
-
-Symptoms of pink eye include redness, itchiness or a gritty feeling in the affected eye, as well as tearing and discharge, blurred vision, and sensitivity to light.
-
-Eyedrops or ointment prescribed by a doctor can treat bacterial pink eye, but there's no treatment for the viral form. Like the common cold, the condition has to run its course. Pink eye generally remains contagious as long as there's tearing and discharge continues to form on the eye.
-
-## Viral or bacterial?
-
-You may be able to determine the type of pink eye you have by the discharge.
-
-- Viral type. Discharge is usually watery and clear.
-- Bacterial type. Discharge is often a thick, yellow-green matter.
+Pink eye (conjunctivitis) is inflammation of the membrane covering the white of the eye and inner eyelid. Causes include viruses, bacteria, allergens, irritants and other eye conditions. Redness, tearing, itching, discharge and a gritty feeling can occur, but symptoms overlap and do not reliably identify the cause. Viral and bacterial conjunctivitis can spread; allergic conjunctivitis is not contagious.
 
 ## Medical help
 
-If you think you may have bacterial conjunctivitis, or you have eye pain or your vision is affected, see your doctor. Also see a doctor if your symptoms worsen.
+Seek prompt medical care for eye pain, light sensitivity, blurred or reduced vision, intense redness, worsening symptoms, or a red eye in a contact-lens wearer. A newborn with a red or draining eye needs urgent medical assessment. Get advice if symptoms do not improve or you have a weakened immune system. Antibiotics do not treat viral conjunctivitis, and a clinician can determine whether they are appropriate for bacterial infection.
 
 ## Home remedies
 
-Take these steps:
+Apply a clean, cool or warm compress to closed eyelids for comfort; use a separate clean cloth for each eye. Gently clean discharge with a clean damp cloth, wash hands often, avoid rubbing the eyes and do not share towels, eye drops or makeup. Avoid contact lenses until symptoms have resolved and an eye-care professional says they are safe to resume. Replace disposable lenses and cases used during infection; clean reusable lenses as directed. Avoid using leftover prescription drops or someone else's eye medicine.
 
-- Apply a warm compress. Soak a clean, lint-free cloth in warm water, squeeze it dry and place it over your gently closed eyelid. Do this several times daily. In case of allergic conjunctivitis, use a cold compress.
-- Control its spread. To prevent it from spreading to the other eye or to other people, keep your hands away from your eyes and wash your hands frequently. Also change your washcloth and towel daily. Get rid of eye cosmetics, particularly mascara.
-- Don't wear contacts. If you wear disposable contacts, throw out your current pair. Disinfect nondisposable types thoroughly. Wait until your eyes are no longer red and you don't have any discharge before wearing contacts again.
+# Poison Ivy Rash
 
-# Poison ivy rash
-
-Contact with the poison ivy plant - or its cousins, poison oak and poison sumac - usually causes red, swollen skin, blisters and severe itching. An oily resin triggers the reaction after direct contact between the plant and your skin, but the resin can transfer easily to skin from exposed clothing or pet hair.
-
-Poison ivy rash typically develops within 12 to 48 hours after exposure. Its severity depends on the amount of resin that gets on your skin. Symptoms usually last for a week or two, but may last longer in people who are more sensitive to poison ivy. Some people experience scarring.
+Poison ivy, poison oak and poison sumac can cause an itchy, blistering rash after skin contact with urushiol, the plants' oily resin. The oil can transfer from clothing, tools or animal fur to skin. The rash is an allergic reaction and does not spread from blister fluid, although oil left on an item can cause a new exposure.
 
 ## Medical help
 
-If you have a severe reaction, or your eyes, face or genital area is involved, contact your doctor. Also seek medical help if the blisters begin to ooze pus or you develop a fever greater than 100 F.
+Seek urgent care for trouble breathing or swallowing, facial swelling, or a rash involving the eyes, mouth or genitals. Contact a clinician for a widespread or severe rash, signs of infection such as increasing pain, warmth or pus, fever, or uncertainty about the cause. People with significant medical conditions or a rash that is not improving should also seek advice.
 
 ## Home remedies
 
-To reduce signs and symptoms that accompany a poison ivy rash:
+As soon as possible after exposure, gently wash skin with soap and plenty of cool or lukewarm water; clean under fingernails without scrubbing hard. Remove clothing and wash it separately. Wearing gloves, wash tools and other objects that may carry the oil; rinse pets that may have plant oil on their fur. A bath or shower after the oil is removed does not spread the rash.
 
-- Wash up quickly. Washing the poison ivy resin off your skin with soap soon after exposure may avert a skin reaction. Be sure to wash under your fingernails. Don't take a bath this can spread the resin to other parts of your body.
-- Try not to scratch. Once the rash has broken out, over-thecounter products such as corticosteroid creams, calamine lotion or creams containing menthol can help ease itching.
-- Cool the itch. Place cool, wet compresses on the rash for 15 to 30 minutes several times a day. Cool-water tub soaks with baking soda (1/2 to 1 cup) or colloidal oatmeal (Aveeno) also may help.
-- Prevent infection. Cover open blisters with sterile gauze.
-- Try antihistamines at night. Oral antihistamines may help you sleep better at night.
+For an itchy mild rash, use cool wet compresses, calamine or a short course of over-the-counter hydrocortisone as directed on the label. Colloidal oatmeal baths may soothe itching. Do not scratch or break blisters. Oral antihistamines may help with sleep but can cause drowsiness; follow the label and use extra caution for children, older adults and people taking sedating medicines. Avoid topical antihistamine products, which may irritate skin.
 
 # Premenstrual syndrome (PMS)
 
