@@ -1831,468 +1831,139 @@ Seek urgent care for severe or worsening abdominal pain, marked swelling with vo
 
 # Gout
 
-Gout is a complex form of arthritis characterized by sudden, severe attacks of pain, redness and tenderness in your body's joints. It may affect your feet, ankles, knees, hands and wrists, but most often occurs at the base of your big toe.
-
-Gout develops when there is a high level of uric acid in your blood. As a result, sharp, needle-like urate crystals form in a joint or surrounding tissue that cause pain and swelling.
-
-An acute attack of gout can wake you up in the middle of the night feeling like your big toe is on fire. The affected joint is hot, swollen and so tender that even the weight of the bedsheet on it seems intolerable.
-
-Gout can affect anyone. In general, men are more likely to develop it. But women be-come increasingly susceptible to gout after they reach menopause.
-
-Risk factors include obesity, excessive alcohol use, medical conditions such as high blood pressure, high cholesterol and diabetes, and having a family history of gout.
+Gout is an inflammatory arthritis caused by urate crystals in a joint. It often causes sudden, severe pain, warmth, redness and swelling, commonly at the base of the big toe, but it can affect other joints. High uric acid can contribute to gout, but a blood test alone cannot confirm or rule out an acute attack. A first episode or an unusual hot, swollen joint needs medical assessment because infection and other conditions can look similar.
 
 ## Medical help
 
-Seek medical care immediately if you develop a fever and the joint becomes hot and inflamed. This can be a sign of infection.
+Contact a clinician promptly for a first suspected attack, a new or worsening flare, or if your usual treatment is not helping. Seek urgent care for a hot, swollen joint with fever or chills, as joint infection is an emergency. A clinician can recommend an anti-inflammatory medicine such as an NSAID, colchicine or a corticosteroid based on your health and other medicines. Do not start or stop prescription gout treatment without medical advice.
 
-## Home remedies
+## Home care and prevention
 
-Gout is treatable, and there are ways to reduce the risk that gout will recur. Here are guidelines that are recommended during a gout attack:
+During a flare, rest the joint, raise it if comfortable and apply a cloth-wrapped cold pack for short periods. Drink fluids regularly, unless you have been told to restrict fluids; avoid alcohol during a flare. If you already take a urate-lowering medicine such as allopurinol, do not stop it during a flare unless your prescriber tells you to.
 
-- Drink 8 to 16 cups of fluid each day, with at least half being water.
-- Avoid alcohol.
-- Limit your daily intake of protein from lean meat, fish and poultry to 4 to 6 ounces. Add protein to your diet with sources such as low-fat or fat-free dairy products and nut butters.
-- Avoid foods that increase uric acid in your bloodstream. These include organ meats and certain seafoods (including anchovies, herring and sardines, mussels and scallops).
-- Avoid products containing high-fructose corn syrup.
-- Maintain a healthy weight.
-
-## Alternative treatments that may help
-
-Since few alternative treatments have been studied in clinical trials, it's difficult to assess whether they're actually helpful for gout pain. The strategies that have been studied include:
-
-- Coffee. Studies have found an association between coffee drinking - both regular and decaffeinated coffee - and lower uric acid levels in your blood, although no study has determined how or why coffee may have this effect.
-- Vitamin C. Supplements containing vitamin C may reduce the levels of uric acid in your blood. However, vitamin C hasn't been studied specifically as a treatment for gout. Don't assume that if a little vitamin C is good for you, then lots is even better. In fact, megadoses of vitamin C may increase your body's uric acid levels. In place of supplements, you can increase your vitamin C intake by eating more fruits and vegetables, especially oranges.
-- Cherries. Studies show an association between cherries and lower levels of uric acid in your blood, but it isn't clear if the cherries have any effect on the signs and symptoms. Eating cherries and other dark-colored fruits, such as blackberries, blueberries, raspberries and purple grapes, may be a safe way to supplement gout treatment, but discuss this strategy with your doctor first.
+Long-term prevention may require prescription medicine and follow-up blood tests; dietary changes alone often do not control gout. A balanced eating pattern, gradual weight management if needed, and limiting alcohol (especially beer), sugary drinks and frequent large servings of organ meats or some seafood may reduce flares for some people. Do not take vitamin C or other supplements as a gout treatment without discussing them with a clinician.
 
 # Headache
 
-Headache is pain in any region of the head. It may be focused at one or both sides of the head, radiate across the head from a single point or have a viselike quality. The pain may be sharp, throbbing or dull. Symptoms may appear gradually or suddenly, and last for less than an hour or for several days.
-
-Headaches are the most commonly reported medical complaint. They may point to an underlying medical condition but that situation is rare. About 90 percent of all headaches have no underlying cause. These so-called primary headaches may be the result of dysfunction or overactivity of the painsensitive features in your head - nerves, blood vessels, muscles - or of chemical activity in the brain.
-
-The three best-known types of primary headache are:
-
-## Tension-type
-
-This is the most common type of headache, and yet its causes aren't wellunderstood. The pain is generally mild to moderate and diffuse - many people describe feeling as if there's a tight band wrapped around their heads. Headaches can last from 30 minutes to a week.
-
-## Migraine
-
-Migraines are chronic headaches that can last for hours or even days. The pain is moderate to severe, often with a pulsating or throbbing quality.
-
-Symptoms can be so severe that all you can think about is finding a dark, quiet place to lie down.
-
-Some migraines are preceded, or accompanied, by sensory warning signs (auras), such as flashes of light, blind spots, or tingling in the arm or leg. The headache is often accompanied by nausea, vomiting and extreme sensitivity to light, odor and sound.
-
-## Cluster
-
-A cluster headache is one of the most painful types of headache. Excruciating pain, generally located in or around the eye, strikes quickly, and usually without warning.
-
-A striking feature of cluster headaches is that attacks occur in cyclical patterns, or clusters - giving the condition its name. Bouts (cluster periods) may last from weeks to months, followed by long periods of remission.
+Headache is pain in any part of the head. Common primary headache disorders include tension-type headache, migraine and cluster headache. Migraine can cause moderate to severe throbbing pain, nausea and sensitivity to light or sound; some people have temporary visual or sensory symptoms called aura. A new, changing or frequent headache pattern should be assessed rather than assumed to be a routine headache.
 
 ## Medical help
 
-If self-care doesn't help after one or two days, see your doctor. He or she will try to determine the type and cause of your headache and exclude other possible sources of pain with a variety of tests. Seek emergency care if the headache is the worst headache of your life or is associated with weakness, slurred speech or fainting.
+Get emergency care for a sudden, extremely severe headache; a headache that persists for several days; a headache with weakness, numbness, trouble speaking, confusion, fainting or seizure; or one with fever and stiff neck. Seek prompt advice for a new headache during pregnancy or after childbirth, after a head injury, with vision loss or a red painful eye, or if headaches steadily worsen. Arrange an appointment for recurrent headaches or if you need pain medicine more than two days a week; frequent use can cause medication-overuse headaches.
 
 ## Home remedies
 
-## For tension-type headaches
+For an occasional familiar headache, rest in a quiet, dim room, drink fluids if thirsty, eat regularly and try a cool cloth or gentle relaxation. Keep a diary of headache days, symptoms, sleep, meals and possible triggers; triggers differ from person to person. Use an over-the-counter pain reliever only if it is safe for you and follow the label. Do not combine products containing the same ingredient or exceed the dose. Ask a clinician or pharmacist before using pain medicines if you are pregnant, have kidney, liver, stomach or bleeding problems, take blood thinners, or treat a child. Do not use opioids for routine headaches unless specifically prescribed.
 
-- Try massage, hot or cold packs, a warm shower, rest, or other relaxation techniques.
-- Try a low dose of aspirin (adults only), acetaminophen (Tylenol, others), ibuprofen (Advil, Motrin IB, others) or naproxen sodium (Aleve).
-- Moderate exercise may help a tension-type headache.
-- Poor posture may lead to tension headaches in some people. When sitting, don't slump your head forward. When standing, hold your shoulders back and your head high.
-- Rub peppermint oil on your forehead and temples. Most peppermint oil contains menthol, which may ease pain.
-
-## For migraines
-
-- Start treatment as soon as you feel a migraine coming it's your best chance to stop the headache early. Use acetaminophen, ibuprofen or aspirin (adults only) at the recommended dosage.
-- Some people can abort a migraine by going to sleep in a darkened room or by consuming caffeine (coffee or cola).
-- Try muscle relaxation exercises, including meditation, yoga and progressive muscle relaxation. Or spend at least a half-hour each day doing something you find relaxing listening to music, gardening or reading.
-
-## For cluster headaches
-
-- Stick to a regular sleep schedule. Cluster periods may be triggered by changes in your normal sleep schedule.
-- Avoid alcohol. Consuming alcohol usually triggers a headache when you're in a cluster period.
-- Avoid being around volatile substances. Exposure to substances such as solvents, gasoline and oil-based paints may trigger headaches.
-- Be cautious in high altitudes. The reduced oxygen levels may trigger headaches.
-- Avoid tobacco. If you're prone to cluster headaches, it's best to stop smoking and avoid other tobacco products.
-- Avoid nitrates. These compounds may trigger headaches for some people. Foods that contain nitrates include smoked and processed meats. Medications, such as nitroglycerin, also may contain nitrates.
-
-## Herbs, vitamins and minerals
-
-- Evidence suggests that the herbs feverfew and butterbur may prevent or reduce the severity of headache symptoms. Don't take these if you're pregnant.
-- A high dose of riboflavin (vitamin B-2) may help ease symptoms.
-- Magnesium supplements seem to help some people with migraines, especially those with low levels of magnesium.
-- Coenzyme Q10 is under study as a potential preventive agent for migraines. Research suggests it can decrease migraine frequency by about 30 percent.
-
-## Avoiding headache triggers
-
-Some people can eliminate their headaches by avoiding headache triggers - certain foods, beverages, activities or environments that seem to produce a headache.
-
-Headache triggers vary, but here are common examples:
-
-- Red wine or other alcohol
-- Caffeine
-- Fermented, pickled or marinated food, aged cheese, bananas, citrus fruits, dried fruits, food additives and seasonings (sodium nitrite in hot dogs and luncheon meat, or monosodium glutamate in Chinese foods), nuts, peanut butter, and chocolate
-- Smoking
-- Stress or fatigue
-- Depression or anxiety
-- Lack of sleep
-- Changing sleeping patterns or mealtimes
-- Skipping meals
-- Eyestrain
-- Poor posture
-- Weather, altitude or time zone changes
-- Oral contraceptive use or hormone therapy
-- Strong or flickering lights
-- Strong odors, including perfumes, flowers or natural gas
-- Polluted air or stuffy rooms
-- Excessive noise
-
-## Caffeine and headaches
-
-- A morning headache can occur, especially if you regularly consume four or more cups of caffeinated drinks each day. It may be a withdrawal headache, following a night without caffeine.
-- Caffeine may also help. Some kinds of headaches cause blood vessels to widen. Caffeine temporarily causes them to narrow.
-- So, for adults, if aspirin or acetaminophen (Tylenol, others) doesn't help, use a medicine that includes caffeine. But don't overdo it. Too much caffeine can cause jitteriness, rapid heart rate, sweating and, yes, withdrawal headaches.
-
-## Rebound headaches
-
-Rebound headaches are caused by the frequent use of headache medication. Pain relievers can offer relief for occasional headaches, but if you take them more than a couple of days a week, you may trigger medication overuse (rebound) headaches.
-
-How frequently rebound headaches occur depends on the type of overused drug. This happens because your body adapts to the medication.
-
-- Simple pain relievers. Common drugs such as aspirin and acetaminophen (Tylenol, others) may contribute to rebound headaches - especially if you exceed the recommended daily dosages. Ibuprofen (Advil, Motrin IB, others) and naproxen sodium (Aleve) have a low risk of rebound headaches.
-- Combination pain relievers. Over-the-counter drugs that combine caffeine, aspirin and acetaminophen (Excedrin, others) are common culprits of rebound headaches. Prescription medications such as Fioricet and Fiorinal also contain the sedative These medications put you at high risk of rebound headaches.
-- Migraine medications. Migraine drugs linked to rebound headaches include triptans (Imitrex, Zomig, others) and
-- certain ergots, such as ergotamine (Ergomar, others). They have a moderate risk of causing rebound headaches.
-- Opioids. Painkillers derived from opium or from synthetic opium compounds, including combinations of codeine and acetaminophen (Tylenol with Codeine No. 3 and No. 4, others), have a high risk of rebound headaches.
-
-To stop rebound headaches, reduce or stop taking pain medication. It's tough in the short term, but your doctor can help you beat rebound headaches for long-term relief.
-
+For recurrent migraine, a clinician can discuss acute and preventive treatments. Avoid starting herbs or high-dose vitamins on your own: evidence and product quality vary, and some (including butterbur) can cause serious harm or interact with medicines. Regular meals, sleep, hydration and manageable activity may support overall headache care.
 
 # Heartburn
 
-Heartburn is a burning sensation in your chest, just behind your breastbone. Often due to gastroesophageal reflux disease (GERD), heartburn occurs when stomach contents back up into your esophagus. Sour taste and the sensation of food coming back into your mouth may accompany the sensation.
-
-Heartburn often happens after you've eaten a meal, and it may occur at night. The pain usually worsens when you're lying down or bending over. It can be worsened or triggered by eating acidic or fatty foods.
-
-Why does food back up into your esophagus? Normally, esophageal muscles contract in sequence, sending our food through the esophagus to the stomach. If the muscle is weak, stomach contents can wash back up (reflux), irritating the esophagus.
-
-Occasional heartburn is common and no cause for alarm. Most people manage the discomfort on their own. More-frequent heartburn that interferes with your daily routine may be a symptom of something more serious that requires assistance from your doctor.
+Heartburn is a burning feeling behind the breastbone, often after a meal or when lying down. It can happen when stomach contents reflux into the esophagus. Occasional heartburn is common; frequent symptoms may be gastroesophageal reflux disease (GERD) or another condition.
 
 ## Medical help
 
-Most problems with heartburn are occasional and mild. If you have severe or daily discomfort, don't ignore the symptoms. Left untreated, chronic heartburn can scar the lower esophagus and make swallowing difficult. In rare cases, severe heartburn leads to Barrett's esophagus, which may increase your risk of esophageal cancer.
-
-Seek immediate medical attention if you experience chest pain, especially when accompanied by other signs and symptoms, such as shortness of breath or pain in the jaw or arm. These may be signs and symptoms of a heart attack.
+Get emergency help for chest pressure or pain that is new, severe, or occurs with shortness of breath, sweating, faintness, or pain in the arm, jaw or back; a heart problem can feel like heartburn. Arrange medical care for trouble or pain with swallowing, repeated vomiting, blood in vomit, black stools, unexplained weight loss, or symptoms that persist, recur often or do not respond to nonprescription treatment.
 
 ## Home remedies
 
-Most people can manage the discomfort of heartburn with lifestyle changes and over-the-counter medications.
+- Notice which foods or drinks trigger your symptoms and limit those; avoid broad food restrictions unless a clinician recommends them.
 
-- Maintain a healthy weight. The pressure of excess pounds on your abdomen pushes up your stomach, causing acid to back up into your esophagus. If you are overweight or obese, work to slowly lose weight - no more than 1 or 2 pounds a week. Ask your doctor for help in devising a weight-loss strategy.
-- Avoid tightfitting clothing. Clothes that fit tightly around your waist put pressure on your abdomen, helping force stomach acid to wash back into your esophagus.
-- Avoid foods and drinks that trigger heartburn. Everyone has specific triggers. These may include fatty foods, alcohol, caffeinated or carbonated beverages, decaffeinated coffee, peppermint, spearmint, garlic, onion, cinnamon, chocolate, citrus fruits and juices, and tomato products.
-- Avoid big meals. Avoid overeating by eating smaller, and more-frequent meals.
-- Delay lying down after a meal. Wait at least two to three hours after eating before lying down to rest or take a nap.
-- Don't eat before bed. Don't eat two to three hours before bedtime. Don't drink liquids or take pills 30 minutes to an hour before bedtime.
-- Elevate the head of your bed. An elevation of about 6 to 9 inches at the head of your bed helps gravity work for you against stomach reflux. Place wood or cement blocks under the bedposts at the head of your bed. If it's not possible to elevate the bed frame, insert a wedge between the mattress and box spring that elevates your body from the waist up. Wedges are available at drugstores and medical supply stores.
-- Don't smoke. Smoking interferes with proper function of the lower esophageal sphincter.
-- Use over-the-counter antacids occasionally. These products can temporarily neutralize stomach acid and relieve mild heartburn. However, prolonged or excessive use of antacids containing magnesium can cause diarrhea. Calcium or aluminum-based products can lead to constipation.
-- Try other medications. Products such as famotidine (Pepcid), omeprazole (Prilosec), cimetidine (Tagamet Hb) and ranitidine (Zantac) may relieve heartburn symptoms by reducing the production of stomach acid. These medicines are available in both over-the-counter and prescription strengths. Follow medication instructions about eating and drinking to maximize their effectiveness.
+- If you are above a healthy weight, gradual weight loss may reduce reflux. Avoid tight clothing around the waist and stop smoking.
 
-# Heat exhaustion
+- Eat smaller meals if large meals trigger symptoms. Avoid lying down for two to three hours after eating; if nighttime reflux occurs, raise the head of the bed with a wedge or bed risers.
 
-Under normal conditions, the natural mechanisms that control your body temperature adjust well to the outside environment. Working hard in hot or humid conditions for prolonged periods, however, may overstress the systems, causing an excessive increase in body temperature.
+- Antacids may give quick, short-term relief. H2 blockers or proton pump inhibitors may help some people; use them only as directed on the label and ask a pharmacist about interactions or health conditions. If you rely on them often or need them beyond the label's course, consult a clinician.
 
-Heat exhaustion may come on suddenly or may develop after days of heat exposure. Signs and symptoms include cool, moist skin with goosebumps when in the heat, heavy sweating, faintness, dizziness, fatigue, weak rapid pulse, muscle cramps, nausea, and headache.
+# Heat Exhaustion
 
-## What's heatstroke?
+Heat exhaustion is a heat-related illness that can follow heavy sweating and loss of water and salt during hot weather or exertion. Symptoms may include heavy sweating, weakness, headache, dizziness, nausea, thirst, muscle cramps, cool or clammy skin and reduced urination. It can worsen into heat stroke.
 
-Heatstroke is a life-threatening condition that occurs when your body temperature reaches 104 F or higher. It's an escalation of two other heatrelated health problems: heat cramps and heat exhaustion. With heatstroke, you stop sweating and your skin becomes hot, flushed and dry. You may feel confused and disoriented. Other signs and symptoms include rapid, shallow breathing, rapid heartbeat, headache, and muscle cramps or weakness.
+## Heat stroke
+
+Heat stroke is a life-threatening emergency. Warning signs include confusion, unusual behavior, slurred speech, seizure, fainting or loss of consciousness, and very hot skin (which may be dry or sweaty). Do not wait for a thermometer reading or for sweating to stop.
 
 ## Medical help
 
-Untreated, heat exhaustion can progress to heatstroke. If you don't begin to feel better within 60 minutes, seek prompt medical attention. If you suspect heatstroke, call 9ll or emergency medical help immediately.
+Call emergency services immediately for suspected heat stroke or any heat-related illness with confusion, seizure or loss of consciousness. While help is coming, move the person to a cool place, remove excess clothing and cool the skin rapidly with cool water, wet cloths and fanning; do not give fluids to someone who is confused or unable to swallow safely. For possible heat exhaustion, stop activity, cool the person and offer small, frequent sips of cool water if fully alert. Get medical help right away for vomiting, worsening symptoms, or symptoms lasting longer than an hour.
 
-## Home remedies
+## Prevention and self-care
 
-To avoid heat-related conditions:
+Move activity to cooler hours when possible, take breaks in shade or air conditioning, wear loose lightweight clothing and drink regularly during heat and exertion. For prolonged heavy sweating, an electrolyte drink or fluids with food may help replace salts; avoid salt tablets unless directed by a clinician. Follow any fluid limits advised for heart or kidney conditions. Acclimate gradually to heat and check on people at higher risk, including older adults, young children and people with chronic illness or medicines that affect sweating or hydration. Alcohol can increase heat-related risk; do not use it to rehydrate.
 
-- Limit your exposure. Avoid being outside during the hottest part of the day, which is generally from noon to 4 p.m. Reserve vigorous exercise or activity for early morning or evening. If possible, exercise in the shade.
-- Drink plenty of fluids. Water and sports drinks are good options for staying hydrated. Avoid alcohol and caffeine, which can contribute to fluid loss.
-- Dress appropriately for the weather. Wear loosefitting, lightweight, light-colored clothing.
-- Avoid hot and heavy meals.
-- Pace yourself. Let your body acclimate to the heat.
-- Find cover. At the first sign of heat exhaustion, get out of the sun and rest in the shade or in an air-conditioned building.
-- Apply cool water to your skin. If possible, take a cool shower or soak in a cool bath. Don't use alcohol on your skin.
+# Heel Pain
 
-# Heel pain
-
-Your heels take a lot of punishment - every mile you walk puts heavy stress on each foot. Too much physical activity, poorly fitting shoes and excess weight can cause pain and inflammation.
-
-Pain that develops directly under the heel is most often the result of plantar fasciitis. This is an inflammation of the plantar fascia, the fibrous tissue along the bottom of your foot that connects to your heel bone. Pain can also occur just behind the heel, where the Achilles tendon attaches to the heel bone (insertional Achilles tendinitis). Although the cause often isn't serious, heel pain can be severe and occasionally disabling.
-
-Heel pain usually develops gradually, but can also occur suddenly and severely. Although both feet may be affected, it usually occurs in only one foot.
-
-Pain tends to be worse when you get out of bed in the morning, and generally goes away as your foot limbers up. It can recur if you stand for a long time, get up from a sitting or lying position, climb stairs, or stand on tiptoes. A bone spur (usually painless) may form due to the tension on your heel bone.
-
-Treatment generally involves relieving pain and inflammation. However, don't expect a quick cure. Relief may take six months or longer.
+Heel pain can come from several causes. Plantar fasciitis commonly causes pain under the heel, often worst with the first steps after rest. Achilles tendinopathy more often hurts at the back of the heel and may follow a change in activity. A stress injury, nerve problem or other condition can also cause heel pain, so persistent or severe pain should be assessed.
 
 ## Medical help
 
-If self-care measures aren't effective, or if you believe your condition may be caused by a foot abnormality, see your doctor.
+Seek prompt care for severe pain after an injury, inability to walk or bear weight, major swelling or bruising, an open wound, or a red, hot heel with fever. Get medical advice for numbness or tingling, diabetes or poor circulation with a new foot problem, or pain that persists despite a few weeks of self-care.
 
 ## Home remedies
 
-To relieve heel pain:
-
-- Cut back on exercises such as jogging or walking, which impact the heel. Substitute exercises that put less weight on your heel, such as swimming or bicycling.
-- Apply ice to the painful area. Do this for up to 20 minutes after an activity to reduce inflammation.
-- Stretch your heel. Stretching increases your flexibility. Stretching in the morning before you get out of bed helps reverse the tightening that occurs overnight. Stretch your heel after exercise, such as walking or running. See the stretches below.
-- Wear the right shoes. Buy shoes with good heel and arch support and shock absorbency.
-- Experiment with inserts Try heel pads or cups that cushion and support your heel.
-- Don't walk barefoot, especially on hard surfaces. Going shoeless can aggravate heel pain.
-- Try nonprescription pain relievers.
-- Lose weight. If you're overweight, lose weight to reduce stress on your heel.
-
-## Heel exercises
-
-These exercises stretch or strengthen your plantar fascia, Achilles tendon and calf muscles. The two exercises illustrated below are best done while seated.
-
-<!-- image -->
-
-## Active foot stretch
-
-Stretch for 20 to 30 seconds up, then 20 to 30 seconds down, doing two or three repetitions. This exercise can be done multiple times a day before weight bearing.
-
-<!-- image -->
-
-## Calf stretch
-
-1. Stand at arm's length from a wall or a sturdy piece of exercise equipment. Put your palms flat against the wall or hold on to the piece of equipment.
-2. Keep one leg back with your knee straight and your heel flat on the floor.
-3. Slowly bend your elbows and front knee and move your hips forward until you feel a stretch in your calf.
-4. Hold this position for 30 to 60 seconds.
-5. Switch leg positions and repeat with your other leg.
-
-## Passive foot stretch
-
-Gently pull the top of your foot forward and hold stretch for 20 to 30 seconds, doing two or three repetitions. This exercise can be done two or three times each day.
+Reduce running, jumping and other activity that aggravates pain, but keep comfortable low-impact movement if possible. Wear supportive, well-fitting shoes and avoid walking barefoot on hard surfaces. A wrapped cold pack for 15 to 20 minutes may ease soreness. Gentle calf and sole-of-foot stretches may help when they do not cause sharp pain. Return to higher-impact activity gradually after symptoms improve. Avoid prolonged complete rest, forceful stretching or painful massage; ask a clinician or physical therapist for guidance if pain continues.
 
 # Hemorrhoids
 
-Hemorrhoids are dilated or enlarged veins in your anus. By age 50, about half of adults have experienced the itching, burning and discomfort that signals their presence. You may also notice small amounts of blood on toilet tissue or in the toilet bowl.
-
-Hemorrhoids usually develop due to increased pressure, for example, as you strain to pass hard stools. Lifting heavy objects, obesity, pregnancy, childbirth, stress and diarrhea also can increase the pressure on these veins and lead to hemorrhoids.
-
-There are two common types of hemorrhoids. An internal hemorrhoid develops within the anal canal. You can't see or feel it, and it usually doesn't cause any discomfort. An external hemorrhoid is under the skin around your anus. When irritated, it can itch and bleed.
-
-In addition to hemorrhoids, bleeding from the rectum can occur for other reasons, some of which can be serious. Therefore, it's important not to dismiss all rectal bleeding as hemorrhoids.
+Hemorrhoids are swollen veins in or around the anus or lower rectum. Internal hemorrhoids may cause painless bright-red bleeding; external hemorrhoids can itch, hurt or swell, especially if a clot forms. Rectal bleeding should not automatically be blamed on hemorrhoids because it can have other causes.
 
 ## Medical help
 
-Hemorrhoids become most painful when a clot forms in the enlarged vein. If this happens, your doctor may prescribe a cream or suppository containing hydrocortisone to reduce the inflammation. Troublesome internal hemorrhoids may require surgery or other procedures to shrink or eliminate them.
+Seek urgent care for heavy or ongoing rectal bleeding, dizziness or fainting, severe anal pain, black stools, or bleeding with abdominal pain or fever. Arrange medical advice for any new or recurring rectal bleeding, a change in bowel habits, or symptoms that do not improve after about a week of home care. A clinician can confirm the cause and discuss treatment.
 
 ## Home remedies
 
-Although uncomfortable, hemorrhoids are not a serious medical condition. You can temporarily relieve mild pain, swelling and inflammation with the following self-care measures:
-
-- Increase water and fiber. Drink plenty of water each day and eat high-fiber foods such as wheat-bran cereal, wholewheat bread, fresh fruits and vegetables.
-- Cleanse gently. Bathe or shower daily to gently cleanse the skin around your anus. Regular soaking in a warm bath is best. Soap isn't necessary and may aggravate the irritation.
-- Stay active and exercise. If you must sit or stand for long periods, try to take quick walks or frequent breaks.
-- Don't strain. Try not to push during bowel movements or sit on the toilet for long periods of time.
-- Use moist wipes or wet toilet paper to wipe off stool. Blot or pat dry.
-- Apply cold. Use ice packs or cold compresses to relieve inflammation.
-- Try a product to soothe irritation. To relieve mild itching and irritation, apply over-the-counter creams containing hydrocortisone or pads containing witch hazel or a topical numbing agent.
-- Taking fiber supplements (Citrucel, Metamucil). These can help keep stools soft and regular.
+Gradually increase fiber-rich foods; a fiber supplement may help keep stools soft. Drink enough fluid unless you have a medical fluid restriction. Avoid straining and long periods sitting on the toilet; respond when you feel the urge to have a bowel movement. A warm sitz bath for 10 to 15 minutes may soothe discomfort. Clean gently with water or unscented moist paper and pat dry. Short-term over-the-counter creams may ease itching, but follow the label; do not use hydrocortisone products for more than a week unless a clinician advises it. Ask a pharmacist about products if you take other medicines or have health conditions.
 
 # Hiccups
 
-Hiccups involve an involuntary contraction of your diaphragm - the thin muscular partition that separates your chest from your abdomen and plays an important role in breathing. Each involuntary contraction is followed by a sudden closure of your vocal cords, producing the characteristic 'hic' sound.
-
-A bout of hiccups usually lasts only a few minutes. Many people have home remedies for hiccups that they swear by. But in some people - about 1 in 100,000 - hiccups may persist for several months, no matter what remedies they may try to stop them.
-
-Many factors may cause hiccups, but only rarely are hiccups a sign of an underlying medical condition.
+Hiccups are repeated, involuntary contractions of the diaphragm followed by brief closure of the vocal cords. Most bouts last only a few minutes. Eating quickly or too much, fizzy drinks, alcohol, sudden excitement or stress may trigger them, though often there is no clear cause.
 
 ## Medical help
 
-Make an appointment to see your doctor if your hiccups last more than 48 hours or if they are so severe that they cause problems with eating or breathing.
+Contact a clinician if hiccups last more than 48 hours, keep returning and disrupt daily life, or interfere with eating, sleeping or breathing. Persistent hiccups can be related to a medicine or health condition and may need evaluation.
 
 ## Home remedies
 
-Although there's no surefire way to stop them, if you have a bout of hiccups that lasts longer than a few minutes, the following home remedies may provide relief:
+Most short bouts stop on their own. Some people find that slowly sipping cold water, swallowing a small amount of sugar, or briefly holding their breath helps, but no method works reliably for everyone. Avoid any maneuver that risks choking, fainting or breathing difficulty. Do not breathe into a paper bag. To reduce recurrences, eat slowly, avoid very large meals and limit fizzy drinks or alcohol if they trigger hiccups.
 
-- Swallow a teaspoon of sugar
-- Breathe into a paper bag
-- Gargle with ice water
-- Hold your breath
+# High Blood Pressure
 
-## Prevention
-
-You may be able to decrease the frequency of hiccups by avoiding common hiccup triggers, such as:
-
-- Large meals
-- Carbonated beverages or alcohol
-- Sudden changes in temperature
-- Excitement or emotional stress
-
-# High blood pressure
-
-Most people with high blood pressure (hypertension) don't experience any signs or symptoms, even if their blood pressure reaches dangerously high levels. That's why it's called a silent killer. Uncontrolled blood pressure can damage your arteries, heart, brain, kidneys and eyes. It increases your risk of serious health problems, including heart attack, stroke and kidney failure.
-
-## Know your numbers
-
-| Top number (systolic)   | Bottom number (diastolic)   | What it means        | What to do                                      |
-|-------------------------|-----------------------------|----------------------|-------------------------------------------------|
-| Below 120               | and Below 80                | Normal               | Maintain or adopt a healthy lifestyle           |
-| 120-139                 | or 80-89                    | Prehypertension      | Adopt a healthy lifestyle*                      |
-| 140-159                 | or 90-99                    | Stage 1 hypertension | Lifestyle changes plus a medication†            |
-| 160 or higher           | or 100 or higher            | Stage 2 hypertension | Lifestyle changes plus more than one medication |
-
-*These recommendations address high blood pressure as a single health condition. If you also have heart disease, diabetes, chronic kidney disease or certain other conditions, you'll need to treat your blood pressure more aggressively.
-
-†If your blood pressure isn't normal, a healthy lifestyle - often times along with medication - can help bring it under control and reduce your risk of life-threatening complications.
-
-Note: This chart applies to adults 18 and older. Numbers are in millimeters of mercury (mm Hg). Diagnosis is based on the average of two or more readings taken at two different visits, after the initial screening. If your readings fall into two different categories, your result is the higher category.
-
-Based on American Heart Association, 2017
-
-## Blood pressure basics
-
-Blood pressure is determined by the amount of blood your heart pumps and the amount of resistance to blood flow in your arteries. The more blood your heart pumps and the narrower your arteries, the higher your blood pressure.
-
-Blood pressure is highest when your heart muscle contracts and pumps out blood - that's your systolic blood pressure. Between each contraction, your heart rests, lowering your blood pressure - that's your diastolic blood pressure. Your blood pressure readings have two numbers: the systolic pressure (top number) and diastolic pressure (bottom number).
+High blood pressure (hypertension) usually has no symptoms, but over time it raises the risk of heart disease, stroke and kidney disease. For most adults, current U.S. categories are: normal, below 120/80 mm Hg; elevated, systolic 120 to 129 with diastolic below 80; stage 1 hypertension, systolic 130 to 139 or diastolic 80 to 89; and stage 2, systolic at least 140 or diastolic at least 90. A diagnosis is based on properly taken, repeated readings and clinical assessment; one reading is not enough.
 
 ## Medical help
 
-High blood pressure requires medical attention. See a doctor if you think you have high blood pressure. The doctor can determine if you need medication and, if so, which type may work best for you.
+Discuss high readings with a clinician, who can assess overall risk and decide whether lifestyle changes, medication or both are needed. If a reading is above 180 systolic and/or 120 diastolic, wait at least one minute and measure again. If it remains that high and you have chest pain, trouble breathing, weakness, numbness, vision change, confusion or difficulty speaking, call emergency services. If it remains that high without symptoms, contact a clinician urgently for instructions. Do not stop blood pressure medicine because of a single normal home reading.
 
 ## Home remedies
 
-Lifestyle changes can help you prevent or control high blood pressure - even if you're taking blood pressure medication. Here's what you can do:
+Lifestyle measures support blood pressure care but do not replace prescribed medicine. Choose a heart-healthy eating pattern such as DASH, reduce highly salted and processed foods, be physically active as your health allows, aim for a healthy weight, avoid tobacco and limit or avoid alcohol. Do not deliberately increase potassium or use salt substitutes without checking with a clinician if you have kidney disease or take medicines that affect potassium.
 
-## Eat healthy foods
+For home checks, use a validated automatic upper-arm cuff of the correct size. Rest quietly for five minutes, sit with back supported and feet flat, place the cuff on bare skin with the arm at heart level, and take two readings one minute apart. Record results and bring them to appointments. Smartwatches and other cuffless devices should not be used to diagnose or manage hypertension.
 
-Try the Dietary Approaches to Stop Hypertension (DASH) diet, which emphasizes fruits, vegetables, whole grains and low-fat dairy products. Get plenty of potassium, which can help control high blood pressure. Eat less saturated fat and total fat.
+# High Cholesterol
 
-## Limit salt
-
-Salt causes the body to retain fluids and so, in many people, can raise blood pressure. Don't add salt to food. Avoid foods that include a lot of salt in processing, such as cured meats, snack foods, and many canned or frozen foods.
-
-## Maintain a healthy weight
-
-If you're overweight, losing even 5 pounds may lower your blood pressure. In some people, weight loss alone is sufficient to avoid the need to take blood pressure medications.
-
-## Increase physical activity
-
-Regular physical activity can help lower your blood pressure and keep your weight under control. Try to get at least 30 minutes of physical activity every day. Don't think you've got to run a marathon or join a gym. Consider moderate aerobic activity, such as walking or bicycling.
-
-## Don't smoke
-
-Smoking tobacco products injures blood vessel walls and makes them less flexible (hardening of the arteries). If you smoke, ask your doctor to help you quit. Limit alcohol Even if you're healthy, alcohol can raise your blood pressure. If you choose to drink alcohol, do so in moderation - no more than one drink a day for women and anyone over age 65, and a limit of two drinks a day for men. Manage stress Reduce daily stress as much as possible. Get plenty of sleep. Practice healthy coping techniques, such as deep breathing. Monitor your blood pressure Home blood pressure monitoring can help you keep closer tabs on your blood pressure, indicate if your medication is working, and even alert you and your doctor to potential complications. Eat dark chocolate Certain compounds in dark chocolate can lower blood pressure slightly (milk chocolate does not have the same effect). Enjoy in moderation. Try paced respiration
-
-Paced respiration refers to slow, deep breathing. In various clinical trials, regular use of a nonprescription device (Resperate) that helps analyze and guide your breathing patterns was found to help lower blood pressure. However, some researchers have questioned whether this benefit is due to the device or simply a result of taking 15 minutes to relax.
-
-# High cholesterol
-
-Cholesterol is a waxy substance that's found in the fats (lipids) in your blood and used by your body to build healthy cells. There are different types of cholesterol, including low-density lipoprotein (LDL, or 'bad') cholesterol and high-density lipoprotein (HDL, or 'good') cholesterol.
-
-Problems occur when you regularly carry undesirable levels of cholesterol in your bloodstream: too much of one type, not enough of another type, or both. High levels of LDL cholesterol can cause fatty deposits to build up in your blood vessels. Eventually, these deposits restrict blood flow through your arteries. The lack of oxygen-rich blood to your heart increases the risk of heart attack. Decreased blood flow to your brain can cause a stroke.
-
-## Know your numbers
-
-Cholesterol and triglycerides are fats that circulate in your blood. In the past, the guidelines below were considered appropriate for most people:
-
-| Type of blood fat        | Typical goals                                                      |
-|--------------------------|--------------------------------------------------------------------|
-| Total cholesterol        | Below 200                                                          |
-| LDL ('bad') cholesterol  | Below 100 (below 70 if you're at very high risk of a heart attack) |
-| HDL ('good') cholesterol | Men: 40 or higher Women: 50 or higher                              |
-| Triglycerides            | Below 150                                                          |
-
-Numbers are in milligrams per deciliter of blood (mg/dL).
-
-However, one size doesn't fit all. Your goals may differ, especially if you have risk factors for heart disease and other conditions. The American Heart Association recommends to get your cholesterol checked and to talk to your doctor about your numbers and how they impact your specific overall risk.
-
-## What about triglycerides?
-
-Triglycerides are a type of fat associated with blood cholesterol. When you eat, your body converts any calories it doesn't need into triglycerides. The triglycerides are stored in your fat cells, and later released as a source of energy between meals.
-
-High triglyceride levels may be caused by excess weight and inactivity. People with high triglyceride levels often have high levels of LDL cholesterol as well. High triglyceride levels increase your risk of heart disease and stroke.
+Cholesterol and other blood lipids help the body function, but elevated low-density lipoprotein (LDL) and other cholesterol-carrying particles that promote artery plaque can raise the risk of heart attack and stroke. High cholesterol usually has no symptoms. A lipid blood test and an individual's overall cardiovascular risk guide treatment; there is no single total-cholesterol or LDL goal that applies to everyone.
 
 ## Medical help
 
-Ask your doctor for a baseline cholesterol test at age 20 and then have your cholesterol retested at least every five years. If your test results aren't within desirable ranges, your doctor may recommend more-frequent measurements.
+Ask a clinician when to have a lipid test and what your results mean in light of age, family history, blood pressure, diabetes, smoking and prior cardiovascular disease. Current recommendations use individualized risk assessment and, when appropriate, personalized LDL and non-HDL goals. Statins and other prescription medicines reduce risk for many people; do not stop or change them without discussing benefits, side effects and alternatives with your prescriber. Screening frequency depends on your results and risk, rather than a fixed interval for everyone.
 
 ## Home remedies
 
-Lifestyle changes are essential to improving your cholesterol level:
-
-## Lose excess pounds
-
-Excess weight contributes to high cholesterol. Losing even 5 to 10 pounds of excess weight can help lower total cholesterol levels. Take an honest look at your diet and daily routines. Consider ways to overcome your challenges.
-
-## Eat heart-healthy foods
-
-What you eat has a direct impact on your cholesterol level. In fact, researchers say that a diet rich in fiber and other cholesterol-lowering foods may help lower cholesterol as much as prescription medications will for some people.
-
-## Eat heart-healthy fish
-
-Fish such as cod, tuna and halibut have less total fat and cholesterol than do meat and poultry. Salmon, mackerel and herring are rich in omega-3 fatty acids, which help promote heart health.
-
-## Choose healthy fats
-
-Fats come in different forms, and some fats are healthier than others. Select more foods made with unsaturated fats (polyunsaturated and monounsaturated). This would include products made with olive oil, vegetable oils, avocado, nuts and nut butters, and oils that come from nuts.
-
-## Eat fruits and vegetables
-
-Fruits and vegetables are the foundation of a healthy diet, as well as for successful weight loss. Explore different types and varieties for appealing tastes and textures. Drink alcohol in moderation In some studies, moderate use of alcohol has been linked with higher levels of HDL cholesterol - but this benefit isn't strong enough to recommend alcohol for anyone who doesn't drink already. Don't smoke Stopping smoking can improve your HDL cholesterol level. And the benefits don't end there. Within one year, your risk of getting heart disease is half that of a smoker's. Within 15 years, your risk is similar to that of someone who's never smoked at all. Exercise regularly Regular exercise can help improve cholesterol levels. Try to include 30 to 60 minutes of exercise daily. Take a brisk walk. Ride your bike. Swim laps. If you can't fit a single session into your schedule, you can get similar benefits from several 10minute workouts. See your doctor before beginning any type of vigorous exercise program. Select whole grains Whole grains are packed with essential vitamins, minerals and fiber that promote heart health. Choose whole-grain breads, pasta and flour. Brown rice, oatmeal and oat bran are other good choices. Eliminate trans fats Trans fats are often found in margarines and commercially baked cookies, crackers and snack cakes. Trans fats are
-
-double trouble for heart health, raising LDL ('bad') cholesterol levels and lowering HDL ('good') cholesterol levels.
-
-## Experiment with natural products
-
-Although few natural products have been proven to reduce cholesterol, some may be helpful. You might consider trying these cholesterol-lowering supplements and products:
-
-- Artichoke
-- Barley
-- Blond psyllium (found in seed husk and products such as Metamucil)
-- Flaxseed
-- Garlic
-- Oat bran (found in noninstant oatmeal and whole oats)
-- Plant sterols and stanols. These compounds include betasitosterol (found in oral supplements and some margarines, such as Promise Activ) and sitostanol (found in oral supplements and some margarines, such as Benecol). They help block the absorption of cholesterol and can lower LDL ('bad') cholesterol.
-
-## A caution on red yeast rice
-
-You may have heard of a supplement for reducing cholesterol called red yeast rice. The Food and Drug Administration has warned that some brands of red yeast rice contain a naturally occurring form of lovastatin, a prescription drug used to lower cholesterol. This can be unsafe, since there's no way to determine the quantity or quality of the lovastatin in the red yeast supplements.
+A heart-healthy pattern can support lipid levels: emphasize vegetables, fruit, beans, whole grains, nuts, fish and unsaturated fats; limit trans fat and reduce foods high in saturated fat. Be physically active as your health allows, avoid tobacco and work toward a healthy weight if needed. Lifestyle changes complement medication when it is recommended. Do not use red yeast rice or other supplements as a substitute for prescribed treatment; supplements can have variable ingredients, side effects and drug interactions. Check any supplement with a clinician or pharmacist.
 
 # Hives
 
-Hives are raised, red, often itchy welts of various sizes that appear and disappear on your skin. They tend to occur in batches and last anywhere from a few minutes to several days. Hives are more common on areas of the body where clothes rub the skin.
-
-Angioedema, a similar kind of swelling, causes large welts just below your skin, especially near your eyes and lips, but also on your hands and feet and inside your throat.
-
-Hives and angioedema are a result of your body releasing a natural chemical called histamine in your skin. Allergies to foods, drugs, insect bites, infections, illness, pollen, cold and heat, and emotional distress may trigger this reaction. However, for many people the cause of hives remains unclear.
-
-In most cases, hives and angioedema are harmless and leave no lasting marks. However, serious angioedema may cause swelling in your throat or tongue that blocks your airway, causes loss of consciousness and can be lifethreatening.
+Hives (urticaria) are raised, itchy welts that can appear anywhere and often change shape or fade within hours. Individual welts usually disappear within 24 hours, though new ones may appear. Hives can be triggered by infections, medicines, foods, insect stings, heat, cold or pressure, but often no cause is found. Deeper swelling (angioedema) may affect the face, lips, tongue or throat and can have causes other than allergy.
 
 ## Medical help
 
-Seek emergency care if you feel lightheaded or have difficulty breathing or if hives continue to appear for more than a couple of days. Also seek medical attention if the hives are associated with other signs and symptoms, such as fever or joint pains.
+Call emergency services for hives or swelling with trouble breathing, wheezing, throat tightness, trouble swallowing, faintness, collapse or repeated vomiting after a possible allergen. If prescribed an epinephrine auto-injector, use it immediately as directed and call emergency services; antihistamines do not treat anaphylaxis and must not delay epinephrine or emergency care. Get urgent assessment for tongue or throat swelling even if breathing is currently normal. Arrange a clinician visit for widespread or recurrent hives, hives lasting six weeks or longer, or suspected medicine-related swelling; do not stop a prescription without advice unless emergency services direct you.
 
 ## Home remedies
 
-If you're experiencing mild hives or angioedema, these tips may help relieve your symptoms:
-
-- Look for triggers. Try to identify and avoid substances that irritate your skin or that cause an allergic reaction. These may include foods, medications, pollen, pet dander, latex and insect stings.
-- Use an over-the-counter antihistamine. A non-prescription oral antihistamine, such as cetirizine (Zyrtec), diphenhydramine (Benadryl) or loratadine (Claritin) may help relieve itching.
-- Apply cool, wet compresses. Covering the affected area with bandages and dressings can help soothe the skin and prevent scratching.
-- Take a comfortably cool bath. To relieve itching, sprinkle the bath water with baking soda, uncooked oatmeal or colloidal oatmeal - a finely ground oatmeal made for bathing (Aveeno).
-- Wear loose, smooth-textured cotton clothing. Avoid clothing that's rough, tight, scratchy or made from wool, to reduce irritation.
-- Keep a diary. If you suspect foods are causing the problem, keep a food diary. Be aware that food labels may list some ingredients under less common names.
-- Reduce stress. Practicing stress management techniques may help avoid a reaction.
+For mild hives without emergency symptoms, a cool compress, a comfortably cool bath and loose clothing may ease itching. A nonsedating oral antihistamine may help; follow the label and ask a pharmacist or clinician about other medicines, pregnancy, age or health conditions. Some antihistamines cause drowsiness, so do not drive or combine them with alcohol or sedatives if affected. Keep a brief record of episodes and possible exposures, but do not eliminate major foods from your diet without medical guidance.
 
 # Hoarse voice
 
