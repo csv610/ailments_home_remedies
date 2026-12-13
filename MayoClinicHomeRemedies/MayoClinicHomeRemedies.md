@@ -1116,35 +1116,36 @@ To prevent muscle cramps:
 
 # Croup
 
-Croup, marked by a harsh, repetitive cough, is a viral infection that develops most often in young children. The cough is similar to the noise of a seal barking, which can be frightening for both the children and their parents.
+Croup is usually a viral infection that causes swelling in the upper airway. It most often affects children from about 6 months to 3 years of age. A barking cough, similar to the sound of a seal, is a common symptom and can be frightening for children and caregivers.
 
-The harsh sounds of coughing are the result of swelling around the vocal cords and windpipe (trachea). When the cough reflex forces air through this narrowed passage, the vocal cords vibrate with the barking sound. Because children have smaller air passages, those younger than age 5 are more susceptible to the symptoms of croup.
+Swelling around the voice box (larynx) and in the upper windpipe (trachea) narrows the airway and causes the barking cough. The swelling may also cause a harsh, high-pitched sound when the child breathes in, called stridor. Young children are more affected because their airways are small.
 
 In addition to the coughing, a child with croup may have difficulty breathing in. The child may become agitated and begin crying - actions that make inhaling even more difficult.
 
-Croup typically lasts five or six days. During this time, symptoms may fluctuate back and forth between mild and severe. Symptoms are usually worse at night.
+Croup symptoms are often worse at night and usually last about 3 to 5 days. Symptoms can fluctuate, so keep checking your child, including during the night.
 
 ## Medical help
 
-Seek immediate medical attention if your child:
+Contact your child's health care provider for guidance if your child has a barking cough or noisy breathing, especially if this is a first episode, symptoms are worsening, or the child is very young. A provider may prescribe a corticosteroid to reduce airway swelling; children with more severe symptoms may need additional treatment such as nebulized epinephrine.
 
-- Makes noisy, high-pitched breathing sounds when inhaling
+Seek urgent medical care if your child:
+
+- Has a harsh, high-pitched sound when breathing in while calm or at rest
+- Has skin pulling in around the ribs or neck with each breath
 - Begins drooling or has difficulty swallowing
-- Seems agitated or extremely irritable
-- Struggles to breathe
-- Has a fever of 103. 5 F or higher
+- Is unusually sleepy, quiet, floppy or difficult to wake
 
-Call 911 or your local emergency number for help if the child is in severe distress, unresponsive, blue or dusky.
+Call 911 or your local emergency number if your child is struggling severely to breathe, has blue or gray lips or skin, or is unresponsive.
 
 ## Home remedies
 
 Keep your child comfortable when he or she has croup with a few simple measures:
 
 - Stay calm. Comfort or distract your child - cuddle, read a book or play a quiet game. Crying only makes breathing more difficult.
-- Moisten the air. Use a cool-air humidifier in your child's bedroom or have your child breathe warm, moist air in a steamy bathroom. Researchers have questioned the benefits of humidity as part of emergency treatment for croup, but moist air seems to help children breathe easier - especially when croup is mild.
-- Get cool. Sometimes breathing fresh, cool air helps. If it's cool outdoors, wrap your child in a blanket and walk outside for a few minutes.
+- Avoid steam. Humidified air and steam have not been shown to improve croup, and hot steam can cause burns. Do not use a steamy bathroom or place your child near hot water or a kettle.
+- Try cool air if it comforts your child. Some children may feel temporarily better in cool outdoor air, but do not delay medical care if breathing is difficult or noisy at rest.
 - Hold your child in an upright position. Sitting upright can make breathing easier. Hold your child on your lap, or place your child in a favorite chair or infant seat.
-- Offer fluids. For babies, water, breast milk or formula is fine. For older children, warm soup or frozen fruit pops may be soothing.
+- Offer fluids often. For babies younger than 6 months, continue breast milk or formula; do not give extra water unless a health care provider advises it. Older babies can have age-appropriate fluids. For older children, warm soup or frozen fruit pops may be soothing.
 - Encourage your child to rest. Sleep can help your child fight infection.
 
 # Cut and scrapes
