@@ -1216,36 +1216,35 @@ Change the bandage at least once a day or whenever it becomes wet or dirty to he
 
 # Dandruff
 
-Dandruff is a chronic scalp condition, marked by intensive itching and flaking skin on your scalp. Although dandruff isn't contagious and is rarely serious, it can be embarrassing.
+Dandruff is a common scalp condition that causes flakes and may cause itching. It isn't contagious or usually serious, but it can be embarrassing. It often returns, though regular care can help control it.
 
-The causes of dandruff are many, including dry skin, irritated and oily skin (seborrheic dermatitis), psoriasis, eczema, a yeastlike fungus called malassezia, not shampooing often enough or thoroughly enough, and scalp sensitivity to hair care products (contact dermatitis).
+Possible causes include dry or oily, irritated skin; sensitivity to a yeast that normally lives on the scalp (Malassezia); sensitivity to hair care products (contact dermatitis); and other skin conditions such as psoriasis or eczema. Shampooing regularly can help remove excess oil and flakes, but dandruff isn't a sign of poor hygiene.
 
 ## Babies get dandruff, too
 
-A type of dandruff called cradle cap can affect babies. This disorder, which causes a scaling, crusty scalp, is most common in newborns, but it can occur anytime during infancy. Although it can be alarming for parents, cradle cap isn't dangerous and usually clears up on its own by the time a baby is a year old. To treat cradle cap:
+A type of dandruff called cradle cap can affect babies. It causes greasy, scaly patches on the scalp and is common in newborns. It is usually harmless and often clears on its own within a few months. Treatment isn't always needed. To loosen scales gently:
 
-- Gently rub your baby's scalp with your fingers or a rough washcloth to loosen the scales.
-- Wash your baby's hair once a day with mild baby shampoo.
-- If the scales don't loosen easily, rub petroleum jelly or a few drops of mineral oil onto your baby's scalp. Let it soak into the scales for a few minutes, and then brush and shampoo your baby's hair as usual. If you
+- While washing, gently massage the scalp or brush it with a soft baby brush to loosen scales. Don't pick or scrape them off.
+- Wash your baby's hair with a mild baby shampoo as needed. Ask your pediatrician how often to wash if your baby has another skin condition.
+- If scales are thick, apply a small amount of mineral oil or plain petroleum jelly to soften them. Gently brush the loosened scales, then wash the oil or jelly out with baby shampoo. Don't leave it on the scalp, because oil buildup can make the condition worse.
 
-leave the oil in your baby's hair, the scales may accumulate and worsen the cradle cap.
+Don't use medicated dandruff shampoo on a baby unless a health care provider recommends it.
 
 ## Medical help
 
-If dandruff persists or your scalp becomes irritated or severely itchy, you may need a prescription shampoo, or you may have some other skin condition. See your doctor.
+See a health care provider if dandruff doesn't improve after a few weeks of using dandruff shampoo as directed, becomes severe, or your scalp is very itchy, red, swollen or sore. Also seek advice for patches of hair loss or if the rash spreads beyond the scalp; another skin condition may need treatment. For a baby, seek advice if the cradle cap is widespread, uncomfortable, swollen, bleeding or oozing, or doesn't improve after a few weeks.
 
 ## Home remedies
 
 To treat dandruff:
 
-- Shampoo regularly. Start with a mild, nonmedicated shampoo. Gently massage your scalp to loosen flakes. Rinse thoroughly.
-- Use medicated shampoo for stubborn cases. Look for shampoos containing pyrithione zinc, salicylic acid, coal tar or selenium sulfide in brands such as Head &amp; Shoulders, Neutrogena T/Sal or T/Gel, Denorex or Selsun Blue. The medicated shampoo Nizoral A-D is intended to kill dandruffcausing fungi that live on your scalp. This shampoo is available over-the-counter or by prescription. Try rotating between two types of these shampoos.
-- If you use tar-based shampoos, use them carefully. These products can leave a brownish stain on light-colored or gray hair and make the scalp more sensitive to sunlight.
-- Cut back on styling products. Hair sprays, styling gels, mousses and hair waxes can all build up on your hair and scalp, making them oilier.
-- Eat a healthy diet. A diet that provides enough zinc, B vitamins and certain types of fats may help prevent dandruff.
-- Get a little sun. Sunlight may be good for dandruff. But because exposure to ultraviolet light damages your skin and increases your risk of skin cancer, don't sunbathe.
-- Instead, just spend a little time outdoors. And be sure to wear sunscreen on your face and body.
-- Try tea tree oil. This herbal product seems to reduce dandruff. The oil comes from the leaves of the Australian tea tree and has been used for centuries as an antiseptic, antibiotic and antifungal agent. It's now included in some shampoos found in natural foods stores. The oil may cause allergic reactions in some people.
+- Shampoo regularly with a gentle shampoo to remove oil and flakes. How often to wash depends on your scalp and hair type. Gently massage the scalp and rinse thoroughly.
+- Try a medicated dandruff shampoo if gentle, regular washing doesn't help. Active ingredients include ketoconazole, zinc pyrithione, selenium sulfide, salicylic acid and coal tar. Availability and strength vary by product and location. Follow the label: apply it to the scalp, leave it on for the directed time, then rinse. If one product doesn't help, try a shampoo with a different active ingredient or alternate products as directed.
+- Protect your scalp from sunlight. Coal-tar shampoo may stain light hair and make the scalp more sensitive to sunlight. Use shade or a hat; apply broad-spectrum sunscreen with an SPF of 30 or higher to exposed scalp, especially if your hair is thinning.
+- Cut back on styling products if they irritate your scalp or build up. Hair sprays, gels, mousses and waxes can leave residue on the scalp.
+- Eat a balanced diet for general health. There isn't good evidence that extra zinc, B vitamins or particular fats prevent dandruff; don't take supplements for dandruff unless a health care provider recommends them.
+- Don't use sun exposure as a dandruff treatment. Too much ultraviolet light damages skin and increases skin cancer risk. When outdoors, protect exposed scalp with shade, a hat or sunscreen.
+- Tea tree oil isn't a proven dandruff treatment. Some shampoos contain it, but it can cause allergic skin reactions. Don't apply undiluted tea tree oil to your scalp, and stop using a product if it causes irritation or a rash.
 
 # Depression
 
