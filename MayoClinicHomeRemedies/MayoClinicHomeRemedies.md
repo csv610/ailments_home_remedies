@@ -567,58 +567,61 @@ To ease discomfort and reduce the chance of spreading infection:
 
 # Breast tenderness
 
-Generalized tenderness in both breasts may be common for many women, especially during the week before a menstrual period. These changes can be a symptom of premenstrual syndrome (see this discussion). Breast tenderness may also be caused by vigorous exercise or by an inflamed cyst.
+Breast pain is common and often changes with the menstrual cycle. It may affect both breasts in the week before a period and improve when the period starts. Pregnancy and breast-feeding can also cause tenderness. Other causes include an injury, an unsupportive bra, some medicines (including hormonal medicines), a benign breast condition such as a cyst, or the muscles and joints of the chest wall. Breast pain can affect people of any gender. In men, gynecomastia can cause breast pain; hormone therapy or chest binding can also contribute.
 
-If redness develops in breast tissue and a fever occurs, then infection of the breast (mastitis) is a concern. The infection usually occurs in only one breast. Mastitis most commonly affects women who are breast-feeding.
+Mastitis causes a painful, hot, swollen area of the breast and is most common during breast-feeding. It often affects one breast and may cause fever or flu-like symptoms. It can also occur in people who are not breast-feeding.
 
 ## Medical help
 
-Breast tenderness alone rarely signifies breast cancer. Still, if you have unexplained breast pain that persists for more than a couple of weeks, causes worry about breast cancer or otherwise disrupts your life, get checked by your doctor. Also see your doctor if tenderness is associated with a lump or change in breast texture.
+Breast pain by itself is rarely a sign of breast cancer. Arrange a medical assessment for a new or unusual breast change, including a lump or swelling, skin dimpling or redness, a new change in the nipple, or unusual nipple discharge. Contact a health care professional if pain occurs daily for more than two weeks, is in one specific area, worsens, disrupts sleep or daily activities, or does not improve with simple measures. Seek advice sooner for a new or concerning change.
+
+Get prompt medical advice if a breast becomes hot, red, swollen and painful, especially with a high temperature, chills, or feeling unwell. Seek urgent help if symptoms worsen quickly or you feel very unwell. Anyone with possible mastitis who is not breast-feeding should contact a health care professional promptly. If you are breast-feeding and symptoms are not starting to improve within 12 to 24 hours of home care, contact a health care professional.
 
 ## Home remedies
 
 To reduce breast tenderness:
 
-- Use hot or cold compresses on your breasts.
-- Wear a firm support bra. Have it fitted by a professional if possible.
-- Wear a sports bra during exercise and while sleeping. This may be especially beneficial when your breasts are more sensitive.
-- Experiment with relaxation therapy. This can help control the high levels of anxiety associated with severe breast pain.
-- Limit or eliminate caffeine. This is a dietary change many women swear by, although medical studies of caffeine's effect on breast pain and other premenstrual symptoms have been inconclusive.
-- Decrease the amount of fat in your diet. Aim for less than 20 percent of total calories. This may help relieve breast pain by altering the fatty acid balance.
-- Use a pain reliever. Nonprescription options such as acetaminophen (Tylenol, others) or ibuprofen (Advil, Motrin IB, others) may help alleviate breast pain.
-- Though not proved, vitamins and dietary supplements may lessen breast pain. Evening primrose oil appears to change the balance of fatty acids in your cells, which may reduce breast pain. Studies of vitamin E show a possible beneficial
-- effect on breast pain, but the medical literature to date remains inconclusive.
+- Use a cool compress for comfort. A warm or cool compress may help some people; avoid applying extreme heat or cold directly to the skin.
+- Wear a comfortable, supportive, well-fitting bra during the day and during exercise. A soft bra at night is optional if it feels comfortable.
+- If you are breast-feeding and have mastitis, continuing to feed your baby as usual is generally advised. A midwife or lactation specialist can help with positioning and attachment.
+- Keep a brief pain diary noting when pain occurs, where it is, and whether it relates to your menstrual cycle. This can help identify a pattern to discuss with a health care professional.
+- Relaxation techniques may help you cope with pain or stress, though they do not treat an underlying breast condition.
+- Some people choose to try reducing caffeine, but evidence that this eases breast pain is limited. Avoid restrictive diets; a specific low-fat target has not been established as a treatment.
+- Nonprescription pain relievers such as acetaminophen (paracetamol) or ibuprofen may help. Follow the package directions and ask a pharmacist or health care professional if you are pregnant, breast-feeding, have other health conditions, or take other medicines.
+- Evidence for vitamin E and evening primrose oil is limited and mixed; do not assume they will help. Supplements can have side effects or interact with medicines, so ask a health care professional before using them.
 - See this discussion for other tips in the section on premenstrual syndrome.
 
 # Bronchitis
 
-Bronchitis is an inflammation of the lining of your bronchial tubes, which carry air to and from your lungs. It's usually caused by a viral infection, producing a deep cough that, in turn, brings up yellowish-gray matter from your lungs.
+Bronchitis is inflammation of the airways that carry air to and from your lungs. Acute bronchitis is usually caused by a virus and often follows a cold or other respiratory infection. It causes a cough, with or without mucus. Mucus may be clear, white, yellow or green; its color alone does not show whether an infection is bacterial or whether antibiotics are needed.
 
-A common condition, acute bronchitis often develops from a cold or other respiratory infection. Chronic bronchitis, a more serious condition, is a constant irritation or inflammation of the bronchi, often due to smoking.
+Chronic bronchitis is a long-term condition involving a productive cough for at least three months in each of two consecutive years, after other causes have been considered. It is commonly associated with chronic obstructive pulmonary disease (COPD) and smoking. A health care professional should assess ongoing or repeated breathing symptoms.
 
 Signs and symptoms of bronchitis may include:
 
-- Cough
-- Production of mucus, either clear or white, or yellowish gray or green in color
-- Shortness of breath, made worse by mild exertion
+- Cough, with or without mucus
 - Wheezing
+- Shortness of breath
 - Fatigue
 - Slight fever and chills
 - Chest discomfort
 
 ## Medical help
 
-Short-lived (acute) bronchitis usually disappears in a matter of days. Contact a doctor if you experience shortness of breath or a fever of 101 F or higher for more than three days. If your cough lasts for more than 10 days with no end in sight, seek medical attention.
+Acute bronchitis usually improves on its own, but the cough can last up to about three weeks. Contact a health care professional if symptoms are getting worse, the cough lasts longer than three weeks, you cough up blood, you have chest pain, or you are short of breath. Seek advice sooner if you are pregnant, older, have a long-term health condition or a weakened immune system, or feel very unwell. Get urgent emergency help for severe trouble breathing, blue or gray lips or skin, or sudden confusion. A high or persistent fever also needs medical advice.
+
+Most acute bronchitis is viral, so antibiotics do not help and are not routinely recommended. A clinician may evaluate you for another cause, such as pneumonia or whooping cough, when symptoms or examination suggest it.
 
 ## Home remedies
 
-Besides the basic guidelines of getting plenty of rest and drinking plenty of fluids, the following suggestions can help make you more comfortable, speed recovery, prevent complications and help control symptoms:
+Rest, drink fluids, and use these measures for symptom relief. They do not treat chronic lung disease or replace medical assessment when it is needed:
 
-- Avoid exposure to irritants, such as tobacco smoke. Don't smoke. Wear a mask when the air is polluted or if you're exposed to irritants, such as paint or household cleaners with strong fumes.
-- Use a humidifier in your room. Warm, moist air helps relieve coughs and loosens mucus in your airways. But be sure to clean the humidifier according to the manufacturer's recommendations to avoid the growth of bacteria and fungi in the water container.
-- Use over-the-counter medications. To relieve pain and lower a high fever, acetaminophen (Tylenol, others) and ibuprofen (Advil, Motrin IB, others) may help.
-- Consider a face mask outside. If cold air aggravates your cough and causes shortness of breath, put on a cold-air face mask before you go outside.
-- Try pursed-lip breathing. If you have chronic bronchitis, you may breathe too fast. Pursed-lip breathing helps slow your breathing, and may make you feel better. Take a deep breath, then slowly breathe out through your mouth while pursing your lips (hold them as if you're going to kiss someone.) Repeat. This technique increases the air pressure in your airways.
+- Avoid tobacco smoke and other airborne irritants. Do not smoke; if you smoke, ask a health care professional about help to quit. Limit exposure to polluted air and strong fumes.
+- A clean cool-mist humidifier may soothe irritation. Follow the manufacturer's cleaning instructions to prevent mold and bacteria from growing in the device.
+- Honey may soothe a cough in adults and children at least 1 year old. Never give honey to a child younger than 1 year.
+- Acetaminophen (paracetamol) or ibuprofen may relieve aches or fever. Follow the label and check with a pharmacist or health care professional if you are pregnant, have a health condition, or take other medicines. Ask a pharmacist before using cough or cold medicines, especially for a child.
+- If cold air triggers coughing, cover your nose and mouth with a scarf or mask outdoors. New or worsening shortness of breath needs medical assessment rather than self-treatment with a face covering.
+- If you have COPD and a clinician or respiratory therapist has taught you pursed-lip breathing, use it as part of your care plan. Breathe in gently through your nose, then breathe out slowly through pursed lips for longer than the inhalation. Do not rely on this technique for new or severe breathing difficulty; seek medical care.
 
 # Bruises
 
