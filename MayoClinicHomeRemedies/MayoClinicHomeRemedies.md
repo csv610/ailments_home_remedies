@@ -847,31 +847,31 @@ Follow the medicine label and do not take more than directed. Check labels for t
 
 # Cold sores
 
-Cold sores are small, painful, fluid-filled blisters that may appear on your mouth, lips, nose, cheeks or fingers. While cold sores occur most often in adolescents and young adults, they can occur at almost any age. Outbreaks decrease after age 35.
+Cold sores are small, painful, fluid-filled blisters that may appear on or around your lips and mouth, and sometimes on your nose, cheeks or fingers.
 
-The herpes simplex virus causes cold sores. There are two types of this virus: Type 1 usually causes cold sores, while type 2 is most often responsible for genital herpes. However, either type can cause sores in the facial area or on the genitals.
+The herpes simplex virus causes cold sores. There are two types of this virus: Type 1 most commonly causes oral cold sores, while type 2 most often causes genital herpes. However, either type can infect the mouth or genitals.
 
-You can get cold sores from contact with another person who has an active condition. Eating utensils, razors, towels or direct skin contact are common means of spreading this infection.
+The virus spreads mainly through close contact with an infected person's mouth, saliva or a cold sore, such as through kissing. It can sometimes spread even when no sore is visible. The risk is greatest when a sore is active.
 
-Symptoms may not start for up to 20 days after you were first exposed to the virus. The blisters develop on a raised, red, painful area of skin. Pain or tingling often precedes blister formation by one to two days. Cold sores typically clear up in seven to 10 days.
+Many people have no noticeable symptoms after first getting the virus. When symptoms do occur, they typically begin within about two to 12 days after exposure. A cold sore may begin with pain, tingling, itching or burning, followed by blisters on a raised, red area of skin. Cold sores often start to heal within 10 days, though healing can take up to two weeks.
 
 After the initial infection, the virus periodically re-emerges at or near the original site. Fever, menstruation and exposure to the sun may trigger the recurrence.
 
 ## Medical help
 
-If you have frequent bouts of cold sores, an antiviral medication may help. These medications inhibit the growth of the herpes virus. Talk to your doctor about a prescription.
+Antiviral medicine may shorten an outbreak when started at the first tingling or burning. Taking antiviral medicine daily may reduce how often outbreaks happen. Ask a healthcare professional whether treatment is appropriate, especially if outbreaks are frequent, severe or painful.
 
-Caution: If you have a cold sore, take special care to avoid contact with infants or anyone who has eczema (see this discussion). A person with eczema is more susceptible to infection. Also, avoid people who are taking medications for cancer and organ transplantation because they have decreased immunity. Herpes simplex viral infections can lead to potentially serious eye complications.
+Seek prompt medical care if a sore is near your eye or you have eye pain, redness, light sensitivity or blurred vision. Also seek advice for very large or painful sores, sores that have not started to heal after about 10 days or have not healed within two weeks, or six or more outbreaks a year. People with eczema or a weakened immune system may be at risk of more serious infection. Avoid close contact with them while a sore is active. Do not kiss newborns or young infants while you have a cold sore; HSV infection can be dangerous for them.
 
 ## Home remedies
 
 Cold sores generally clear up without treatment. These steps may provide relief:
 
-- Rest and try pain relievers. Take nonprescription pain relievers if you have a fever or the cold sore is painful. Nonprescription pain creams also may provide comfort, but they won't speed healing. Note: Children and teenagers recovering from flu-like symptoms should never take aspirin. This is because aspirin has been linked to Reye's syndrome, a rare but potentially life-threatening condition, in such children.
+- Use a nonprescription pain reliever if needed and follow the label. A topical pain-relief cream may ease discomfort, but it does not treat the virus. Antiviral products are different and work best when started early. Children and teenagers with or recovering from flu-like illness or chickenpox should not take aspirin unless a healthcare professional directs them to do so, because of the risk of Reye's syndrome.
 - Don't squeeze, pinch or pick at any blister.
-- Apply compresses. Try applying ice or warm compresses to the blisters to ease pain.
-- Wash before contact. Wash your hands carefully before touching another person. Avoid kissing and skin contact with people while blisters are present.
-- Use sunblock. Apply on your lips and face before prolonged exposure to the sun - during winter and summer - to prevent cold sores.
+- Apply a cool, damp cloth or a wrapped cold pack briefly to ease pain.
+- Avoid spreading the virus. From the first tingling or burning until the sore is completely healed, avoid kissing and oral sex. Do not share lip balm, utensils, cups or towels that may have touched the sore. Wash your hands before and after touching the sore or applying medicine, and avoid touching your eyes.
+- Protect your lips from the sun. If sunlight triggers your outbreaks, use broad-spectrum lip balm with SPF 30 or higher and reapply as directed. Sun protection may reduce recurrences but cannot guarantee prevention.
 
 # Colic
 
