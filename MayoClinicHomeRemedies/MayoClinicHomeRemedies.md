@@ -1443,48 +1443,38 @@ A rectal temperature of 100.4 F (38 C) or higher in a baby younger than 3 months
 
 # Dizziness
 
-Lightheadedness, weakness, loss of balance, faintness, wooziness and unsteadiness on your feet are signs and symptoms associated with dizziness. You may feel that you or your surroundings are rotating - a condition known as vertigo. You may need to support yourself or hold on to something to maintain your balance.
-
-Dizziness is one of the most common reasons why people visit their doctors. Although it may be disabling, dizziness rarely signals a serious, lifethreatening condition. Treatment depends on the cause and on your symptoms, but it's usually effective.
-
-Fainting is a sudden, brief loss of consciousness that may accompany dizziness. Fainting may be caused by a variety of medical disorders, including heart disease, severe coughing spells and circulatory problems. It may also be related to:
-
-- Blood pressure and heart rhythm medications
-- Excessive sweating, vomiting or diarrhea causing fluid loss
-- Upsetting news or sights
-- Rapid drop in blood pressure, for example, when you stand quickly from a sitting or reclining position
+People use the word dizziness to describe several sensations, including lightheadedness, feeling faint, unsteadiness, or vertigo (a feeling that you or your surroundings are spinning). Causes vary and can include dehydration, a drop in blood pressure when standing, inner-ear problems, medicines, or other health conditions. Fainting is a brief loss of consciousness and can have causes that need medical evaluation.
 
 ## Medical help
 
-Seek medical care if symptoms of dizziness persist for weeks or become severe. Seek emergency care for fainting or when dizziness is accompanied by signs and symptoms such as pain in the chest or head, trouble with breathing, numbness or continuing weakness or paralysis, irregular heartbeat, confusion, decreased responsiveness, memory loss, seizure, trouble talking, problems with vision or coordination, blood in stools (sometimes indicated by black tarry stools) or other signs of blood loss, or nausea or vomiting.
+Call emergency services for sudden dizziness with face drooping, weakness or numbness on one side, trouble speaking, sudden vision loss, a severe sudden headache, chest pain, trouble breathing, or a fast or irregular heartbeat. Get urgent help if someone faints and does not quickly recover, faints during exercise or while lying down, is injured, or has trouble breathing. Arrange medical evaluation after any fainting episode and for dizziness that is severe, new, keeps returning, or does not go away.
 
 ## Home remedies
 
-If you feel faint or dizzy, find a safe place to lie down or sit down. If you lie down, elevate your legs slightly to return blood to your heart. If you can't lie down, then sit leaning forward and put your head between your knees.
+If you feel faint, lie down with your legs raised if you can do so safely; otherwise sit and lower your head. Stay in place until the feeling passes, then get up slowly. If you feel spinning or unsteady, sit or lie down and move carefully to reduce the risk of falling.
 
 ## Prevention of dizziness
 
-- Stand and change positions slowly. Do this particularly when turning from side to side or when changing from lying down to standing up. Before standing up in the morning, sit on the edge of the bed for a minute or two.
+- Change positions slowly, especially when getting up from lying down or sitting.
 - Pace yourself. Take breaks when you are active in heat and humidity.
-- Dress appropriate to weather conditions This will help you to avoid overheating.
-- Drink enough fluids to avoid dehydration. Aim to drink at least 48 to 64 ounces a day, unless your doctor tells you to limit fluids.
-- Avoid caffeine and alcohol. Excessive use of these substances can contribute to dehydration and worsen signs and symptoms of dizziness.
-- Use caution. Don't drive a car or operate dangerous equipment if you feel dizzy.
-- Check your medications. Your doctor may need to adjust your prescriptions.
+- Dress for the weather and take breaks to avoid overheating.
+- Drink fluids if dehydration may be contributing, unless you have been told to limit fluids. Follow your clinician's advice about fluid intake if you have a heart or kidney condition.
+- Do not drive, climb, or use dangerous equipment while dizzy.
+- Ask a health care professional to review medicines that may be contributing to dizziness. Do not stop prescription medicines on your own.
 
 # Dry eyes
 
-Healthy eyes are continuously covered by a thin layer of fluid - a tear film that remains stable between the blinks of your eyelids. The tear film lubricates the eyes and helps maintain clear vision.
+Healthy eyes are covered by a tear film that lubricates the surface and helps maintain clear vision.
 
-Dry eyes occur when the tear film is destabilized, often due to decreased fluid production from your tear glands. This allows dry spots to form on the surface of your eyes. Poor tear quality also can cause dry eyes.
+Dry eye occurs when the eyes do not make enough tears or when tears evaporate too quickly. Problems with tear quality can also contribute. Dry eye may affect one or both eyes.
 
-Dry eyes are a common source of discomfort. The condition usually affects both eyes, especially in women after menopause. Some drugs - such as antihistamines, sleep medications and some high blood pressure medications - also can cause dry eyes or make them worse.
+Dry eye is more common with age and after menopause, and can be related to some health conditions, contact lens use, eye procedures, or medicines such as antihistamines. Do not stop a prescribed medicine without medical advice.
 
-Signs and symptoms of dry eyes may include:
+Signs and symptoms may include:
 
 - Stinging, burning or scratchy sensations
 - Stringy mucus in or around your eyes
-- Increased eye irritation from smoke or wind
+- Increased irritation from smoke or wind
 - Eye fatigue after short periods of reading
 - Sensitivity to light
 - Difficulty wearing contact lenses
@@ -1493,305 +1483,177 @@ Signs and symptoms of dry eyes may include:
 
 ## Medical help
 
-Seek medical care if the condition continues despite self-care efforts. Your doctor may prescribe a medication for chronic dry eyes or refer you to a specialist if needed.
+Seek prompt eye care for eye pain, sudden vision changes, an eye injury, marked redness, light sensitivity, or discharge. If dryness persists or keeps returning, an eye care professional can check for other causes and discuss treatment.
 
 ## Home remedies
 
-To help reduce dryness in your eyes:
-
-- Try over-the-counter artificial tears. Choose a type that doesn't contain a redness remover (these may worsen symptoms). If you're sensitive to preservatives, try singleuse preservative-free lubricants. If your eyes are dry overnight, use a gel-type lubricant at bedtime. Ask your doctor which option might work best for you.
-- Avoid air blowing in your eyes. Don't direct hair dryers, car heaters, air conditioners or fans toward your eyes.
-- Blink often. Consciously blinking repeatedly helps spread your tears more evenly across the surface of your eyes.
+- Try lubricating eye drops (artificial tears). Avoid drops marketed to remove redness, which can worsen irritation with repeated use. If you need drops more than four times a day, choose preservative-free drops. A gel or ointment may help overnight but can blur vision temporarily.
+- Avoid air blowing in your eyes. Do not direct hair dryers, car heaters, air conditioners or fans toward your eyes.
+- Take screen breaks and blink fully and often, which helps spread tears over the eye surface.
 - Avoid rubbing your eyes.
-- Cover your eyes. Wear glasses on windy days and goggles while swimming or skiing.
-- Add moisture to the air. In winter, a humidifier can improve the dry indoor air. Some people use specially designed glasses that form a moisture chamber around the eye, creating additional humidity.
-- Don't smoke and avoid secondhand smoke. Avoid all types of smoke, even the type from a fireplace or burning leaves.
+- Protect your eyes from wind and dry air with glasses or wraparound sunglasses. Use swim goggles in pools and avoid wearing contact lenses while swimming.
+- Add moisture to dry indoor air with a clean humidifier, if helpful.
+- Do not smoke and avoid secondhand smoke.
 
 # Dry mouth
 
-Saliva is a clear liquid mixture that moistens your mouth and helps with digestion. It's produced in your salivary glands. When there's a lack of saliva, your mouth feels dry and the saliva seems thick and stringy. Your lips crack, and splits in the skin appear at the corners of your mouth. A sore throat may develop, and you may have difficulty speaking and swallowing.
+Saliva moistens the mouth, helps with swallowing and digestion, and protects teeth. Dry mouth (xerostomia) occurs when there is not enough saliva. It may cause a sticky or dry feeling, thick saliva, cracked lips, trouble tasting, chewing, speaking or swallowing, and sores at the corners of the mouth. Dry mouth can increase the risk of tooth decay and oral infections.
 
-Dry mouth may seem like little more than a nuisance, but it can have a very negative impact on your enjoyment of food and the health of your teeth. The medical term for dry mouth is xerostomia.
-
-Without enough saliva, the food in your mouth will seem dry and difficult to swallow. You won't be able to taste properly because of a dry tongue. And your digestion will be affected. Dry mouth can also contribute to tooth decay, since saliva limits the growth of bacteria and washes away food and plaque.
-
-Although the treatment of dry mouth depends on the cause, it's often a side effect of medication. Dry mouth is also more common as you age.
+Medicines are a common cause. Health conditions, including diabetes and Sjögren's disease, can also contribute. Dry mouth is not an inevitable part of aging.
 
 ## Medical help
 
-If you've noticed persistent signs and symptoms of dry mouth, make an appointment with your family doctor or your dentist.
+If dry mouth persists, make an appointment with a dentist or health care professional to look for a cause and discuss treatment. Do not stop or change prescribed medicines on your own.
 
 ## Home remedies
 
-If the cause of dry mouth either can't be determined or can't be resolved, the following tips may help improve your symptoms and keep your teeth healthy:
-
-- Encourage salivation. Chewing sugar-free gum or sucking on sugar-free hard candies helps stimulate saliva production.
-- Limit your caffeine intake. Caffeine can make your mouth drier.
-- Avoid sugary or acidic foods and candies. They increase the risk of tooth decay.
-- Brush with a fluoride toothpaste. Ask your dentist if you might benefit from prescription fluoride toothpaste.
-- Include other fluoride products. Use a fluoride rinse or brush-on fluoride gel before bedtime.
-- Don't use a mouthwash that contains alcohol because this can make your mouth drier.
-- Stop all tobacco use.
-- Sip water regularly.
-- Try over-the-counter saliva substitutes. Look for ones containing carboxymethyl cellulose or hydroxyethyl cellulose, such as Biotene Oralbalance.
-- Avoid using over-the-counter antihistamines and decongestants. These medications can make symptoms worse.
-- Breathe through your nose, not your mouth.
-- Add moisture to the air. Use a room humidifier at night.
+- Sip water regularly and during meals. Sugar-free drinks may also help.
+- Chew sugar-free gum or suck on sugar-free hard candy to stimulate saliva. Avoid hard candies if choking is a concern.
+- Limit caffeine if it worsens dryness. Avoid tobacco, alcohol, and sugary or acidic foods that can increase tooth decay.
+- Brush twice a day with fluoride toothpaste and clean between your teeth daily. Ask your dentist whether a fluoride rinse, gel, or more frequent dental visits are appropriate.
+- Try an over-the-counter saliva substitute or moisturizing gel according to its label.
+- Ask a health care professional or pharmacist whether any medicines may be worsening dry mouth. Do not stop prescribed medicines on your own; alternatives or dose changes may be possible.
+- If you often breathe through your mouth because your nose is blocked, ask a health care professional about the cause.
+- Add moisture to the air with a clean humidifier at night.
 
 # Dry skin
 
-Dry skin is often a temporary or seasonal problem - one that you experience only in winter or summer, for example - but the problem may remain a lifelong concern. Patches of itchy, irritated skin announce its arrival.
-
-Although your skin is often driest on your arms, lower legs and sides of your abdomen, the locations where these dry patches form can vary considerably from one person to the next.
-
-Signs and symptoms of the condition will depend on your age, health status, living environment, the amount of time you spend outdoors, and the specific cause of your problem.
-
-With dry skin, you may have one or more of the following:
-
-- Sensation of skin tightness, especially after showering, bathing or swimming
-- Skin that appears shrunken or dehydrated
-- Skin that feels and looks rough rather than smooth
-- Itching that sometimes may be intense
-- Slight to severe flaking, scaling or peeling skin
-- Fine lines or cracks in the skin
-- Redness
-
-## Causes
-
-Dry skin is caused primarily by your amount of exposure to certain environments, particularly when the air is dry and has low humidity. Common causes of dry skin include:
-
-- Weather. In general, your skin is driest in the winter, when temperatures and humidity levels plummet. Winter conditions also tend to make many existing skin conditions worse. But the reverse may be true if you live in desert regions, where temperatures can soar but humidity levels remain low.
-- Interior heating and air conditioning. Central heating and cooling systems, as well as wood-burning stoves, space heaters and fireplaces, all reduce humidity and dry your skin.
-- Hot baths and showers. Frequent cleaning and rinsing, especially if you like hot water and long soaks, breaks down the lipid barriers in your skin and dries you out. So does frequent swimming, particularly in chlorinated pools.
-- Harsh soaps and detergents. Many popular soaps and detergents strip lipids and water from your skin. Deodorants and antibacterial soaps are usually the most damaging, as are many shampoos, which dry out your scalp.
-- Sun exposure. Like any type of heat, the sun dries your skin. Yet damage from ultraviolet (UV) radiation penetrates far below the top layer of skin. The most significant damage occurs deep, where collagen and elastin fibers break down much more quickly than they should, leading to deep wrinkles and loose, sagging skin (solar elastosis). Sundamaged skin may have the appearance of dry skin.
+Dry skin can feel tight, rough, itchy, or flaky and may crack. It is common in cold or dry weather and can be worsened by hot baths, frequent washing, harsh cleansers, or some medicines. Persistent dryness can also be related to a skin condition or another health problem.
 
 ## Medical help
 
-Most cases of dry skin respond well to lifestyle changes and home remedies. See your doctor if:
-
-- Your skin doesn't improve in spite of your best efforts
-- Dry skin is accompanied by redness
-- Dryness and itching interfere with sleeping
-- You have open sores or infections from scratching
-- You have large areas of scaling or peeling skin
-- The itching is out of proportion to the dry skin
+See a health care professional if dry skin does not improve with gentle skin care, if itching disrupts sleep, or if skin is painful, widely inflamed, cracking, bleeding, or showing signs of infection such as increasing redness, warmth, swelling, or pus.
 
 ## Home remedies
 
-Consider this: It's more important to prevent moisture from leaving your skin than it is to try adding moisture back into your skin. Although it may not be possible to achieve flawless skin, the following measures can help keep it moist and healthy:
+These steps can help protect the skin barrier and reduce water loss:
 
-## Moisturize your skin
-
-Moisturizers form a seal over your skin that helps keep water from evaporating from its surface. Thicker moisturizers work best, such as the over-the-counter brands CeraVe, Eucerin and Cetaphil. Also consider using cosmetics that contain moisturizers. If your skin is extremely dry, you may want to apply an oil, such as baby oil, while your skin is still moist. Oil has more staying power on the skin than moisturizers do.
-
-## Avoid harsh, drying soaps
-
-If you have dry skin, it's best to use cleansing creams, gentle skin cleansers, and bath or shower gels with added moisturizers. Choose mild soaps that have added oils and fats, such as Neutrogena, Basis or Dove. Avoid deodorant and antibacterial detergents, which are especially harsh. You might want to experiment with several brands until you find one that works well for you. Your skin should feel soft and smooth after cleansing, never tight or dry. If your skin is particularly dry, you may want to apply soap only to body folds, such as your underarms and groin.
-
-## Limit bath time
-
-Hot water and long showers or baths remove oils from your skin. Limit your bath or shower time to about 10 minutes or less, and
+- Bathe or shower briefly, for about 5 to 10 minutes, using warm rather than hot water. Avoid long soaks and vigorous scrubbing.
+- Use a gentle, fragrance-free cleanser only where needed. Pat the skin partly dry rather than rubbing.
+- Apply a fragrance-free cream or ointment while the skin is still damp after bathing, and reapply whenever skin feels dry. Creams and ointments often hold moisture better than lotions.
+- Protect your skin from cold, wind, and sun. Use broad-spectrum sunscreen with SPF 30 or higher on exposed skin.
+- If indoor air is very dry, a clean humidifier may help. Avoid scratching; keep nails short and seek advice before using medicated anti-itch creams.
 
 # Ear infection
 
-A middle ear infection (otitis media) is one of the most common conditions of early childhood. Studies show that 3 out of 4 children have had at least one middle ear infection by age 3. Many have multiple episodes. Though less common, adults also can get ear infections.
+A middle ear infection (acute otitis media) is common in children and can also occur in adults. It often follows a cold or another respiratory infection. Fluid can collect behind the eardrum when the eustachian tube that connects the middle ear with the back of the nose becomes swollen. Viruses cause many infections; bacteria cause some.
 
-The condition often starts with a respiratory infection, such as a cold, which is caused by a virus. Colds may cause swelling and inflammation in the narrow passageway (eustachian tube) that connects the middle ear to the nose. Inflammation may block one of the tubes completely, trapping fluid in the middle ear and causing infection.
+Symptoms may include ear pain, pressure or fullness, fever, temporary hearing changes, and fluid draining from the ear. Young children may pull at an ear, cry, sleep poorly, or seem unusually irritable. A health care professional needs to examine the ear to confirm the diagnosis; ear pain can have other causes. Fluid may remain behind the eardrum for weeks after other symptoms improve and does not always mean infection persists.
 
-Signs and symptoms include earache, feeling of blockage in the ear, fever of 100 F or higher, and temporary hearing loss. Children may tug or pull at their ears, cry more than usual, have trouble sleeping, and be unusually irritable. A discharge may drain from the ear.
-
-Your doctor will examine your child and study the symptoms. Many cases of ear infection won't need treatment such as antibiotics. The next steps depend on many factors, including your child's age and medical history.
-
-Before prescribing antibiotics, many doctors may recommend a wait-andsee approach for the first 72 hours, especially if the child has few symptoms. Most ear infections cause discomfort and worry but generally clear up on their own in just a few days.
-
-Some doctors believe people who have a middle ear infection with discharge should also be given antibiotics. However, it's not universally agreed that the antibiotics are necessary or will work to prevent the infection.
-
-If the medication is effective, your child should start feeling better in a few days. Be sure to take the antibiotic for the full length of the prescription. Remember, antibiotics won't help an infection caused by a virus - and the overuse of antibiotics contributes to strains of bacteria that resist the medications.
+Many mild infections improve without antibiotics. After examining the child, a clinician may recommend watchful waiting for 2 to 3 days or a delayed prescription. Antibiotics are more likely to be recommended for very young children, severe symptoms, drainage, or certain other clinical situations. Follow the clinician's advice and take prescribed medicine exactly as directed.
 
 ## What about recurrent infections?
 
-Many ear infections resolve on their own after about three days. However, some long-lasting or recurrent ear infections may lead to complications. Usually, fluid buildup from an ear infection disappears in a few weeks. But sometimes it remains in the middle ear for months, which can damage the eardrum and bones of the middle ear, causing long-term hearing loss.
+Repeated infections or persistent fluid with hearing difficulty may need follow-up. A health care professional can check hearing and discuss whether further treatment is needed.
 
 ## Can you prevent ear infections?
 
-Preventing ear infections is difficult, but these approaches may help reduce your child's risk:
-
-- Breast-feeding has been shown to reduce the frequency of ear infections and should be considered, if possible.
-- When bottle-feeding, hold your baby in an upright position.
-- Avoid exposing your child to tobacco smoke.
-- Keep immunizations up to date. Certain vaccines, such as the pneumoccal vaccine, can reduce the risk of middle ear infections in your child.
+You cannot prevent every ear infection, but avoiding tobacco smoke, keeping recommended vaccinations up to date, and breastfeeding when possible may lower a child's risk.
 
 ## Do children outgrow ear infections?
 
-For many parents, coping with the ear infections of their young children is almost as routine as changing wet diapers. But most children stop having ear infections by age 4 or 5. As your child matures, the eustachian tubes become wider and more angled, making it harder for inflammation to block the passageway and easier for fluid to drain out of the ear. Although ear infections still may occur in adults, they probably won't develop as often.
+Middle ear infections are most common in young children and become less common as the eustachian tubes grow and function differently. Adults can still get them.
 
 ## Medical help
 
-Contact your child's doctor if pain lasts more than a day or so or it's associated with fever. About 80 percent of children's ear infections resolve on their own, without using antibiotics. But antibiotics may be used if your child is under 2 years old, has recurrent middle ear infections or has a high-risk medical condition. Keep immunizations up to date: Some may help reduce the risk of middle ear infections.
+Arrange medical advice for a baby younger than 6 months with suspected ear infection, severe or worsening pain, symptoms not improving after 2 to 3 days, ear drainage, or a new hearing change. Seek urgent care for redness or swelling behind the ear, a stiff neck, severe headache, confusion, facial weakness, or a child who appears very ill. Recurrent infections or hearing difficulty that continues after the infection clears also need follow-up.
 
 ## Home remedies
 
-To find relief from ear infections, try the following:
-
-- Over-the-counter medications. If your child is uncomfortable, ask the doctor about using an over-thecounter pain reliever such as acetaminophen (Tylenol, others) or ibuprofen (Advil, Motrin IB, others). Use the correct dose for your child's age and weight. Don't give aspirin to children, due to the risk of Reye's syndrome - a rare but serious condition. Giving over-the-counter cough or cold medications also isn't recommended for children age 2 and younger.
-- Warm compress. It may help to place a warm, moist cloth over the affected ear.
-- Distractions. When caring for your child, plan low-key activities, such as reading books aloud, singing or playing board games. And don't underestimate the benefits of some extra cuddling.
+- Use acetaminophen or, when age-appropriate, ibuprofen according to the product label or a clinician's dosing advice. Ask a clinician or pharmacist about the correct dose for a child. Do not give aspirin to children or teenagers.
+- Place a warm, not hot, cloth over the affected ear.
+- Encourage rest and fluids. Do not put drops, oil, or other objects in the ear unless a health care professional recommends them, especially if there is drainage or a possible eardrum hole.
+- Do not use decongestants or antihistamines to treat a middle ear infection; they do not reliably help. Avoid over-the-counter cough and cold medicines in young children unless a clinician recommends them.
 
 # Ear ringing
 
-Some people may hear a persistent ringing or buzzing sound in their ears when no other sounds are present. The noise, known as tinnitus, seems to originate in their heads and not come from their surroundings.
-
-Although bothersome, tinnitus usually isn't a sign of something seriously wrong. The cause of the sound is often unknown. Sometimes, however, tinnitus may be treated if an underlying cause can be identified: Earwax buildup or a foreign object in the ear canal or infection. The sound also may be caused by high doses of aspirin or large amounts of caffeine.
-
-Persistent ringing in one or both ears may also be a symptom of a more serious ear disorder, particularly if it's accompanied by hearing loss or dizziness.
+Tinnitus is hearing a sound, such as ringing, buzzing, or humming, when there is no outside source. It may be constant or come and go, and can be heard in one or both ears. Common associations include hearing loss, exposure to loud noise, earwax blockage, and some medicines. The cause is not always found. High doses of aspirin and some other medicines can cause or worsen tinnitus; do not change a prescribed medicine without medical advice.
 
 ## Medical help
 
-If ringing in your ear gets worse, persists or is accompanied by hearing loss or dizziness, consider getting a full evaluation from your doctor. The doctor may pursue further testing. Although most causes of tinnitus are benign and not life-threatening, it can be a difficult and frustrating condition to treat.
+Seek emergency medical care for sudden hearing loss, even if it occurs with ear fullness, dizziness, or tinnitus. Arrange an evaluation for tinnitus that is persistent, mostly in one ear, or beats in time with your pulse, or if it comes with hearing changes or dizziness.
 
 ## Home remedies
 
-Strategies to help you cope with a persistent ringing or buzzing sound in your ear include:
-
-- Explore aspirin alternatives. If aspirin in high doses has been recommended to you, ask your doctor about alternatives. If you're taking aspirin on your own, try lower doses or another kind of over-the-counter pain medication.
-- Avoid nicotine, caffeine and alcohol. All of these substances may aggravate the condition.
-- Manage stress. Stress can make tinnitus worse. Stress management, whether through relaxation therapy, biofeedback or exercise, may provide some relief.
-- Limit causes. Try to determine a cause for the tinnitus, such as exposure to loud noise, and avoid the cause, if possible.
-- Protect your ears. Wear earplugs or some form of hearing protection when you're exposed to loud noise, such as when you're working with yard equipment (snow blower, leaf blower, lawn mower or power tools).
-- Cover your symptoms. Some people benefit from covering up the ringing sound with another, more acceptable sound, such as soft music from a radio as you fall asleep.
-- Try a masker. Some people may benefit by wearing a device that fits in the ear and produces white noise that masks the ringing.
+- Use gentle background sound, such as a fan, quiet music, or a sound machine, especially at bedtime. Keep the volume comfortable.
+- Protect your hearing from loud noise with properly fitted earplugs or earmuffs. Avoid inserting objects into the ear canal.
+- Keep a regular sleep routine and use relaxation strategies if stress makes the sound harder to manage. A clinician can discuss sound therapy, hearing aids, or tinnitus-focused counseling if symptoms interfere with daily life.
+- Do not stop aspirin or another prescribed medicine on your own. Ask the prescriber or pharmacist whether a medicine could be contributing. Avoid caffeine or alcohol only if you notice that they worsen your symptoms.
 
 # Earwax blockage
 
-Earwax is part of your body's natural defenses. It helps protect the ear canal by trapping dirt and slowing the growth of bacteria. At times, though, blockage of the ear canal occurs if you produce too much earwax or a buildup of earwax becomes too hard to wash away naturally. This may give you an earache or feeling of fullness in the affected ear, or cause ear noise (tinnitus).
+Earwax protects the ear canal by trapping dirt and helping keep the skin healthy. Usually it moves out on its own. A buildup that blocks the ear canal may cause fullness, reduced hearing, ringing, or discomfort. Not all ear pain or hearing changes are caused by earwax.
 
 ## Note of caution
 
-The safest way to have earwax removed is to have it done by your doctor. Your ear canal and eardrum are extremely delicate structures that can be damaged easily. Don't poke them with objects such as cotton swabs, paper clips or bobby pins, especially if you have had ear surgery, have a hole in your eardrum, or are having ear pain or drainage. These objects may push the wax deeper, damaging the ear canal lining and eardrum.
+Do not put cotton swabs, fingers, paper clips, or other objects into the ear canal; they can push wax deeper or injure the canal or eardrum. Ear candling does not remove wax and can cause burns or other injury.
 
-Flushing wax out of the ears should be avoided if you've had an eardrum perforation or ear surgery, unless your doctor approves. If infection is a concern, don't flush your ears.
-
-Some people use ear candling, a technique that involves placing a lighted, hollow, cone-shaped candle into the ear, to remove earwax. This procedure doesn't work and may cause additional injury, such as burns or perforations.
+Do not use ear drops or flush the ear if you have a perforated eardrum, ear tubes, previous ear surgery, ear pain, drainage, or a possible ear infection unless a clinician says it is safe. People with diabetes, weakened immunity, or eczema in the ear canal should ask a health care professional before irrigation.
 
 ## Medical help
 
-Many people have difficulty washing wax out of their ears, even after following the procedure described at right. Asking your doctor to remove earwax may seem unnecessary, but it can help relieve the blocked sensation in the ear. Your doctor can remove the excess wax safely and effectively using a similar procedure.
+Seek medical advice if blocked hearing or fullness persists, home care does not help, or you are unsure whether wax is the cause. Get prompt care for sudden hearing loss, significant pain, drainage, dizziness, or fever. A clinician can examine the ear and remove wax safely when needed.
 
 ## Home remedies
 
-If you think you may have earwax blockage - and your eardrum doesn't contain a tube or have a hole (perforation) in it - this procedure may help you remove excess earwax:
-
-1. Soften the earwax by applying a few drops of baby oil, mineral oil or glycerin with an eyedropper twice a day, for no more than four to five days.
-2. When the wax is softened, fill a bowl with water heated to body temperature. If the water is colder or hotter, it may make you feel dizzy during the procedure.
-3. With your head upright, grasp the top of your ear and pull upward. With your other hand, squirt the water gently into your ear canal with a 3-ounce rubber-bulb syringe. Then, tilt your head and drain the water into the bowl or sink.
-4. You may need to repeat this process several times before the extra wax falls out.
-5. Gently dry your outer ear with a towel or a hand-held hair dryer.
-
-Earwax removal kits sold in stores can be effective. If you're unsure which one is right for you, ask your doctor.
+If you have no ear tubes, eardrum perforation, prior ear surgery, pain, drainage, or infection, an over-the-counter wax-softening product may help. Follow its label exactly. A few drops of mineral oil or another product labeled for earwax may also soften wax. Stop if pain or dizziness occurs and seek advice. Do not force water into the ear or use an irrigation device unless a health care professional confirms it is safe for you.
 
 # Eczema
 
-The terms eczema and dermatitis are both used to describe inflammation of the skin. The condition occurs in many forms but usually involves patches of dry, swollen, reddened and itchy skin. Patches may thicken and develop blisters or weeping sores in severe cases.
-
-The skin inflammation can make you feel uncomfortable and selfconscious, but it's generally not life-threatening or contagious.
-
-Contact dermatitis results from the direct contact of skin with an irritant, which includes poison ivy, rubber, metals, jewelry, perfume and cosmetics.
-
-Neurodermatitis can occur when something such as a tight garment rubs or scratches (or causes you to scratch) your skin, resulting in a chronic itchscratch-itch cycle.
-
-Seborrheic dermatitis (known as cradle cap in infants) appears on the scalp and face as itchy dandruff or areas of greasy scales.
-
-Stasis dermatitis may cause the skin at your ankles to discolor, thicken and itch. This condition can lead to infection.
-
-Atopic dermatitis causes itchy, thickened, cracking skin, most often in the folds of the elbows or backs of the knees. It frequently runs in families and is often associated with seasonal allergies and asthma.
+Eczema is a general term for several conditions that cause inflamed, itchy skin. Atopic dermatitis often comes and goes and may run in families. Contact dermatitis follows exposure to an irritant or an allergen. Seborrheic dermatitis causes greasy or flaky patches, often on the scalp. Other conditions can look similar, so persistent or severe symptoms may need a diagnosis from a health care professional. Eczema itself is not contagious, although scratched skin can become infected.
 
 ## Medical help
 
-See your doctor if:
-
-- You're so uncomfortable that you're losing sleep or distracted from your daily routines
-- Your skin is painful
-- You suspect your skin is infected
-- You've tried self-care steps without success
+See a health care professional if itching disrupts sleep or daily activities, the rash is painful or widespread, or self-care does not help. Get prompt care for increasing redness, warmth, swelling, pus, yellow crusting, or fever. Painful blisters or rapidly spreading sores need urgent assessment.
 
 ## Home remedies
 
-To relieve symptoms of eczema and prevent the condition from worsening:
-
-- Try to identify and avoid triggers. Irritants may include rapid changes of temperature, sweating and stress. Some people should avoid direct contact with wool products, such as rugs, bedding and clothes, as well as harsh soaps and detergents.
-- Apply an anti-itch cream or calamine lotion to the affected area. A nonprescription hydrocortisone cream, containing at least 1 percent hydrocortisone, can temporarily relieve itching. A nonprescription oral antihistamine (Benadryl, others), may be helpful if the itching is severe.
-- Avoid scratching whenever possible. Cover the itchy area if you can't keep from scratching it. Trim nails and wear gloves at night.
-- Apply cool, wet compresses. Covering the area with bandages and dressings can help protect the skin and prevent scratching.
-- Take a warm bath. Sprinkle the bath water with baking soda, uncooked oatmeal or colloidal oatmeal - a finely ground oatmeal made for the bathtub (Aveeno, others). Or add 1/2 cup of bleach to a 40 gallon bathtub filled with warm water. The diluted bleach bath is thought to kill bacteria that grow on the skin.
-- Choose mild soaps without dyes or perfumes. Be sure to rinse the soap completely off your body.
-- Moisturize your skin. Use a non-perfumed oil or cream to seal in moisture while your skin is still damp from a bath or shower. If your skin is already dry, consider using a lubricating cream.
-- Use a humidifier. Hot, dry indoor air can parch sensitive skin and worsen itching and flaking. A portable home humidifier or one attached to your furnace adds moisture to the air inside your home.
-- Wear cool, smooth-textured cotton clothing. Avoid clothing that's rough, tight, scratchy or made from wool.
+- Bathe or shower briefly in warm, not hot, water. Use a mild, fragrance-free cleanser only where needed, then gently pat the skin partly dry.
+- Apply a thick, fragrance-free cream or ointment while skin is still damp, and reapply often. Use products labeled fragrance-free rather than merely unscented.
+- Try to identify personal triggers, such as a particular fragrance, detergent, wool fabric, sweating, or temperature extremes. Triggers differ; avoid broad food restrictions unless a clinician recommends them.
+- Use a cool, damp cloth for temporary relief and keep nails short to reduce skin damage from scratching. Avoid harsh scrubbing and fragranced products.
+- Over-the-counter 1% hydrocortisone may help a small, mild flare when used briefly according to its label. Ask a clinician before using it on a child, the face, eyelids, groin, broken skin, or a large area. Use prescription treatments only as directed.
+- Do not use oral antihistamines as a routine eczema treatment; they do not treat the skin inflammation and can cause side effects. Wet wraps or diluted bleach baths should be used only if a dermatologist recommends them and explains how to do them safely.
 
 # Elbow pain
 
-Most elbow pain results from overuse injuries, often from activities requiring repetitive hand, wrist or arm movements.
-
-- Bursitis and tendinitis are common sources of pain in your elbow. Bursitis may produce a small, egg-shaped, fluid-filled sac at the tip of your elbow. Keep pressure off the elbow, such as using a soft foam elbow pad.
-- Dislocated elbow occurs when the ends of the joint bones are forced from their natural positions. Dislocation is very painful and limits movement.
-- Hyperextended elbow occurs when your elbow is pushed beyond its normal range of motion, often as a result of a fall or misplay during the swing of a racket or bat.
-- Tennis elbow and golfer's elbow are two similar conditions. Tennis elbow affects the tendons on the outer side of your elbow, while golfer's elbow affects tendons on the inner side. Common causes include swinging a racket or club, pitching a baseball, painting, using a screwdriver or hammer, raking, typing, or any movement requiring twisting arm motions or repetitive gripping.
+Elbow pain may follow repetitive gripping or arm movements, a strain, a fall, or other injury. Tennis elbow affects tendons on the outside of the elbow; golfer's elbow affects tendons on the inside. Bursitis can cause swelling over the tip of the elbow. Severe pain after an injury may be a fracture or dislocation and needs assessment.
 
 ## Medical help
 
-If the pain hasn't improved in a day or two, see your doctor.
-
-Seek medical care immediately if:
-
-- Your elbow seems deformed, or dislocated
-- The area around your elbow is very sensitive to pressure
-- Your arm or hand becomes numb
-- Your elbow is very stiff and has limited range of motion after a fall
-- The pain in your arm is severe
-- Your elbow is hot and inflamed and you have a fever.
+Seek urgent medical care after a fall or injury if the elbow is deformed, very swollen, extremely painful, or difficult to move, or if the hand becomes numb, weak, cold, pale, or blue. Get urgent care for a hot, red, swollen elbow with fever. Arrange an appointment if pain is worsening or does not improve after a few weeks of self-care.
 
 ## Home remedies
 
-If pain and swelling occurs in your elbow and in the tissues beneath your elbow, try these tips:
+For a mild overuse injury without warning signs:
 
-- Practice P.R.I.C.E. (see this discussion). Support your elbow with a splint or sling for a few days then begin to move it through as complete a range of motion as possible. Elbows have a tendency to stiffen after injury, so movement is the best prevention.
-- Take an anti-inflammatory medication. Commonly options include ibuprofen (Advil, Motrin IB, others) and acetaminophen (Tylenol, others). However, seek medical advice if you have any kidney problems or stomach problems before using NSAIDs.
+- Reduce or pause the activity that triggers pain, then return to it gradually as symptoms settle. Keep the elbow moving gently within a comfortable range; avoid prolonged immobilization unless a clinician recommends it.
+- Apply a cold pack wrapped in a cloth for 15 to 20 minutes at a time to help with pain or swelling. Do not put ice directly on skin.
+- Acetaminophen may relieve pain when used according to the label. Ibuprofen and other nonsteroidal anti-inflammatory drugs (NSAIDs) may help some people, but can be unsafe with kidney disease, stomach ulcers or bleeding, blood thinners, some heart conditions, or pregnancy. Ask a clinician or pharmacist if unsure.
 
 ## Pain prevention while participating in sports
 
-- Use good technique. Ask a trainer to review your technique to see if you're using the pro-per mechanics.
-- Warm up. Prepare for repetitive work-related tasks by participating in fitness and strengthening routines. Gently stretch the forearm muscles before and after use.
-- Get in shape. Prepare for any sport with appropriate preseason conditioning. Do strengthening exercises with a hand weight by flexing and extending the wrists.
-- Try support bands. Wear forearm support bands just below your elbow.
-- Heat up. Try applying a warm pack for five minutes before activity and an ice pack after heavy use.
-- Lift properly. When lifting anything - including free weights - keep your wrist rigid and stable to reduce the force transmitted to your elbow. Lift only the amount of weight that is comfortable, as straining to lift excess weight can lead to injury.
+Warm up before activity, build strength and workload gradually, use comfortable technique, and take breaks from repetitive gripping or twisting. If pain returns, reduce the activity and allow recovery before increasing effort again.
 
 # Enlarged prostate gland
 
-The prostate is a walnut-sized gland in males, tucked beneath the bladder, which produces semen. Testosterone, the male sex hormone, causes the prostate to enlarge as men get older.
+The prostate is a gland below the bladder that surrounds the urethra and contributes fluid to semen. Benign prostatic hyperplasia (BPH) is noncancerous growth of the prostate that becomes more common with age. Its exact cause is not fully understood. An enlarged prostate does not always cause symptoms, and urinary symptoms can also have other causes.
 
-As the prostate enlarges,some men develop bothersome urinary symptoms. Untreated prostate gland enlargement can block the flow of urine out of the bladder and can cause bladder, urinary tract or kidney problems.
-
-Signs and symptoms of an enlarged prostate gland (benign prostatic hyperplasia, or BPH) may include a weak or slow urine stream, trouble starting urination, stopping and starting during urination, dribbling at the end of urination, frequent and sometimes urgent need to urinate, frequent nighttime urination, and not being able to completely empty the bladder.
-
-Having an enlarged prostate doesn't necessarily mean your symptoms will get worse. Only about half the men with prostate gland enlargement have symptoms that become noticeable or bothersome enough for them to seek medical treatment. In some men, symptoms eventually stabilize and may even improve over time.
+BPH may cause a weak or interrupted urine stream, difficulty starting or finishing urination, dribbling, a frequent or urgent need to urinate, nighttime urination, or a feeling that the bladder has not emptied. Untreated blockage can sometimes lead to urinary retention, infections, bladder stones, or kidney problems, but complications do not occur in everyone.
 
 ## Medical help
 
-If you're having urinary problems, it's best to see your doctor for an evaluation. If your symptoms aren't too burdensome, selfcare measures may be all you need. If self-care measures don't work, you may benefit from prescription medications that shrink the prostate gland or improve urine flow. Surgery can reduce the size of the prostate.
+Arrange a medical evaluation for new or bothersome urinary symptoms; other conditions can cause similar problems. Seek urgent care if you cannot urinate, see blood in your urine, or have painful urination with fever or chills. A clinician can discuss monitoring, medicines, or procedures based on the cause and severity of symptoms.
 
 ## Home remedies
 
-Lifestyle changes can often help control the symptoms of an enlarged prostate and prevent your condition from getting worse.
+These measures may help manage symptoms while you arrange appropriate care:
 
-- Avoid drinking fluids an hour or two before bedtime.
-- Limit your intake of caffeine and alcohol.
-- When you first feel the urge to urinate, go. Waiting too long may damage your bladder muscle.
-- Schedule bathroom visits. Try to urinate regularly during the day, such as every four to six hours.
-- Keep moving. Even a small amount of physical activity can help reduce urinary problems caused by an enlarged prostate.
-- Limit decongestants or antihistamines. These drugs tighten the band of muscles around your urethra that controls urine flow, which makes it harder to urinate.
-- Consider saw palmetto. In some men, this herb may be an effective treatment for managing mild to moderate symptoms. (However, some studies have not found the herb to be effective.) Because saw palmetto is generally safe, it doesn't hurt to give it a try.
+- If nighttime urination is a problem, avoid large drinks for a few hours before bed, but drink enough earlier in the day. Do not excessively restrict fluids.
+- Caffeine and alcohol may worsen urgency or frequency for some people. Reduce them if you notice a connection.
+- Take time to empty your bladder. Some people find it helpful to wait briefly and try again (double voiding); do not strain.
+- Ask a clinician or pharmacist before using cold or allergy medicines. Decongestants and some antihistamines can make urination more difficult. Do not stop prescribed medicines without advice.
+- Do not rely on saw palmetto to treat BPH. Evidence shows little or no benefit when it is used alone, and supplements should not replace evaluation or prescribed treatment.
 
 # Eye scratch
 
