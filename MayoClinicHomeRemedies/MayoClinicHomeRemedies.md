@@ -1655,522 +1655,179 @@ These measures may help manage symptoms while you arrange appropriate care:
 - Ask a clinician or pharmacist before using cold or allergy medicines. Decongestants and some antihistamines can make urination more difficult. Do not stop prescribed medicines without advice.
 - Do not rely on saw palmetto to treat BPH. Evidence shows little or no benefit when it is used alone, and supplements should not replace evaluation or prescribed treatment.
 
-# Eye scratch
+# Eye Scratch
 
-The most common types of eye injury involve the cornea - the clear, protective dome of tissue that covers the iris and pupil at the front of the eye. The cornea can be scratched when it comes in contact with dirt, sand, wood shavings, metal particles or even the edge of a piece of paper.
-
-Usually the scratch is superficial, and this is called a corneal abrasion. Everyday activities may lead to abrasions, for example, getting a wood chip caught in your eye while doing home repairs, or being scratched by a child who accidentally brushes your cornea with a fingernail.
-
-Because the cornea is extremely sensitive, an abrasion can be painful. A scratched cornea might make you feel like you have sand and grit in your eye. You may also have tears, blurred vision, light sensitivity, and redness in and around the eye.
-
-Some corneal abrasions become infected and result in a corneal ulcer, which is a serious problem. Abrasions that are caused by plant matter, such as a pine needle, can cause a delayed inflammation that develops inside the eye.
+A corneal abrasion is a scratch on the clear surface at the front of the eye. It can cause pain, tearing, redness, a gritty feeling, light sensitivity or blurred vision. Similar symptoms can also come from a more serious eye injury, so a suspected scratch should be assessed promptly by an eye-care professional, especially if pain or vision changes are significant.
 
 ## Medical help
 
-In case of any injury to the eye, seek prompt medical attention.
+Get emergency care for a cut or puncture, an object stuck in the eye, a high-speed impact (such as metal-on-metal work), sudden vision loss, blood in the eye, or a chemical splash. For a chemical splash, immediately hold the eyelids open and rinse continuously with clean lukewarm tap water or saline for at least 15 minutes; then get urgent medical care. Do not delay rinsing to find a special solution. For other injuries, seek prompt medical advice, particularly for contact lens wearers, plant material, worsening pain, light sensitivity or blurred vision.
 
 ## Home remedies
 
-Immediate steps you may take to treat a corneal abrasion include:
-
-- Rinse your eye with clean water (use a saline solution, if available). You can use an eyecup or small, clean drinking glass positioned with its rim resting on the bone at the base of your eye socket. If your work site has an eye-rinse station, use it. Rinsing the eye may wash out a foreign object.
-- Blink several times. This movement may remove small particles of dust or sand.
-- Pull the upper eyelid over the lower eyelid. The lashes of your lower eyelid can brush a foreign object from the undersurface of your upper eyelid.
-- Don't rub your eye after an injury. Touching or pressing on your eye can worsen a cor-neal abrasion.
-- Don't touch your eyeball with cotton swabs, tweezers or other instruments. This can aggravate the abrasion.
-- Don't try to remove an object that's embedded in your eyeball. Avoid trying to remove a large object that makes closing the eyelid difficult.
+For loose dust or grit only, wash your hands and gently rinse the open eye with clean water or sterile saline. Blink gently. Do not rub, press on the eye, or use tweezers, cotton swabs or other tools. Do not use a glass eyecup. Do not try to remove an embedded object or anything that does not rinse away. If a penetrating injury is possible, do not rinse or press on the eye; place a rigid shield loosely over it and get emergency care. Avoid contact lenses and eye makeup until the eye has healed and a clinician says they are safe.
 
 # Eyestrain
 
-Eyestrain occurs when your eyes tire from intense use, such as driving a car or reading for extended periods, exposure to bright lights or glare, or spending long hours in front of a computer monitor. Signs and symptoms may include:
-
-- Sore, tired or burning eyes
-- Watery or dry eyes
-- Blurred or double vision
-- Headache
-- Sore neck
-- Increased sensitivity to light
-
-Although eyestrain is often fatiguing and annoying, it usually isn't serious. Typically, the strain goes away once you're able to rest your eyes. In some cases, the signs and symptoms of eyestrain indicate an underlying eye condition that needs treatment.
-
-Using a computer for long periods of time is one of the most common causes of eyestrain.Although you may not be able to change the nature of your job or avoid all the factors that cause eyestrain, you can take steps to reduce its effects.
+Eyestrain is discomfort after prolonged focusing, such as reading, driving or using a screen. Symptoms can include tired, burning or dry eyes, blurred vision, headache and neck discomfort. It usually improves with rest; screens can contribute to temporary strain and dryness but have not been shown to permanently damage healthy eyes.
 
 ## Medical help
 
-If self-care doesn't relieve your eyestrain symptoms, see your eye doctor if you have ongoing symptoms that include:
-
-- Eye discomfort
-- Noticeable change in vision
-- Double vision
+Arrange an eye examination if discomfort keeps returning or does not improve with breaks and workspace changes, or if you have persistent blurred or double vision. Sudden vision loss, severe eye pain, a new curtain or flashes/floaters, or an injured red eye needs urgent assessment.
 
 ## Home remedies
 
-Simple adjustments in how you read, work or surf the Internet may help give your eyes a much-needed rest.
+- Follow the 20-20-20 rule: every 20 minutes, look at something at least 20 feet away for 20 seconds. Take longer breaks as needed.
 
-- Direct your light. For close-up work, use light that's directed on what you're doing. When reading, position the light source behind you and direct the light onto the page. When reading at a desk, use a shaded light positioned in front of you.
-- Take frequent eye breaks throughout the day. Try to stand up and move around at least once every hour or so.
-- Blink often. This helps to refresh and lubricate your eyes. Because many people blink less than normal when working at a computer, dry eyes often result from prolonged computer use.
-- Consider using artificial teardrops. These over-the-counter products can help relieve dry eyes from prolonged computer work. Lubricating drops that don't contain preservatives may be used as often as you need. If the drops contain preservatives, don't use them more than four times a day. Avoid eyedrops with a redness remover, as these ingredients may worsen dry eye symptoms.
+- Blink often. If your eyes feel dry, try lubricating artificial tears; avoid drops marketed to "get the red out." Ask an eye-care professional if you need drops frequently or symptoms persist.
 
-## Tips for computer work
+- Reduce screen glare and adjust brightness to suit the room. Place the screen about an arm's length away, with the top at or slightly below eye level so you look slightly downward.
 
-- Make sure your work space is set up in an eye-friendly way.
-- Position your monitor directly in front of you about 20 to 28 inches from your eyes.
-- Check the lighting and reduce glare. Bright lighting and too much glare can make it difficult to see objects on your screen.
-- Place your keyboard directly in front of your monitor, not at an angle.
-- Get proper computer eyewear.
+- Use comfortable, even lighting for reading and adjust text size rather than leaning toward the screen. A current glasses prescription may help.
 
-# Eye sty
+# Eye Sty
 
-A sty is a red, painful lump that forms on the outer edge of your eyelid although sometimes it can form on the inner surface of the eyelid. A sty may resemble a boil or pimple. Usually the lump is filled with pus, develops gradually over several days, and ruptures in about a week.
-
-The cause of a sty is bacterial infection, usually from staphylococcus, or 'staph.' Due to the swelling, it may become difficult to see clearly because you can't fully open your eye.
-
-More than one sty can occur at a time, leading to a widespread inflammation of your eyelid - a condition known as blepharitis. Fortunately, most sties disappear on their own after a few days. In the meantime, you may be able to relieve the pain and discomfort with simple self-care treatments.
+A stye (sty) is a tender red bump at the eyelid edge or beneath the lid, often involving an inflamed or infected oil gland. A blocked gland without acute infection may instead form a firmer, less painful lump called a chalazion. Most styes improve on their own; do not squeeze them.
 
 ## Medical help
 
-Most sties are harmless to your eye. Still, you should see your doctor if a sty causes one of the following problems:
-
-- Interferes with your vision
-- Recurs frequently with successive infections
-- Doesn't disappear on its own
-- Doesn't respond to self-care
-- Develops redness or swelling that extends beyond the lid into your face or cheek
+Seek prompt care if swelling or redness spreads around the eye, pain is severe, vision changes, the eye is difficult to open, or you have fever or pain when moving the eye. Arrange an appointment for a lump that worsens, keeps returning, or has not improved after about one to two weeks of self-care.
 
 ## Home remedies
 
-Until the sty goes away on its own, self-care usually involves:
-
-- Leaving the sty alone. Don't try to pop the sty or squeeze the pus from the sty.
-- Applying a clean, warm compress four times a day for 10 minutes to help encourage the sty to burst. Once the sty has ruptured, rinse your eye thoroughly and keep the area clean.
+Apply a clean, comfortably warm (not hot) washcloth to the closed eyelid for 10 to 15 minutes several times a day, reheating it as needed. Keep the eyelid clean, wash your hands, and do not squeeze, puncture or rub the lump. Avoid eye makeup and contact lenses until it has healed. Do not use leftover antibiotic drops or ointment unless prescribed for this episode.
 
 ## Prevention
 
-To prevent recurrent infections:
-
-- Wash your hands. Practice good hand-washing techniques and keep your hands away from your eyes. If you have children, make sure they practice proper hand-washing techniques because they may be more prone to sties.
-- Take care with cosmetics. You can help prevent recurrent infections by not using old cosmetics or sharing makeup with anyone.
-- Make sure your contact lenses are clean. If you wear contact lenses, follow your doctor's advice on disinfecting your lenses and wash your hands thoroughly before inserting your contacts.
+Wash hands before touching the eyes, remove eye makeup before sleep, replace old or contaminated cosmetics, and do not share makeup or towels. Clean and use contact lenses only as directed.
 
 # Fatigue
 
-Almost everyone experiences fatigue at some time. After a long weekend of yard work or a hectic day with the children, it's natural to feel tired and worn out. This kind of physical and emotional fatigue is normal. You can usually restore your energy with a little rest or exercise.
+Fatigue is persistent tiredness or lack of energy that rest may not fully relieve. It can follow exertion, stress or poor sleep, but it can also be related to medicines or health conditions such as anemia, thyroid disease, infection, diabetes, heart or lung disease, depression, or a sleep disorder. A clinician can help identify the cause; do not stop a prescribed medicine on your own.
 
-If you feel tired all the time, or if exhaustion becomes overwhelming, you may worry that your condition is more serious than just being worn out. In some cases, fatigue is a symptom of an underlying condition that may require medical treatment.
+## Myalgic encephalomyelitis/chronic fatigue syndrome
 
-Most of the time, however, fatigue can be traced to one or more of your daily habits or routines. Chances are you know what's causing your fatigue. And with a few lifestyle changes, it's likely that you'll find the resources to revitalize your life.
-
-Fatigue isn't the same thing as sleepiness, although you often have a desire to sleep. Nor is it a lack of motivation. Fatigue can result from physical or emotional factors. Physical fatigue usually strengthens later in the day, while emotional fatigue often improves as the day progresses.
-
-## What is chronic fatigue syndrome?
-
-Chronic fatigue syndrome is a complicated disorder characterized by extreme fatigue that may worsen with physical or mental activity, but doesn't improve with rest. Besides fatigue, symptoms include memory loss, sore throat, joint or muscle pain, painful lymph glands, abdominal pain or bloating, headaches and unrefreshing sleep.
-
-Although there are many theories about what causes the condition, in most cases the cause is unknown. There's no specific treatment for chronic fatigue syndrome. In general, doctors aim to simply relieve signs and symptoms. See your doctor.
-
-## Common causes of physical fatigue
-
-- Poor eating habits
-- Lack of sleep
-- Being out of shape
-- Over-the-counter drugs, such as pain relievers, cough and cold medicines, antihistamines and allergy remedies
-- Prescription drugs, such as tranquilizers, muscle relaxants, sedatives and blood pressure medications
-- Dehydration
-- Warm interior environments
-
-## Medical causes of fatigue
-
-Fatigue may also be an early symptom of the following medical conditions:
-
-- Low red blood cell count
-- Cancer
-- Low thyroid activity
-- Diabetes
-- Various acute or chronic infections
-- Alcoholism
-- Heart disease
-- Rheumatoid arthritis
-- Sleep disorder
-- Electrolyte imbalance (when the blood levels of minerals, such as sodium and potassium, are too high or too low)
-
-Many of these illnesses are accompanied by other signs and symptoms, such as muscle aches, pain, nausea, weight loss, sensitivity to cold and shortness of breath.
+ME/CFS is a complex, long-term illness that substantially limits usual activity. Diagnostic criteria include a substantial reduction in activity lasting six months or longer, fatigue not relieved by rest, unrefreshing sleep and post-exertional malaise (worsening after physical, mental or emotional effort, often delayed and lasting days or longer). Cognitive difficulty or dizziness that worsens upright is also part of the criteria. Diagnosis requires clinical assessment and evaluation for other causes. People with these symptoms should seek medical evaluation. Pacing and adjusting activity to avoid symptom crashes may help; do not push through worsening symptoms or follow a fixed exercise-increase plan without individualized clinical guidance.
 
 ## Medical help
 
-If fatigue persists even after you've had ample rest and the fatigue lasts for two weeks or longer, you may have a problem that requires medical care. See your doctor.
+Make an appointment if fatigue lasts more than two weeks despite rest and basic self-care, interferes with daily life, or comes with unexplained weight change, fever, night sweats or other new symptoms. Seek emergency help for fatigue with chest pain, trouble breathing, fainting, a very fast or irregular heartbeat, severe pain, major bleeding, or thoughts of self-harm.
 
 ## Home remedies
 
-Before discussing concerns with your doctor, consider the possibility that your fatigue may be resolved with one or more of these lifestyle changes:
-
-- Get an adequate night's sleep. Aim for seven to eight hours of uninterrupted sleep.
-- Follow a sleep schedule. Regularly go to bed and wake up at about the same time each day.
-- Give yourself time to relax. Ask others for help if you're feeling overworked or overwhelmed.
-- Organize your daily schedule. Prioritize the most important activities. Don't try to do everything.
-- Identify the factors that cause stress. And then try to reduce your stress level.
-- Include more physical activity and exercise in your day. Exercise gives you more energy. Increase activity gradually, especially if you've recently been inactive. If you're over age 40, it might be a good idea to consult your doctor before beginning a vigorous exercise program.
-- Increase daily exposure to fresh air at home and at work. Fresh air gives you more energy.
-- Eat a balanced diet. Include plenty of fruits, vegetables and whole grains. Steer clear of high-fat foods. Eat a healthy breakfast and don't skip other meals.
-- Create a plan to lose weight if you're overweight. But avoid very low calorie diets that don't provide enough nutrients
-- and increase fatigue.
-- Drink plenty of water. If your urine is clear or pale yellow, you're probably getting enough fluid. If it's dark yellow, you probably need to drink more.
-- Review your medications. This includes both over-thecounter and prescription drugs. Fatigue may be a side effect.
-- Quit smoking. Smoking increases fatigue.
-- Reduce or eliminate the use of substances such as alcohol and caffeine. These substances are known to affect sleep or cause fatigue.
+Keep a regular sleep and wake schedule and aim for enough sleep for your age and needs. Eat regular balanced meals, drink to thirst and replace extra fluids lost through heat, exercise, vomiting or diarrhea. Plan manageable tasks, take breaks and address sources of stress. If ordinary activity is tolerated, gentle movement may support well-being; increase it gradually only if it does not worsen symptoms. People with possible ME/CFS should pace activity within their limits. Review nonprescription and prescription medicines with a clinician or pharmacist if you suspect side effects. Avoid relying on caffeine, alcohol, supplements or extreme diets to treat unexplained fatigue.
 
 # Fever
 
-Even when you're well, your body temperature varies, and that variation is normal. In the morning your temperature is generally a little lower, and in the afternoon it's somewhat higher. The average healthy body temperature is around 98.6 F (37 C).
-
-Temperatures under 100.4 F (38 C) are still considered normal. If they are 100.4 F or higher, it's often considered a fever.
-
-Fever signals that something out of the ordinary is going on inside your body. It's not necessarily an illness, but it may be a sign of one. Fever may be accompanied by other symptoms, such as sweating, shivering, headache, muscle ache and weakness.
-
-Most likely, when you have a fever, you're fighting a bacterial or viral infection. Rarely, it's the sign of a reaction - either to a medicine or to an inflammatory condition. Sometimes, it's difficult to identify the cause of fever.
-
-Don't automatically try to lower your temperature if you have a fever. Over-the-counter medications may help, but sometimes it's better to leave it untreated. Fever seems to play a role in helping your body fight off infections. And lowering your temperature may mask other symptoms, making it harder to identify the cause. Usually fever goes away within a few days.
+Body temperature varies during the day and with the measurement method. A temperature around 100.4 F (38 C) or higher is commonly considered a fever, but interpretation depends on age, symptoms and how it was measured. Fever is a sign, often of infection, rather than an illness by itself.
 
 ## Fever in children
 
-Signs of fever in small children include irritability, disinterest and inability to feed or sleep well. Children under age 6 may have a sudden change in temperature accompanied by a seizure (febrile seizure). Although alarming, the seizure typically lasts less than five minutes and has no lasting effects.
-
-If a seizure happens, lay your child on his or her side. Don't put anything in the mouth or try to stop the convulsions. Call 911 or emergency medical help if it's the first febrile seizure or it lasts more than five minutes.
-
-Sometimes a low-grade fever accompanies teething or a recent immunization. Fever with ear pulling may indicate a middle ear infection. If you're concerned, don't hesitate to call your doctor or other health care provider.
-
-If medication is needed, it's usually provided in liquid form. For a small child, use a syringe (without a needle) to gently squirt the medicine in the back corners of the child's mouth.
-
-## Children and aspirin
-
-Don't give aspirin to anyoneunder 18 years old, unless specifically recommended by the child's doctor. Rarely, aspirin causes a serious or even fatal disease called Reye's syndrome if given to children during a viral infection.
+A baby 3 months old or younger with a rectal temperature of 100.4 F (38 C) or higher needs immediate medical advice, even if the baby appears well. Do not give fever medicine to an infant under 3 months unless a clinician directs you. For any child, call a clinician for concerning symptoms or if you are unsure. During a seizure, place the child on their side in a safe place, move nearby objects, and time it. Do not restrain the child or put anything in the mouth. Call emergency services for a first seizure, a seizure lasting more than five minutes, breathing difficulty, repeated seizures or failure to wake normally.
 
 ## Medical help
 
-Call your doctor in the following situations, especially if accompanied by a cough that produces phlegm, side pain, reddened skin, painful urination, or diarrhea:
-
-- Temperature of more than 104 F (40 C)
-- Temperature of more than 102 F (38. 9 C) for 48 hours or more
-- Fever over 100. 4 F (38 C) for more than three days or one that returns after it was gone for 24 hours
-
-A fever is only one sign of illness, and older adults or anyone with lowered immunity may run a fever when ill. Inform your doctor of any contagious diseases that people around you have had, including flu, colds, measles and mumps.
-
-Call 911 or emergency medical help immediately if any of these occur in addition to fever:
-
-- Severe headache or unusual eye sensitivity to bright light
-- Severe swelling of the throat or difficulty breathing
-- Significant stiff neck and pain when the head is bent forward, often paired with altered mental status, such as confusion
-- Persistent vomiting
-- Fast pulse, rapid breathing and lightheadedness when standing
-
-Call 911 or emergency medical help if your baby has a fever along with a bulging soft spot on the head. Call your doctor immediately if your baby is 3 months old or younger with a rectal temperature of 100.4 F (38 C) or higher.
+Get emergency help for fever with difficulty breathing, blue lips, confusion or inability to wake, a stiff neck with severe headache, a seizure, severe dehydration, or a rapidly spreading or purple rash. Seek medical advice if an adult's fever stays at or rises above 103 F (39.4 C), lasts longer than 48 to 72 hours, or is worsening. Contact a clinician for a child's persistent fever, a child who is unusually sleepy or not drinking, or fever in someone pregnant, immunocompromised, frail or with serious chronic illness. Follow local pediatric guidance for age-specific thresholds.
 
 ## Home remedies
 
-Here are steps you can take to make yourself or your child more comfortable during a fever:
-
-## Drink plenty of fluids
-
-Fever can cause fluid loss and dehydration. Drink water, juices or rehydration drinks such as Pedialyte (for infants). A child may want to suck on frozen fruit pops. Pedialyte ice pops also are available.
-
-## Rest
-
-Rest is necessary for recovery. By contrast, physical activity can raise your body temperature and, if moderately intense, sap some of your energy.
-
-## Take medication
-
-Take acetaminophen (Tylenol, others) and ibuprofen (Advil, Motrin, others) according to label instructions or as recommended by your doctor. Don't use these medications at the same time or alternate doses unless you are instructed to do so by your doctor.
-
-Avoid taking too much medication. High doses or long-term use of acetaminophen may cause liver or kidney damage, and acute overdoses can be fatal.
-
-For temperatures below 102 F (38.9 C), don't use fever-lowering drugs unless advised by your doctor. Sometimes a low-grade fever helps the body eliminate a virus, such as a cold.
-
-If you're not able to get your child's fever down, don't continue to give more medication. Call your doctor instead.
-
-## Soak in lukewarm water
-
-Especially for fevers with high temperatures, a lukewarm fiveto10-minute soak in the bathtub can be cooling. Giving a sponge bath to a small child has the same effect. If the sponge bath causes shivering, stop the bathing and dry your child. Shivering raises the body's internal temperature - shaking muscles generate heat.
+Rest and drink fluids often; offer children small amounts frequently. Treat discomfort rather than trying to normalize the number on the thermometer. If appropriate for age and health, use acetaminophen or ibuprofen exactly as labeled or directed by a clinician; dose children by weight and use the supplied measuring device. Do not give aspirin to anyone under 18 unless specifically directed by a clinician. Do not alternate fever medicines unless advised. Avoid ice baths, cold sponging and alcohol rubs; dress comfortably and keep the room at a comfortable temperature. A lukewarm bath is not needed to treat fever and can cause shivering.
 
 # Fibromyalgia
 
-Fibromyalgia is a chronic condition characterized by widespread pain in your muscles, ligaments, tendons and soft tissue. But even after extensive tests, your doctor is unable to find anything specifically wrong with you.
-
-The type of pain varies but is often described as a constant dull ache. Women are more likely to develop the disorder than are men. You're more likely to have it if a relative also has the condition. And it tends to develop in early or middle adulthood.
-
-Signs and symptoms of fibromyalgia include:
-
-- Widespread aching, lasting more than three months
-- Fatigue and nonrestorative, nonrestful sleep
-- Tender points - where slight pressure can cause pain - at multiple locations, usually where muscle is attached to bone
-- Associated problems such as headaches, irritable bowel syndrome and pelvic pain
-
-Signs and symptoms may vary depending on the weather, level of stress, physical activity or time of day. Many people awaken tired, even after sufficient sleep. Although people with fibromyalgia feel muscle pain, this is not a disease of the muscles.
-
-The science of fibromyalgia is still emerging, but the condition may eventually be found to be a disorder of the nervous system. Medications used for this condition affect chemical receptors in the brain and spinal cord they don't treat your muscles.
-
-Depression or depressive feelings often accompany fibromyalgia and often require specific treatment. Similarly, stress usually worsens the symptoms of fibromyalgia.
+Fibromyalgia is a chronic condition involving widespread pain and increased sensitivity to pain. It may also cause fatigue, unrefreshing sleep, difficulty thinking clearly, headaches and digestive symptoms. It is a genuine health condition; symptoms are not evidence that nothing is wrong. There is no single diagnostic test, and a clinician evaluates the pattern of symptoms and considers other possible causes. Treatment is individualized and may combine education, symptom management, medicines and supportive therapies.
 
 ## Medical help
 
-If you feel that you have excessive stress or depression from trying to cope with fibromyalgia, discuss your concerns with your doctor or a mental health provider.
+Discuss widespread pain, persistent fatigue or disrupted sleep with a health professional, particularly if symptoms are new or changing. Seek support for depression or anxiety; urgent help is needed if you may harm yourself. A new symptom such as fever, unexplained weight loss, a swollen joint or progressive weakness should not automatically be attributed to fibromyalgia.
 
 ## Home remedies
 
-Self-care and coping strategies are critical elements in the management of fibromyalgia.
+- Pace activities, alternate tasks with rest, and avoid cycles of overdoing things on better days and crashing afterward.
 
-## Reduce stress
+- If tolerated, start gentle movement such as short walks, stretching or water exercise and build slowly with individualized guidance. Reduce or pause activity that causes a sustained flare; there is no one exercise plan for everyone.
 
-Develop a plan to avoid or limit overexertion and emotional stress. Allow yourself time each day to relax. But don't change your routine totally. People who quit work or drop all activity tend to do worse than those who remain active. Try stress management techniques, such as deep-breathing exercises or meditation.
+- Keep a regular sleep routine and make the bedroom comfortable. Ask a clinician about persistent insomnia, snoring or other sleep problems.
 
-## Get enough sleep
+- Try relaxation practices such as slow breathing, mindfulness or gentle stretching if they feel helpful. Support groups and counseling may help with coping and stress.
 
-Because fatigue is a common symptom of fibromyalgia, getting sufficient sleep is essential. Practice good sleep habits, such as going to bed in the evening and getting up in the morning at the same time each day. Try to limit daytime napping.
-
-## Exercise regularly
-
-At first, exercise may increase pain, but doing it regularly often decreases symptoms. Appropriate exercises include walking, biking, swimming and water aerobics. Strengthen supportive muscles, especially abdominal muscles, to help improve your posture. Stretching and relaxation exercises also are helpful. A physical therapist can help you develop an exercise program.
-
-## Pace yourself
-
-Develop a routine that alternates work with rest. Avoid long hours of repetitive activity. If you try to do too much on your good days, you may end up having more bad days.
-
-## Seek support
-
-Find a support group that emphasizes maintaining health. Ask your family and friends for support.
-
-## Learn relaxation techniques
-
-There are numerous therapies you can choose from. Most are low-risk techniques that may provide some benefits. Set aside time to practice them in your daily schedule. Relaxation techniques include:
-
-- Deep-breathing exercises. Breathe in slowly and deeply through your nose to a count of five. Hold the air in your lungs for a count of five and then breathe out slowly through your mouth to a count of 10.
-- Progressive muscle relaxation. Gently tighten and then relax muscle groups in your body one at a time, starting at either your head or your feet.
-- Meditation. Focus on a single object or repeat a particular sound to help quiet your mind and relax your muscles.
-- Visualization. Take an imaginary trip to a beautiful place. Use all of your senses to experience the location as fully as possible. Feel the sun's warmth and the gentle breeze. Listen to birds singing.
+- Ask a clinician or pharmacist about treatment options and medicine effects. No supplement or special diet is proven to cure fibromyalgia; discuss supplements before using them.
 
 # Flu
 
-Influenza - commonly called the flu - is a viral infection that attacks your respiratory system, including your nose, throat, bronchial tubes and lungs.
-
-If you're generally healthy and you catch influenza, you're likely to feel rotten for a few days, but you probably won't develop complications or need hospital care. If you have a weakened immune system or chronic illness, though, influenza can be fatal.
-
-## Not all flu is the same
-
-The flu is caused by three types (strains) of viruses - influenza A, B and C. Type A can be responsible for the deadly influenza pandemics (worldwide epidemics) that strike every 10 to 40 years. Type B can lead to smaller, more localized outbreaks. Either type A or B can cause the flu that circulates almost every winter. Type C has never been connected with a large epidemic.
-
-Initially, the flu may seem like a common cold with a runny nose, sneezing and sore throat (see this discussion). But colds usually develop slowly, while the flu tends to strike suddenly. While a cold feels like a nuisance, you usually feel much worse with the flu. Signs and symptoms of the flu include:
-
-- Fever
-- Chills and sweats
-- Headache
-- Dry cough
-- Muscular aches and pains, especially in your back, arms and legs
-- Fatigue and weakness
-- Nasal congestion
-- Loss of appetite
-- Diarrhea and vomiting in children
-
-Flu viruses travel through the air in droplets when someone with the infection coughs, sneezes or talks. You can inhale the droplets directly, or you can pick up the germs by touching an object where the droplets have landed, such as a telephone or computer.
+Influenza (flu) is a contagious respiratory illness caused by influenza viruses. Symptoms often begin suddenly and can include fever or chills, cough, sore throat, runny or stuffy nose, muscle aches, headache and fatigue. Some people, especially children, also have vomiting or diarrhea. Other respiratory infections, including COVID-19, can look similar, so symptoms alone may not identify the virus. Most people recover at home, but flu can cause serious complications, particularly in young children, older adults, pregnant people and people with certain health conditions.
 
 ## Medical help
 
-If you have flu symptoms and are at risk of complications, see your doctor right away. Taking antiviral drugs within the first 48 hours after you first notice symptoms may reduce the length of your illness by a day or two and may help prevent more serious problems. Seek immediate medical care if you have signs and symptoms of pneumonia. These include a severe cough that brings up phlegm, a high fever and a sharp pain when you breathe deeply. If you have bacterial pneumonia, you'll need treatment with antibiotics.
+Contact a clinician promptly if you are at higher risk, are very ill or symptoms are worsening; prescription antiviral medicines work best when started as soon as possible, ideally within 48 hours, but may still help later for severe illness or people at higher risk. Seek emergency care for trouble breathing, persistent chest or abdominal pain, confusion, inability to wake, seizures, severe weakness, dehydration or symptoms that improve and then return worse. A baby under 12 weeks with a fever of 100.4 F (38 C) or higher needs prompt medical assessment. Antibiotics do not treat influenza, though a clinician may prescribe them for a bacterial complication.
 
 ## Home remedies
 
-If you do come down with the flu, these measures may help ease your symptoms:
-
-- Drink plenty of liquids. Choose water, juice and warm soups to prevent dehydration. Drink enough so that your urine is clear or pale yellow.
-- Rest. Get more sleep to strengthen your body and help your immune system fight against the infection.
-- Try chicken soup. It's not just good for your soul - chicken soup really can relieve flu symptoms by helping to break up sinus congestion.
-- Consider pain relievers. Use an over-the-counter pain reliever such as acetaminophen (Tylenol, others) or ibuprofen (Advil, Motrin, others) cautiously, as needed. Remember, pain relievers may make you feel more comfortable, but they won't make your symptoms go away any faster. They may also have side effects. For example, ibuprofen may cause stomach pain, bleeding and ulcers. If taken for a long period of time or in higher than recommended doses, acetaminophen can be toxic to your liver. Don't give aspirin to children or teens because of the risk of Reye's syndrome, a rare but potentially fatal disease.
+Rest and drink fluids regularly; take small sips if nauseated. Use acetaminophen or ibuprofen for discomfort only if safe for you, following the label or a clinician's advice. Check combination cold medicines to avoid taking more than one product with the same ingredient. Do not give aspirin to children or teens with flu. Stay home and limit close contact while ill; resume usual activities when symptoms are improving overall and you have been fever-free for at least 24 hours without fever-reducing medicine, then take added precautions around others for several days.
 
 ## Prevention
 
-To reduce your risk of the flu:
+Get the recommended flu vaccine each season; vaccination is useful even when given later in the season. Wash hands, cover coughs and sneezes, improve indoor ventilation when practical, and avoid close contact with people who are sick. Stay home when ill to reduce spread.
 
-- Get an annual flu vaccination. The best time to be vaccinated is October or November. This allows ample time for your body to develop antibodies to the flu virus before the peak flu season starts, which is typically between December and March in the Northern Hemisphere. However, getting a flu shot later is better than not getting one at all, and may still protect you. It takes up to two weeks to build immunity following a flu shot.
-- Wash your hands. Thorough and frequent hand washing is the best way to prevent many common infections. Scrub your hands vigorously for at least 15 seconds, rinse well and turn off the faucet with a paper towel. Or use an alcohol-based hand gel containing at least 60 percent alcohol.
-- Eat right, sleep tight. Both poor diet and poor sleep can lower your immunity and make you more vulnerable to infections. A balanced diet emphasizing fresh fruits and vegetables, whole grains, and small amounts of lean protein works best for most people. The amount of sleep needed for a healthy immune system varies. In general, adults seem to do best on seven to eight hours of sleep a night. Older children and teens need more rest - between nine and ten hours every night.
+# Foot And Ankle Pain
 
-# Foot and ankle pain
+Foot and ankle pain has many possible causes, including sprains, fractures, tendon problems, arthritis, footwear pressure and nerve or circulation problems. Pain that recurs, worsens, or limits walking deserves assessment because treatment depends on the cause. Shoes with adequate length and width, a secure fit and comfortable support may reduce pressure; shoe needs can change over time.
 
-The foot is made up of 26 bones, 33 joints, and over a hundred muscles, tendons and ligaments. The ankle is the intricate, bony joint where the foot and leg meet. Given this complex structure and the amount of punishment that your feet and ankles have toendure every day, it's no wonder that pain can be so common. See also this discussion regarding heel pain.
+## Common problems
 
-## Does the shoe fit?
-
-You can avoid many foot and ankle problems with shoes that fit properly. Here's what to look for:
-
-- Adequate toe room - height, width and length. Avoid shoes with pointed toes.
-- Low heels, which will help you avoid back problems.
-- Laced shoes, which are roomier and more adjustable.
-- Comfortable athletic shoes, strapped sandals or soft pumps with cushioned insoles. Avoid vinyl and plastic shoes. They don't breathe when your feet perspire, trapping moisture.
-
-Buy shoes in the afternoon and evening. Your feet are smaller in the morning and swell throughout the day. Measure both feet. As you age, your shoe size (length and width) may change.
-
-## Sprains and strains
-
-A sprain is an injury to a ligament - when the band of fibrous tissue connecting one bone to another in your joints is stretched or torn. The most common location for a sprain is in your ankle. A strain is an injury to a muscle or tendon - when the cord of tissue connecting muscle to bone is stretched or torn. See this discussion and this discussion for more.
-
-## Fractures
-
-A stress fracture in the foot is really a hairline crack in the bone. It's often caused by the repetitive application of force, typically by overuse - such as repeatedly jumping up and down or running in high-impact activities such as basketball or track and field.
-
-## Achilles tendinitis
-
-This is an inflammation of the Achilles tendon, which connects your calf muscles in the lower leg to your heel bone. It's often a running or other sports-related injury caused by overuse or intensive exercise, which strains the tendon. You'll feel a dull ache or pain, especially when you run or jump. The tendon may also be mildly swollen or tender.
-
-## Bunions
-
-A bunion is an abnormal, bony bump that forms at the base of your big toe. The big toe joint becomes enlarged, forcing the toe to crowd against your other toes. The base of your big toe is pushed outward, extending beyond your foot's normal profile. Ill-fitting footwear or an inherited structural defect are often the cause of this condition. Shoe pressure over a bunion can be very painful and lead to callus formation. Arthritis of the big toe joint can develop as a result of bunion deformity.
-
-## Hammertoe and mallet toe
-
-Unlike a bunion, hammertoe may occur in any toe (most commonly the second toe). The toe becomes bent, giving it a claw-like appearance, and may be painful. Hammertoe can result from wearing shoes that are too short, but also can occur in people with muscle and nerve damage from diseases such as diabetes. A mallet toe is a deformity in which the very end of the toe is bent downward.
-
-## Flatfeet
-
-You have flatfeet when the arch on the inside of your foot is flattened, allowing your entire foot to touch the floor when you stand up. A common and usually painless condition, flatfeet may occur when the arches don't develop during childhood. It can also happen due to injury or from simple wear and tear. Flatfeet can become a problem if the condition forces your ankle to turn inward, throwing off the alignment of your leg.
-
-## Burning feet
-
-Burning feet - the sensation that your feet are painfully hot - can be mild or severe. Burning feet can occur simply because your feet are tired. Infections, such as athlete's foot, also can causeburning feet. The sensation can also develop as a result of damage to the nerves of the feet (peripheral neuropathy).
+A sprain injures a ligament; a strain affects a muscle or tendon. Stress fractures are small bone injuries from repeated load and need diagnosis and activity modification. Achilles tendon pain often follows a change in running or other loading. Bunions and hammertoes can cause shoe pressure. Flat arches are often painless, but new or painful changes merit evaluation. Burning, tingling or numbness can reflect nerve problems (including diabetes-related neuropathy) and should not be assumed to be simple tiredness.
 
 ## Medical help
 
-Seek medical care immediately if:
-
-- Your foot pain is severe and the area is swollen after an injury
-- Your foot is hot and inflamed or you have a fever following the injury
-- Your foot or ankle is deformed or bent in an abnormal position
-- The pain is so severe that you can't move your foot
-- You can't bear weight 72 hours after any injury
+Seek urgent care after an injury if the foot or ankle is deformed, severely swollen or painful, numb, pale or cold, or you cannot bear weight. Get prompt medical advice for a hot, red or swollen foot with fever, an open wound, or any new foot problem if you have diabetes, poor circulation or reduced sensation. Arrange an evaluation for persistent or recurrent pain, suspected stress fracture, or burning/numbness.
 
 ## Home remedies
 
-## For foot and ankle pain
-
-- Follow the instructions for P. R.I.C.E. (see this discussion).
-
-## For a stress fracture
-
-- Allow at least one month for healing. A cast or walking boot may be necessary, based on the location of the stress fracture.
-- Avoid high-impact activities anywhere from six weeks to several months, based on stress fracture location and advice from your doctor.
-
-## For Achilles tendinitis
-
-- Wear soft-soled running shoes, and avoid running or walking up or down hills.
-- Avoid any impact on your heel for several days.
-- Use gentle calf stretches daily (see this discussion).
-
-## For bunions
-
-- Wear shoes with adequate toe width that are made of soft leather.
-- Have your shoes stretched in the area of the bunion.
-- Wear sandals or lightweight shoes in the summer.
-- Larger deformities may require special shoes.
-
-## For flatfeet
-
-- Arch supports in well-fitting shoes may give you a better weight-bearing position.
-
-## For hammtertoe
-
-- Special toe pads or cushions help protect the toe. Metatarsal pads may reduce pain in the ball of the foot behind the hammertoe. Stretching your shoes over the hammertoe to reduce pressure may be helpful.
-
-## For burning feet
-
-- Wear nonirritating cotton or cotton-synthetic blend socks and shoes of natural materials that 'breathe. ' A specially fitted insole also may help.
-- Eliminate aggravating activities, such as standing for long periods.
-- Bathe your feet in cool water.
+For a mild recent sprain, protect the area and reduce painful activity. A wrapped cold pack for short intervals may ease pain; elevate the foot when resting. Avoid tight wrapping that causes numbness, color change or more pain. Resume gentle movement and weight-bearing as tolerated, but do not push through severe pain. Do not use heat or massage on a newly swollen injury. Avoid running and jumping until pain has resolved and a clinician has advised you when to return if a fracture or tendon injury is possible. Do not assume a fixed healing time. For bunions or toe deformities, choose a wide toe box and consider a cushioned pad; seek care for skin breakdown or persistent pain. Do not soak numb feet in hot or cold water.
 
 # Frostbite
 
-Frostbite occurs when skin and underlying tissues freeze. The most common cause of frostbite is direct exposure to cold-weather conditions, but exposure to freezing materials, such as ice, also can cause frostbite. In subfreezing temperatures, the tiny blood vessels in your skin tighten, reducing the flow of blood and oxygen. Eventually, tissue cells are destroyed.
-
-Frostbite can affect any part of your body. Your hands, feet, nose and ears are most susceptible because they are delicate and often exposed to cold.
-
-Frostnip, the first stage of frostbite, irritates the skin but doesn't cause permanent damage. The first sign of frostnip may be a slightly painful, tingling sensation. With continued exposure, the skin becomes numb, feels hard and cold, and may turn deathly pale in color. Frostbitten areas, as they thaw, may burn with pain.
-
-When frostbite is severe, the area will probably remain numb until it heals completely. Healing can take months, and the damage to your skin can permanently change your sense of touch.
-
-Frostbite can damage deep layers of tissue. As deeper layers of tissue freeze, blisters may form. The blistering usually occurs over one to two days.
+Frostbite is freezing injury to skin and sometimes deeper tissue, most often affecting fingers, toes, nose and ears. Early frostnip may cause tingling, pain or pale skin that improves with gentle warming. Numb, hard, waxy or discolored skin, or blisters after cold exposure, may indicate frostbite. Severe injury can cause lasting damage.
 
 ## Medical help
 
-Seek medical care if numbness remains during rewarming, you experience increased pain or discharge, you develop blisters, or damage to the skin appears severe.
+Suspected frostbite needs urgent medical assessment, especially if skin is numb, hard, blistered or discolored. Call emergency services for signs of hypothermia such as confusion, marked drowsiness, slurred speech or loss of coordination. Do not delay care while trying home treatment.
 
-## Home remedies
+## First aid
 
-Gradually warming the affected skin is the key to treating frostbite. To do so:
+- Get out of the cold, shelter from wind, remove wet or constricting clothing and jewelry, and protect the area from further injury. Treat possible hypothermia first.
 
-- Protect your skin from further exposure. If you're outside, warm your frostbitten hands by tucking them into your armpits. Protect your face, nose or ears by covering the area with dry, gloved hands. Don't rub the affected area and never rub snow on frostbitten skin.
-- Get out of the cold. Once you're indoors, remove wet clothes.
-- Gradually warm frostbitten areas. Put frostbitten hands or feet in warm water - 104 to 107.6 F (40 to 42 C). Wrap or cover other areas in a warm blanket. Don't use direct heat, such as a stove, heat lamp, fireplace or heating pad, because these can cause burns.
-- Don't walk on frostbitten feet or toes, if possible. This will further damage the soft tissues on your feet.
-- If there's any chance the affected areas will freeze again, don't thaw them out. If they're already thawed out, wrap them up so that they don't become frozen again.
-- Know what to expect as skin thaws. If the skin turns red and there's a tingling and burning sensation as it warms, circulation is returning. But if numbness or sustained pain remains during warming or if blisters develop, seek medical attention.
-- Apply aloe vera gel or lotion to the affected area several times a day. This helps reduce inflammation.
+- Do not rub or massage the area, apply snow, or use a stove, fire, heating pad, heat lamp or other direct heat. Numb skin burns easily.
 
-# Gas, belching and bloating
+- Do not thaw the area if it could freeze again before medical care. Refreezing can cause greater damage.
 
-Gas, belching and bloating are natural occurrences, typically caused by swallowed air in the gastrointestinal tract or by the normal breakdown of food during the digestive process. You may only occasionally experience these symptoms, or you may have to deal with them frequently or repeatedly in a single day.
+- If refreezing is not possible and medical care is not immediately available, warm the area in circulating warm (not hot) water, about 100 to 104 F (37 to 40 C), until soft and pliable; this can be painful. Do not use water hotter than you can comfortably test with an unaffected hand.
 
-## Passing gas (flatulence)
+- Protect thawed skin with a clean, loose dressing and separate affected fingers or toes with clean gauze. Avoid walking on thawed frostbitten feet when possible. Do not pop blisters or apply aloe as a substitute for urgent care.
 
-Most intestinal gas (flatus) is produced in the colon. Gas buildup is typically caused by the fermentation of food, such as plant fiber. Gas can also form when your digestive system doesn't completely break down certain components in food, such as gluten or sugar. Other sources of gas may include changes in intestinal bacteria, medications and swallowed air.
+# Gas, Belching And Bloating
 
-## Belching
+Gas, belching and bloating are common. Gas comes from swallowed air and from normal digestion, including fermentation of some carbohydrates in the large intestine. Symptoms vary and may also be related to constipation, food intolerance, irritable bowel syndrome, medicines or other conditions. A particular food may bother one person and not another.
 
-Belching, or burping, is your body's way of getting rid of excess air from your stomach. You may swallow too much air if you eat or drink too fast, talk while you eat, drink carbonated beverages, or drink through a straw. Some people swallow air as a nervous habit. Indigestion and heartburn may be relieved by belching.
+## Belching and bloating
 
-## Bloating and gas pains
-
-When gas is not expelled by belching or flatulence, it can build up in the stomach and intestines and lead to bloating. Abdominal pain, either mild and dull or sharp and intense, often occurs with bloating. Passing gas may relieve the pain. Bloating is also related to conditions such as irritable bowel syndrome or lactose intolerance.
-
-In addition to eating fatty and gas-producing foods, such as beans and raw vegetables, bloating and gas pain may also result from stress and anxiety or from smoking.
+Eating or drinking quickly, carbonated beverages, gum, smoking and swallowing air can increase belching. Bloating may occur with gas, constipation or digestive conditions; abdominal pain is not always caused by gas, so persistent or severe pain needs attention.
 
 ## Medical help
 
-Bouts of excess gas, belching and bloating often resolve on their own. Consult your doctor if your symptoms don't improve with changes in your eating habits or if you notice:
-
-- Diarrhea
-- Constipation
-- Nausea or vomiting
-- Weight loss
-- Abdominal or rectal pain
-- Persistent heartburn
-- Blood in stools
-- Fever
-
-These symptoms may signal a more serious, underlying digestive condition.
+Seek urgent care for severe or worsening abdominal pain, marked swelling with vomiting, inability to pass stool or gas, blood or black stool, fainting, or chest pain. Make an appointment for persistent symptoms, recurrent diarrhea or constipation, unexplained weight loss, fever, ongoing vomiting or trouble swallowing.
 
 ## Home remedies
 
-To reduce excess gas
+- Eat slowly, chew well, and try smaller meals. Limit fizzy drinks, gum and hard candy if they trigger symptoms.
 
-- Avoid foods that affect you the most. Common gas producers may include beans, lentils, peas, cabbage, onions, broccoli, cauliflower, bananas, raisins, prunes, whole-wheat bread, bran cereals or muffins, and carbonated drinks. This doesn't mean eliminating all of these foods from your diet, only the worst offenders.
-- Temporarily cut back on high-fiber foods. Add them back gradually over weeks.
-- Eat fewer fatty foods. They slow digestion, allowing food more time to ferment.
-- Eat slowly. Eating when stressed or on the run can interfere with normal digestion.
-- Take a short walk after meals. Exercise is good for your gut.
-- Try low-lactose or lactose-free products (Lactaid, Dairy Ease) if dairy products are a problem.
-- Try products containing simethicone (Gas-X, Mylanta Gas). They can break up the bubbles in gas.
-- Try Beano. The natural enzyme in this product assists digestion by making certain foods more digestible and helping reduce intestinal gas.
+- Keep a food and symptom diary and change one suspected trigger at a time. Do not eliminate broad food groups without advice; add fiber gradually and drink enough fluids to reduce constipation.
 
-## To reduce belching
+- If dairy reliably causes symptoms, try lactose-free products or ask a clinician about lactose intolerance. Seek advice before starting a restrictive diet.
 
-- Eat and drink slowly. Take your time and avoid gulping. Limit drinking through straws.
-- Cut down on carbonated drinks and beer, which release carbon dioxide gas.
-- Avoid chewing gum or sucking on hard candy.
-- Don't smoke cigarettes, pipes or cigars.
-- Manage stress, which may aggravate the nervous habit of swallowing air.
-- Check your dentures. A poor fit may cause you to swallow excess air when eating.
-- Avoid lying down immediately after you eat and take steps to treat your heartburn.
+- A short walk after meals may help comfort and bowel movement.
 
-## To reduce bloating
-
-- Eat fewer fatty foods, which delay stomach emptying.
-- Eat fewer gas-producing foods, including the ones listed previously. Also avoid chewing gum and hard candy.
+- Simethicone may ease symptoms for some people, though benefit varies; follow the label and ask a pharmacist if unsure. Alpha-galactosidase products (such as Beano) may help with certain beans and vegetables when taken with the first bite; follow the product label and check suitability if you have allergies or a medical condition.
 
 # Gout
 
