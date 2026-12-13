@@ -463,17 +463,21 @@ Supportive routines may help. Bed-wetting is not under a child's control, so do 
 
 # Black eye
 
-An injury or trauma to the face or head may cause bleeding beneath the skin around your eye.
+An injury to the face or head can bruise and swell the loose tissue around the eye. This is commonly called a black eye.
 
-The so-called black eye is due to discoloration from the collected blood as well as swelling of the soft tissue around the eye socket.
+Most mild black eyes do not damage the eyeball and improve over two to three weeks. However, bruising around both eyes after a head injury can signal a serious injury, including a skull fracture, and needs emergency assessment.
 
-Most black eyes are not serious injuries, and the eye itself is usually not damaged. Generally, a black eye heals within a few days. However, it may indicate a more extensive injury, even a skull fracture - particularly if the area around both eyes is bruised or there has been head trauma.
-
-Sometimes, there's an accompanying injury to the eyeball that's sufficient to cause bleeding within the eye. This condition, called a hyphema, can be serious, reducing vision and damaging the cornea. For this reason, it's advisable to have an eye specialist examine your eyeball if there has been enough of an injury to cause a black eye.
+An injury can also cause bleeding inside the front chamber of the eye, called a hyphema. It can threaten vision and requires urgent eye-care assessment. A black eye alone does not mean that the eyeball is injured, but significant blows or eye symptoms should be assessed promptly.
 
 ## Medical help
 
-Seek medical care immediately if you experience vision problems (double vision, blurring), severe pain, bleeding in the eye or from the nose, or loss of consciousness.
+Get emergency care now for sudden blurred, double or lost vision; severe eye pain or light sensitivity; flashes, shadows or halos; an irregular pupil; inability to move or open the eye; or blood inside the eye. Also seek emergency care after a head injury if both eyes are bruised, or if there is vomiting, loss of consciousness, confusion, unusual drowsiness, a severe headache, or blood or clear fluid from the ears or nose.
+
+Seek prompt medical advice after a significant blow to the eye, or if you take blood-thinning medicine or have a bleeding disorder. Do not stop a prescribed medicine unless a clinician tells you to. If a mild black eye is not improving or has not cleared after three weeks, contact a health care professional.
+
+## Home care
+
+For a mild black eye without warning signs, gently hold a cold pack wrapped in cloth against the area around the eye for 10 to 20 minutes at a time. Repeat as needed during the first one to two days. Do not put ice directly on the skin, press on the eyeball or rub the area. After the first two days, a warm (not hot) compress may help. Protect the eye from further injury while it heals.
 
 # Bladder infection
 
