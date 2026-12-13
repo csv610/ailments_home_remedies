@@ -1965,415 +1965,129 @@ Call emergency services for hives or swelling with trouble breathing, wheezing, 
 
 For mild hives without emergency symptoms, a cool compress, a comfortably cool bath and loose clothing may ease itching. A nonsedating oral antihistamine may help; follow the label and ask a pharmacist or clinician about other medicines, pregnancy, age or health conditions. Some antihistamines cause drowsiness, so do not drive or combine them with alcohol or sedatives if affected. Keep a brief record of episodes and possible exposures, but do not eliminate major foods from your diet without medical guidance.
 
-# Hoarse voice
+# Hoarse Voice
 
-You've likely had days when your voice sounds excessively husky, raspy or weak. You may have even lost your voice for a short time (laryngitis). This occurs when your vocal cords become swollen or inflamed and are no longer able to vibrate normally. They produce unnatural sounds, or possibly no sound at all.
-
-In addition to difficulty speaking, you may feel some pain or have a raw, scratchy throat. Your voice may change pitch, sounding higher or lower than normal.
-
-A common cause of hoarseness is infection, especially a viral infection of the upper respiratory system, such as a cold or flu. You can also become hoarse from vocal strain caused by yelling or overusing your voice. Other causes include allergies, smoking, and the chronic reflux of stomach acid into your esophagus.
-
-Hoarseness and laryngitis may be short-lived (acute) or long lasting (chronic). Most acute cases are not serious, but persistent hoarseness may signal a serious underlying condition.
+Hoarseness is a change in voice quality, such as a raspy, weak or strained voice. It often follows a viral illness or voice overuse, but reflux, smoking, medicines and other conditions can also contribute. Most short-lived hoarseness improves as the cause settles.
 
 ## Medical help
 
-If hoarseness lasts for more than four weeks, seek medical help. Seek immediate medical attention if your child makes noisy, high-pitched breathing sounds when inhaling, drools more than usual, has trouble swallowing and has a body temperature higher than 103 F. These signs and symptoms may indicate epiglottitis, which requires medical attention.
+Seek emergency care for trouble breathing, noisy breathing at rest, inability to swallow, drooling with difficulty swallowing, or rapidly worsening throat or neck swelling. Arrange an evaluation if hoarseness has not improved within four weeks, or sooner if it is worsening, follows neck or chest surgery or intubation, occurs with a neck lump, or you smoke. A clinician may need to examine the voice box. Antibiotics and reflux medicines are not routinely appropriate for hoarseness without a diagnosis.
 
 ## Home remedies
 
-The following steps may reduce strain on your voice and relieve the symptoms of hoarseness and laryngitis:
-
-- Rest your voice. Limit how much talking you do. Whispering puts even more strain on your vocal cords than does normal speech.
-- Drink lots of warm, noncaffeinated fluids. Fluids help keep your throat moist. Also try sucking on lozenges, gargling with salt water or chewing a piece of gum.
-- Inhale steam. Breathe in steam from a bowl filled with hot water. (Never inhale steam directly from water as it boils.) Lean over the container with a towel draped over your head to help catch the steam. Breathing deeply during a hot shower also may help.
-- Use a humidifier to moisturize the air. Follow the manufacturer's instructions to clean the humidifier and prevent bacterial buildup.
-- Avoid clearing your throat. This action irritates your vocal cords.
-- Stop drinking alcohol and smoking, and avoid exposure to smoke. Alcohol and smoke dry your throat and irritates your vocal cords.
-- Avoid decongestants. These medications can dry out the throat.
+Rest your voice when possible; avoid shouting, singing loudly and whispering, which can strain the voice. Drink fluids to stay hydrated and use a clean humidifier or take a warm shower for moist air. Avoid smoking and secondhand smoke. Do not lean over a bowl of boiling water or inhale steam from it because of burn risk. Lozenges or warm salt-water gargles may soothe an adult's throat; young children should not gargle or use lozenges that could cause choking. Ask a clinician or pharmacist before using decongestants if dryness is a problem.
 
 # Impetigo
 
-Impetigo is a highly contagious skin infection that usually appears on the face. The infection begins when common bacteria penetrate your skin through a cut, scratch or insect bite. Although a much less common occurrence, impetigo may also develop in healthy skin.
-
-The infection appears as red sores that blister briefly, ooze for several days and then form a sticky, yellowish-brown crust. Scratching or touching the sores can spread the infection on your body or to other people.
-
-Other signs and symptoms of impetigo include:
-
-- Itching
-- Painless, fluid-filled blisters
-- In a more serious form, painful fluid- or pus-filled sores that turn into deep ulcers
-
-Impetigo is more common among young children. In adults, it develops mostly as a complication of other skin problems, such as dermatitis or breaks in the skin. There's a small chance of kidney damage or rheumatic fever resulting from the infection.
+Impetigo is a contagious bacterial skin infection, often caused by staph or group A strep bacteria. It commonly starts as red, itchy sores that leak fluid or pus and form a yellow or honey-colored crust. It can occur on exposed skin and may spread by touching sores or sharing contaminated items.
 
 ## Medical help
 
-See your doctor if the infection doesn't appear to be improving. Anti-biotics are often prescribed that may speed healing of the sores and limit the spread of infection.
+Contact a healthcare professional if you suspect impetigo. Prescription antibiotics are used to treat it; a topical medicine may be chosen for a few sores and oral medicine for more widespread infection. Seek prompt care if sores spread quickly, are painful or extensive, or come with fever or feeling unwell. Do not use leftover or over-the-counter antibiotic ointment as a substitute for diagnosis and treatment.
 
-## Home remedies
+## Home care and prevention
 
-Good hygiene is essential for preventing impetigo and limiting its spread. For minor infections that haven't spread to other parts of your body, try the following:
-
-- Soak the affected areas of skin with a vinegar solution. Combine 1 tablespoon of white vinegar with 1 pint of water. Soak the areas for 20 minutes. This makes it easier to gently remove the scabs.
-- After washing the area, apply over-the-counter antibiotic ointment 3 or 4 times daily. Wash the skin before each application, and pat it dry. Keep the sores and skin around them clean.
-- Avoid scratching or touching the sores as much as possible until they heal. Apply a nonstick dressing to the infected area to help keep impetigo from spreading. Children's fingernails should be trimmed to help reduce damage from scratching.
-- Don't share towels, clothing or razors with others. Change your bathroom linens daily.
+Gently wash affected skin with soap and water, pat dry, and cover sores with a clean dressing when practical. Wash hands after touching the area, keep fingernails short, and avoid scratching. Do not share towels, washcloths, clothing or bedding; wash used linens and clothing regularly. Follow the prescribed treatment and local advice about when it is safe to return to school, childcare or work. Vinegar soaks are not a proven replacement for antibiotics.
 
 # Incontinence
 
-Urinary incontinence means a loss of bladder control, resulting in accidental and untimely leakage. It's a common problem that may be caused by everyday behaviors, underlying medical conditions or physical problems.
-
-Your concerns may range from occasional minor leaks or dribbles to sudden, strong urges to urinate. Types of incontinence include:
-
-- Stress incontinence. This is a loss of urine when you exert pressure on your bladder from coughing, sneezing, laughing, exercising or lifting.
-- Urge incontinence. This is a sudden, strong urge to urinate, often with only seconds or minutes to reach a toilet.
-- Overflow incontinence. An inability to empty your bladder results in frequent and constant dribbling of urine.
-- Functional incontinence. Some people have a physical or mental impairment, for example, arthritis or dementia, that prevents them from getting to the toilet on time.
-
-Other causes of incontinence include over-hydration or dehydration, drinking alcohol or caffeine, taking certain medications, and consuming substances that irritate the bladder.
+Urinary incontinence is accidental urine leakage. It may happen with coughing, sneezing or activity (stress incontinence), with a sudden urge (urgency incontinence), because the bladder does not empty fully (overflow), or because a health or mobility problem makes reaching a toilet difficult. Incontinence is common and often treatable; a clinician can check for causes such as infection, medication effects, constipation, pelvic floor problems or urinary retention.
 
 ## Medical help
 
-You may feel uncomfortable discussing incontinence. But if incontinence is frequent or is affecting your quality of life, don't hesitate to discuss your concerns with your doctor.
+Discuss new, frequent or bothersome leakage with a healthcare professional. Seek urgent care if you cannot pass urine, see blood in your urine, or have painful urination with fever or back pain. Sudden inability to urinate with new severe back pain, leg weakness or numbness around the groin needs emergency assessment. Do not assume leakage is a normal part of aging.
 
 ## Home remedies
 
-Lifestyle changes work well for treating certain types of urinary incontinence:
-
-## Bladder training
-
-This involves learning to delay urination every time you get the urge to go. You may start by trying to hold off for 10 minutes. The goal is to lengthen the time between toilet trips until you're urinating every two to four hours. Bladder training may also involve double voiding - urinating, then waiting a few minutes and trying again to empty your bladder more completely.
-
-## Scheduled toilet trips
-
-The idea here is timed urination - going to the toilet according to the clock rather than waiting for the need to go. Try to go every two to four hours.
-
-## Fluid and diet management
-
-You may be able to simply modify your daily dietary habits to regain control of your bladder. You may need to cut back on or avoid alcohol, caffeine or acidic foods.
-
-## Pelvic floor muscle exercises
-
-These exercises, called Kegels, strengthen the abdominal muscles that help control urination. Imagine that you're trying to stop the flow of urine. If you're using the right muscles, you'll feel a pulling sensation. Pull in your pelvic muscles and hold for a count of three. Relax for a count of three. Work up to 10 to 15 repetitions each time you exercise. Do Kegel exercises at least three times a day. It may take up to 12 weeks before you notice an improvement in bladder control.
+A bladder diary recording drinks, urination, leaks and urgency can help guide treatment. A clinician or pelvic floor therapist can teach bladder training, scheduled toilet trips and pelvic floor muscle exercises; these approaches differ by type of leakage. Avoid repeatedly stopping urine midstream as an exercise. Drink normally rather than severely restricting fluids, and note whether caffeine, alcohol or particular drinks worsen symptoms. If nighttime urination is a concern, shift more fluids earlier in the day without becoming dehydrated. Do not stop prescribed medicines without advice.
 
 # Indigestion
 
-Indigestion, also called upset stomach or dyspepsia, is a general term that describes discomfort in your upper abdomen. Indigestion isn't a disease but rather a collection of signs and symptoms, such as bloating, belching, nausea and feeling uncomfortably full after eating a meal.
-
-There are many possible causes of indigestion. Some are related to your lifestyle and others to what you eat and drink. Anxiety, smoking, high stress, mealtime habits (such as eating too quickly) and digestive conditions, such as ulcers or gallstones, also may cause indigestion.
-
-Sometimes people with indigestion also experience heartburn, but heartburn and indigestion are two separate conditions. Heartburn is a pain or burning feeling in the center of your chest (see this discussion).
-
-Although the condition is common, how you experience indigestion may differ from how others do. Fortunately, you may be able to prevent or treat symptoms with self-care.
+Indigestion (dyspepsia) is upper-abdominal discomfort, burning or pain, sometimes with early fullness, bloating, nausea or belching. It can occur occasionally or persist. Causes include functional dyspepsia, medicines such as anti-inflammatory pain relievers, reflux, ulcers, infection with H. pylori and other conditions. Heartburn is related but is a separate symptom.
 
 ## Medical help
 
-Mild indigestion is usually nothing to worry about. Consult your doctor if discomfort persists for more than two weeks. Contact your doctor right away if indigestion is severe or accompanied by:
-
-- Weight loss or loss of appetite
-- Vomiting
-- Black, tarry stools
-- Yellow coloring in the skin and eyes (jaundice)
+Get emergency help for chest pain or pressure, especially with shortness of breath, sweating, faintness, or pain in the arm, jaw or back. Seek prompt medical care for difficulty or pain with swallowing, repeated vomiting, blood in vomit, black stools, severe persistent abdominal pain, ongoing abdominal swelling, unexplained weight loss or loss of appetite. Arrange an appointment if symptoms persist or keep returning, or if you regularly need nonprescription medicine.
 
 ## Home remedies
 
-Dietary changes and healthy lifestyle choices may help prevent mild indigestion.
+Notice whether specific foods, alcohol, caffeine, smoking or large meals trigger symptoms; triggers vary. Try smaller meals and eat slowly. Review medicines with a clinician or pharmacist, especially aspirin and other anti-inflammatory medicines, but do not stop prescribed treatment on your own. Antacids may provide short-term relief; follow the label and seek advice if symptoms persist, recur often, or you have other health conditions or take other medicines. Peppermint can worsen reflux in some people, so it is not a general remedy for indigestion.
 
-- Eat smaller, more-frequent meals. Choose mostly fresh vegetables, fruits and whole grains. Chew your food slowly and thoroughly.
-- Avoid triggers. Common triggers of indigestion include fatty and spicy foods, carbonated beverages, caffeine, alcohol, and smoking.
-- Maintain a healthy weight. Extra pounds put pressure on your abdomen and may cause stomach acid to back up into your esophagus.
-- Exercise regularly. Exercise helps you keep off extra weight and promotes better digestion. With your doctor's OK, aim for 30 to 60 minutes of physical activity on most days of the week.
-- Manage stress. Get plenty of sleep. Spend time doing things you enjoy. Practice relaxation techniques such as meditation or yoga.
-- Reconsider your medications. With your doctor's approval, stop or cut back on aspirin or other anti-inflammatory drugs that can irritate your stomach lining. If that's not an option, be sure to take these medications with food.
-- Drink herbal tea with peppermint. Some people find relief from indigestion with peppermint, although more research is needed to determine its effectiveness.
+# Ingrown Hairs
 
-# Ingrown hairs
-
-An ingrown hair occurs when the tip of a hair curls back and grows into the skin, causing inflammation and irritation. This is more likely to happen after hair has been cut close to the skin, for example, by shaving or tweezing. The sharp tip of hair that's formed by these actions can penetrate the skin more easily than can uncut hair.
-
-Ingrown hairs most commonly appear in the beard area of males, including the chin, cheeks and, especially, the neck. In females, the most common areas are the armpits, pubic area and legs. Signs and symptoms may include:
-
-- Localized pain
-- Areas of small, dry, rounded bumps
-- Small, pus-filled, blister-like lesions
-- Skin darkening
-- Itching
-
-Ingrown hairs are most likely to occur in black males, ages 14 to 25. But an ingrown hair candevelop in anyone who shaves, tweezes, waxes or uses electrolysis to remove hair.
+An ingrown hair curls back into the skin, often after shaving, waxing or tweezing. It may cause an itchy or tender bump, redness, or a small pus-filled spot. Curly or coarse hair and close hair removal can make ingrown hairs more likely. A painful, spreading or pus-filled bump can also have another cause, such as an infection.
 
 ## Medical help
 
-See your doctor if ingrown hairs are a chronic problem for you.
+Arrange medical advice for recurring or widespread bumps, increasing pain, spreading redness, warmth, pus, fever, or scarring. Do not dig into the skin or use an unsterile needle to release a hair; this can cause infection and scarring.
 
-## Home remedies
+## Home care and prevention
 
-Follow these steps to release ingrown hairs.
+Pause shaving or waxing over the irritated area until it settles. A warm, damp cloth may soothe discomfort. If you shave, wet the skin and hair first, use shaving gel, use a clean sharp razor or electric trimmer, shave in the direction of hair growth without stretching the skin, and avoid repeated close passes. Clean the razor as directed and do not share it. If bumps keep returning, consider a less close hair-removal method and ask a clinician about treatment options.
 
-- Wash the affected area using a washcloth or soft-bristled toothbrush - using a circular motion - for several minutes before shaving and at bedtime
-- Use a sterile needle, inserting it under hair loops, to gently lift hair tips that are embedded in your skin
+# Ingrown Toenails
 
-## Prevention
-
-Of course, not removing hair is one way to avoid an ingrown hair. If that's not an option, there are hair-removal methods that make ingrown hairs less likely. If you shave:
-
-- Wet the hair or whiskers to be removed with warm water
-- Avoid close shaves
-- Use a lubricating shave gel
-- Use a single-blade razor
-- Use a sharp blade
-- Don't pull your skin taut while shaving
-- Shave in the direction of hair growth
-- Rinse the blade after each stroke
-- Apply cool compresses to the shaved area when you're finished
-
-# Ingrown toenails
-
-An ingrown toenail is a common condition in which the corner or side of one of your toenails grows into the soft flesh of the toe. The result is pain, redness, swelling around a nail and, sometimes, an infection. An ingrown toenail usually develops on your big toe.
-
-Common causes include wearing shoes that crowd your toenails, cutting your toenails too short or not straight across, injuring your toenail, or having unusually curved toenails.
-
-Usually, an ingrown toenail is taken care of before any serious problems can develop. But, if left untreated, tissue surrounding the toe and the underlying bone can become infected.
+An ingrown toenail occurs when the edge of a nail presses into the nearby skin, often at the big toe. It can cause pain, redness and swelling; infection may cause pus or spreading redness. Tight shoes, injury and cutting the nail too short or rounding its corners can contribute.
 
 ## Medical help
 
-If the pain of an ingrown toenail is severe or spreading, your doctor can take steps to relieve discomfort and help you avoid complications. Also seek medical attention if you experience areas of pus or redness on the toe that appears to be spreading or if you have diabetes or poor blood circulation.
+Seek medical advice if there is pus, spreading redness, increasing pain, fever or chills, or if home care is not helping. Contact a clinician promptly for any ingrown nail if you have diabetes, reduced sensation, poor circulation or a weakened immune system; do not try to treat it yourself. A clinician or podiatrist can decide whether a procedure or other treatment is needed.
 
 ## Home remedies
 
-You can treat most ingrown toenails at home. Here's how:
+For a mild ingrown nail without signs of infection or high-risk foot problems, soak the foot in comfortably warm water, then dry it well. Wear roomy shoes or sandals and keep the toe clean and dry. Do not dig under the nail, cut down its corner, pull it out, or place cotton or dental floss beneath it. For future nail care, trim nails straight across without cutting them too short.
 
-- Soak your feet in warm salt water. For every pint of water, add 1 teaspoon of salt. Soak your feet for 15 to 20 minutes three times a day. Soaking reduces swelling and relieves tenderness.
-- Place cotton under your toenail. Put fresh bits of cotton or dental floss under the ingrown edge after each soaking. This will help the nail eventually grow above the skin edge. Change the cotton or floss daily until the pain and redness subside.
-- Use a topical antibiotic. Apply an antibiotic ointment and bandage to the tender area.
-- Choose sensible footwear. Consider wearing open-toed shoes or sandals until your toe feels better.
-- Check your feet. If you have diabetes, check your feet daily for signs of ingrown toenails or other foot problems.
-- Take pain relievers. If the pain is severe, take over-thecounter pain relievers, such as ibuprofen (Advil, Motrin IB, others), naproxen sodium (Aleve) and acetaminophen (Tylenol, others), to relieve the pain until you can make an appointment with your doctor.
+# Insect Bites And Stings
 
-# Insect bites and stings
-
-Signs and symptoms of an insect bite are caused by the injection of venom or other substances into your skin. The venom sometimes triggers an allergic reaction. The severity of your reaction depends on how sensitive you are to the venom and whether you've been bitten or stung more than once.
-
-Most reactions are mild, causing a slight itching or stinging sensation and mild swelling that disappear within a day or so. A delayed reaction, which can happen hours or even days later, may cause fever, hives, painful joints and swollen glands.
-
-Only a small percentage of people develop severe reactions to insect venom. For information on severe allergic reactions, see this discussion. Signs and symptoms may include:
-
-- Nausea
-- Facial swelling
-- Difficulty breathing
-- Abdominal pain
-- Deterioration of blood pressure and circulation
-
-Bites from bees, hornets, wasps, yellow jackets and fire ants are typically the most troublesome. Bites from mosquitoes, ticks, biting flies and some spiders also can cause reactions, but these are generally milder.
-
-## Mosquito bites
-
-There's no denying that mosquito bites are annoying. You're most likely to be bitten at dawn or dusk, when the insects are most active. You can take steps to keep mosquitoes at bay, but no method is foolproof. Telltale signs and symptoms - redness, swelling and itching - may not appear for up to two days after the bite.
-
-Mosquito bites may sometimes transmit serious diseases, such as Zika virus, West Nile virus, chikungunya virus, malaria and dengue fever. Signs and symptoms of more serious infection include fever, severe headache, body aches, lethargy, confusion and sensitivity to light. Such signs and symptoms require prompt medical attention.
-
-## Spider bites
-
-Most spider bites produce harmless itching or stinging that goes away in a day or two. Only a few spiders are dangerous to humans, including the black widow - known for the red hourglass marking on its belly - and the brown recluse - with its violin-shaped marking on its top.
-
-These two spiders prefer warm climates and dark, dry places, such as closets, woodpiles and outdoor toilets. Signs of a black widow bite start with slight swelling and redness at the bite. Within hours, however, you may experience intense pain, stiffness, chills, fever, nausea and severe abdominal pain.
-
-If bitten by either of these spiders, seek emergency care immediately.
-
-## Tick bites
-
-Some ticks carry infections and their bites can transmit bacteria that cause illness. For information on tick bites, see this discussion.
+Most insect bites and stings cause a small area of itching, pain or swelling that improves over several days. Reactions vary, and some insects can transmit infections. A severe allergic reaction (anaphylaxis) can develop after a sting or bite.
 
 ## Medical help
 
-If you have any breathing problems; swelling of the lips, tongue or throat; faintness; confusion; rapid heartbeat; or hives after a sting, seek emergency care. Less severe allergic reactions include nausea, intestinal cramps, diarrhea or swelling larger than 2 inches wide at the site. See your doctor promptly if you have any of these symptoms.
+Call emergency services for trouble breathing or swallowing, throat or tongue swelling, faintness, collapse, or widespread hives with vomiting or breathing symptoms after a bite or sting. If the person has a prescribed epinephrine auto-injector, use it as directed and call emergency services; antihistamines are not a substitute. Seek prompt medical advice for a growing, very painful, blistering or infected-looking bite, fever or illness after a tick bite, or symptoms after travel to an area where mosquito-borne disease occurs. For a suspected dangerous spider bite, severe pain or cramping, or a wound that is enlarging, get urgent care; do not rely on identifying a spider by its appearance.
 
-## Home remedies
+## Home care
 
-Most insect bites and stings feel unpleasant but are generally harmless and easily treated at home. The following steps may help relieve discomfort.
+Wash the area with soap and water. If a stinger remains, remove it promptly by scraping or lifting it away; do not delay to find a particular tool. Apply a cool cloth or wrapped cold pack for short periods. An oral antihistamine or a small amount of hydrocortisone cream may relieve itching for some people; follow the label and ask a pharmacist about use for children, pregnancy or other conditions. Avoid scratching.
 
-- In the case of a sting, brush off the stinger from the skin with a straight-edged object. Don't pull out the stinger. This may release more venom.
-- Wash the bite or sting area with soap and water.
-- Apply a cold pack or cloth filled with ice to reduce the pain and swelling.
-- Apply 0. 5 or 1 percent hydrocortisone cream, calamine lotion, aloe vera, or a paste of baking soda and water to the bite or sting several times daily until your symptoms go away. To make a baking soda paste, mix 1 teaspoon water with 3 teaspoons baking soda.
-- Take an antihistamine (Benadryl, Chlor-Trimeton, others) to reduce itching.
+## Preventing bites
 
-## Mosquito bites
-
-The preceding steps can help relieve itching. To reduce your risk of getting bit by mosquitoes:
-
-- Avoid unnecessary outdoor activity when mos-quitoes are most active, at dawn, dusk and early evening.
-- Wear light-colored, long-sleeved shirts and long pants outdoors.
-- Use mosquito repellent that contains DEET. Don't apply DEET on the hands of young children and don't use DEET on infants under 2 months of age.
-- Apply permethrin-containing mosquito repellent to your clothing or buy clothing with permethrin in it.
-
-## Spider bites
-
-If bitten by a black widow or brown recluse spider:
-
-- Use soap and water to clean the wound and skin around the spider bite.
-- Slow the venom's spread. If the spider bite is on an arm or leg, tie a snug bandage above the bite and elevate the limb to help slow or halt the venom's spread. Ensure that the bandage is not so tight that it cuts off circulation in your arm or leg.
-- Use a cold cloth at the spider bite location. Apply a cloth dampened with cold water or filled with ice.
-- Seek immediate medical attention. Treatment may require antivenom medication.
+Use an EPA-registered insect repellent according to its label; available active ingredients include DEET and picaridin. Wear loose long sleeves and pants when practical. Permethrin-treated clothing or gear can help, but permethrin products are for clothing and gear, not skin. Follow age-specific product directions for children. Check for ticks after outdoor activity and remove attached ticks promptly with fine-tipped tweezers.
 
 # Insomnia
 
-Insomnia is the most common kind of sleep disorder (and there are more than 60 different kinds of sleep disorders). Insomnia includes difficulty falling asleep or staying asleep. More than one-third of adults have had insomnia at some time in their lives, while 10 to 15 percent report long-term (chronic) insomnia.
-
-With insomnia, you typically awaken in the morning feeling tired and unrefreshed. This status takes a heavy toll on your ability to function during the day. It saps your energy and mood, as well as your health and quality of life.
-
-Insomnia mostly stems from some other problem. It may be a symptom of another disorder or it may be from the use of substances that interfere with sleep. Common causes include:
-
-- Stress, anxiety and depression
-- Caffeine, nicotine and alcohol
-- Some prescription medications for conditions such as depression, heart disease, high blood pressure and allergies
-- Some over-the-counter drugs for health concerns such as congestion and pain
-- Certain medical conditions linked to insomnia, such as arthritis, cancer, congestive heart failure, diabetes, lung disease and stroke
-- Eating too much late in the evening
-- Change in environment or work schedule
-- Long-term use of sleep medications
-- Poor sleep habits
-- 'Learned' insomnia, from worrying excessively about sleep and trying too hard to fall asleep
-
-## To nap, or not?
-
-Don't nap during the day if sleeping at night is a problem. Otherwise, if a nap refreshes you:
-
-- Keep it short. Limit your nap to 20 or 30 minutes. Longer naps are more likely to interfere with nighttime sleep.
-- Just rest if you can't nap. Lie down for a short time and focus your mind on calming thoughts.
-- Don't rely on naps to keep you going. It's important to depend on getting enough sleep at night to build energy reserves and avoid a sleep deficit.
-
-## Insomnia and aging
-
-Insomnia may become more prevalent as you get older. You may experience:
-
-- Change in sleep patterns. Sleep often becomes less restful with age. Because you're sleeping lightly, you're also more likely to awaken.
-- Change in activity. You may become less physically and socially active. Activity helps promote a good night's sleep. You're also more likely to take daily naps, which can interfere with sleep at night.
-- Change in health. Chronic pain, depression, anxiety and stress can interfere with sleep. Men often develop an enlarged prostate gland, which can increase the need to urinate and interrupt sleep.
-- Increased use of medications. Older adults use more medications than younger people do, which increases the chance of insomnia caused by a drug.
-
-## How much sleep is enough?
-
-The answer to this question will differ from one person to the next. Most adults seem to need around seven to eight hours a night. However, some people do just fine on less sleep and are able to function during the day.
+Insomnia means difficulty falling asleep, staying asleep or returning to sleep, despite having enough opportunity to sleep. It can leave you tired or less able to function during the day. Stress, schedule changes, pain, health conditions, medicines, caffeine, nicotine and alcohol can contribute. Ongoing insomnia is treatable; sleep habits alone may not be enough.
 
 ## Medical help
 
-If, after a week or two, you still have trouble sleeping, see your doctor. Doctors generally don't recommend taking sleeping pills for more than a few days. However, they may recommend sleeping pills as temporary help until other treatments begin to work. If your doctor thinks you may have a sleep disorder other than insomnia, you may be referred to a sleep center for special testing.
+Talk with a healthcare professional if sleep problems persist, affect daytime functioning, or lead you to use sleep medicines regularly. Ask about cognitive behavioral therapy for insomnia (CBT-I), which is usually the first treatment for long-term insomnia. Seek evaluation for loud snoring, pauses in breathing, restless legs, unusual nighttime behavior, or marked daytime sleepiness. Review medicines and supplements with a clinician or pharmacist; do not stop prescribed medicines on your own.
 
 ## Home remedies
 
-You don't have to put up with sleepless nights. Simple lifestyle changes can resolve insomnia and restore your needed rest.
+Keep a sleep diary and a steady wake time. Make the bedroom quiet, dark and comfortable; use a relaxing wind-down routine. Avoid caffeine and nicotine close to bedtime and avoid alcohol as a sleep aid, since it can disrupt sleep. Limit late heavy meals and reduce fluids near bedtime only if nighttime urination is a problem; do not become dehydrated. If you are awake and unable to sleep, get out of bed for a quiet activity and return when sleepy. Regular daytime activity and morning light may support a stable sleep schedule. Avoid starting antihistamine sleep aids, melatonin or herbal products without checking whether they are safe and appropriate for you.
 
-- Get on schedule. Keep bedtimes and wake times consistent, including on weekends.
-- Exercise regularly. Get at least 30 minutes of exercise on most days of the week. Allow at least five to six hours between the end of exercise and bedtime.
-- Don't take work to bed. Avoid taking work materials into the bedroom or using the internet right before bedtime.
-- Take a warm bath. Bathing one to two hours before bedtime can be soothing.
-- Avoid or limit caffeine, alcohol and nicotine. Drinking caffeine after lunchtime and using nicotine can prevent you from falling asleep at night. Alcohol can cause unrestful sleep and frequent awakenings.
-- Avoid large meals before bedtime. Light snacks are fine, but eating too much late in the evening can interfere with sleep at night.
-- Drink fewer fluids before bedtime. Drinking less will help reduce the need to urinate in the middle of the night.
-- Create a quiet, dark, cool sleeping environment. If necessary, use eye covers and earplugs. Try adding subtle background noise, such as from a fan.
-- Hide your bedroom clocks. Set your alarm but then hide all clocks in your bedroom. Watching the time makes it more
-- difficult to fall asleep.
-- Check your medications. Check the labels and ask the doctor if your medications contain caffeine or other stimulants that may interfere with sleep.
-- Don't try to sleep. The harder you try, the more awake you become. If you don't fall asleep after 20 minutes, get out of bed. Do a quiet activity, such as reading or listening to music. Stay up until you feel drowsy, and then return to bed.
+# Irritable Bowel Syndrome
 
-## Remedies to try
-
-These may improve your sleep:
-
-- Melatonin. Melatonin is a hormone that controls your body's internal system that regulates sleep. It's generally considered safe for use at recommended doses and may be used occasionally to overcome jet lag. Melatonin may cause clotting problems in people taking the anticoagulant warfarin (Coumadin, Jantoven). Also, don't use it if you're pregnant.
-- Lavender. A study of female college students found that lavender fragrance was effective for helping the participants fall asleep.
-- Valerian. This herb may help improve sleep quality. It's generally considered safe when taken in recommended doses. Some people may experience mild side effects, and valerian may increase sedation from alcohol or the anxiety drug lorazepam (Ativan). Also, don't use it if you're pregnant.
-
-## What about nonprescription sleeping pills?
-
-Most nonprescription sleep aids in any drugstore or pharmacy contain antihistamines, which can cause drowsiness. Commonly available store-brand sleep aids have the same active ingredients (and carry the same risks and benefits) as their brand-name counterparts, but often can be purchased at a more reasonable cost. If you take a type of antidepressant called monoamine oxidase inhibitor (MAOI), such as phenelzine (Nardil) or tranylcypromine (Parnate), talk to your doctor before using a nonprescription sleep aid. That's because a combination of these types of drugs can cause serious interactions. Also check with your doctor if you take any other drugs for depression, any psychiatric or emotional condition, or Parkinson's disease.
-
-Although antihistamine-based medications may improve mild symptoms of insomnia, they aren't likely to help for longer than a couple of weeks.
-
-Some common nonprescription sleep aids include:
-
-- Diphenhydramine (Sominex, others). These products may cause dry mouth, dizziness, prolonged drowsiness and memory problems. They're not recommended if you're pregnant or breast-feeding or you have a history of glaucoma, heart problems or an enlarged prostate.
-- Doxylamine (Unisom). This medication may cause periods of prolonged drowsiness. It may not be safe if you're
-
-pregnant or breast-feeding, or if you have a history of asthma, bronchitis, glaucoma, peptic ulcers or an enlarged prostate gland. While taking this type of medication, don't drive or attempt other activities that require alertness.
-
-## What about antihistamines?
-
-Antihistamines may help you fall asleep for a few nights - but routine use of antihistamines for insomnia isn't recommended.
-
-Antihistamines induce drowsiness by counteracting histamine, a chemical produced by the central nervous system. In fact, most nonprescription sleep aids contain antihistamines. These products are intended to be used for only two to three nights at a time, such as when stress, travel or other disruptions prevent you from falling asleep. You can quickly develop a tolerance to the sedative effects of antihistamines - so the longer you take them, the less likely they are to make you sleepy.
-
-# Irritable bowel syndrome
-
-Irritable bowel syndrome (IBS) is a common disorder of the gastrointestinal tract. IBS can be stressful, painful, disruptive and at times embarrassing. But it does not indicate cancer, and it's not life-threatening.
-
-It's not known what causes IBS, but the condition affects muscle contractions in the intestines and colon. If you have IBS, the con-tractions can feel stronger, last longer and are often relieved - at least temporarily by passing stool.
-
-You're more likely to have IBS if you are young, are female and have a family history of IBS. Researchers are studying whether this family history relates to a genetic inheritance, to a shared environment or to a combination of both.
-
-Irritable bowel syndrome doesn't cause inflammation or tissue changes, nor does it increase your risk of colorectal cancer. Many people discover that signs and symptoms improve as they learn to control the condition through the proper management of diet, lifestyle and stress.
-
-## Signs and symptoms
-
-Signs and symptoms of IBS vary widely, and can resemble those of many other diseases. Abdominal pain or discomfort, diarrhea or constipation, bloating, abdominal gas, and mucus in the stool are all signs of IBS.
-
-Like many people, you may experience only mild signs and symptoms, but for some, these problems are disabling. IBS tends to be a chronic condition, with periods of more-severe symptoms alternating with periods of low-level symptoms or no symptoms.
-
-## Triggers
-
-For reasons that aren't clear, if you have IBS you may be reacting strongly to certain stimuli that may have little effect on other people. Common triggers for IBS may include:
-
-- Foods. Symptoms may worsen when you eat certain foods, including chocolate, milk and alcohol. Be aware that if you experience cramping and bloating after eating dairy products, food with caffeine or sugar-free candy, the problem may be an intolerance to sugar (lactose), caffeine or the artificial sweeteners sorbitol and mannitol.
-- Stress. Many people with IBS find their symptoms worsen or become more frequent during stressful events, such as changes in the daily routine or during family arguments. However, while stress may aggravate the symptoms, it doesn't cause them.
-- Hormones. Although it's not understand why, IBS is more than twice as common in women than in men. Women may find their symptoms are worse during or around their menstrual periods, and sometimes symptoms improve with menopause.
-- Other illnesses. Infection, such as an acute episode of infectious diarrhea, can sometimes trigger IBS symptoms. The symptoms may last for years but eventually improve.
+Irritable bowel syndrome (IBS) is a gut-brain interaction disorder that can cause recurring abdominal pain with changes in bowel habits, such as diarrhea, constipation or both. Bloating and gas may also occur. Symptoms can fluctuate and affect daily life. A clinician makes the diagnosis from the symptom pattern and health history and checks for other causes when indicated. IBS does not cause the bowel damage associated with inflammatory bowel disease.
 
 ## Medical help
 
-Because symptoms of IBS may mimic those of more-serious medical problems, such as cancer, gallbladder disease and ulcers, see your doctor if self-care measures don't help within a couple of weeks. You may need testing if the following occurs: new onset after age 50, weight loss, rectal bleeding, fever, nausea or recurrent vomiting, abdominal pain (especially if it's not completely relieved by bowel movement), or persistent diarrhea.
+Seek medical evaluation for blood in the stool, unexplained weight loss, anemia, fever, persistent vomiting, symptoms that wake you from sleep, a new or worsening pattern, or a family history of colorectal cancer, inflammatory bowel disease or celiac disease. Severe or persistent abdominal pain needs assessment. Do not assume new symptoms are IBS without discussing them with a clinician.
 
 ## Home remedies
 
-Simple lifestyle changes may provide some relief from irritable bowel syndrome (IBS):
+Keep a symptom and food diary; triggers and helpful changes differ among people. Regular meals, adequate fluids and physical activity may help. If constipation is a problem, gradually increase soluble fiber, such as oats or psyllium, because adding fiber quickly can worsen gas. A low-FODMAP diet may help some people but is restrictive; try it only with guidance from a clinician or dietitian and reintroduce foods systematically. Do not eliminate gluten or dairy without a reason and advice. Stress-management strategies may help symptoms but do not mean symptoms are imagined. Evidence for probiotics varies; discuss a trial with a clinician. Peppermint oil capsules may help some people but can worsen reflux and may not be suitable for everyone.
 
-- Experiment with fiber. Fiber can be a mixed blessing. Although it helps reduce constipation, it can also make gas and cramping worse. The best approach is to gradually increase the fiber in your diet over a period of weeks. Examples of foods that contain fiber are whole grains, fruits, vegetables and beans. Some people do better taking a fiber supplement, such as Metamucil or Citrucel, which causes less gas and bloating. Be sure to introduce a supplement gradually and drink plenty of water every day.
-- Avoid problem foods. If certain foods make your signs and symptoms worse, don't eat them. Common culprits include alcohol, chocolate, caffeinated beverages, carbonated drinks, and sugary drinks and sweeteners. High-fructose foods or sweeteners such as sorbitol or mannitol can aggravate symptoms. If gas is a problem, foods that may trigger symptoms include beans, cauliflower, cabbage and broccoli. Fatty foods also may be a problem.
-- Take care with dairy products. If you're lactose intolerant, try using an enzyme product that breaks down lactose, or substituting yogurt for other dairy products as a source of calcium. Consuming milk products in small amounts or combining them with other foods also may help. Some people may need to eliminate dairy completely.
-- Eat at regular times. Not skipping meals and eating at about the same time each day helps you stay regular. If you have diarrhea, eating small, frequent meals may help ease bouts. If you're constipated, eating high-fiber foods may help move food through your intestines.
-- Drink plenty of liquids. Water is best. Caffeinated or carbonated drinks may make symptoms worse.
-- Exercise regularly. Exercise stimulates normal intestinal contractions and helps relieve stress. If you've been inactive, start slowly and gradually and work up to 30 minutes a day most days of the week. If you have medical concerns, check with your doctor before starting an exercise program.
-- Try peppermint. In some studies, symptoms of IBS improved significantly among people taking peppermint capsules. In other studies, there was no benefit. Peppermint contains menthol, which is thought to relax stomach muscles and speed passage of food through the stomach.
-- Eat yogurt and other probiotics. Probiotics are foods containing 'good' bacteria similar to those normally found in your body. These bacteria help maintain a microorganic balance in your intestinal tract. Probiotics include yogurt, miso, tempeh, and some juices and soy drinks. They're available in supplement form.
+# Jammed Finger
 
-# Jammed finger
-
-A jammed finger is typically a sprain to the joint (knuckle) of the finger. There may also be a small fracture or dislocation of the joint. The injury can be extremely painful, and the joint usually becomes swollen.
-
-A jammed finger is a common sports injury. For example, your fingertip receives the full impact of a hard-hit baseball, basketball rebound or volleyball spike. A jammed finger may also result for other reasons. You reach out your arm to break a fall, and your finger jabs into the ground. The result is often a jammed finger.
-
-This type of injury usually heals quickly if there is no fracture, although the pain may linger for months when direct pressure is applied to the finger.
+A jammed finger is an injury to a finger joint, often a sprain, but a fracture or dislocation can feel similar. Pain, swelling and bruising are common. It may be difficult to tell the difference without an examination or X-ray.
 
 ## Medical help
 
-Seek medical care if:
-
-- Your finger appears deformed
-- You cannot straighten your finger
-- The area becomes hot and inflamed and you develop a fever
-- Swelling and pain become significant or persistent
-- The finger becomes numb, and turns white or pale
-
-Children require medical care because damage to the growth plate of a finger bone can lead to long-term deformity.
+Seek prompt medical assessment if the finger is crooked or deformed, numb, pale or blue, has an open wound, is very swollen or bruised, or is difficult to bend or straighten. Do not try to straighten a dislocated finger yourself. Children should be assessed because an injury can involve a growth plate. Get care if pain or movement is not improving.
 
 ## Home remedies
 
-To treat a jammed finger:
-
-- Ice the finger with a cold pack for 15 minutes. Placing your finger in ice water works, too.
-- Elevate your hand to reduce swelling.
-
-To protect the finger during use:
-
-- 'Buddy tape' the injured finger to an adjacent finger. Use a self-adhesive wrap to tape above and below the finger joint - for example, tape the index finger to middle finger or ring finger to small finger.
+Remove rings from the injured hand before swelling increases. For a mild, closed injury with no deformity or loss of sensation, rest the finger, elevate the hand and apply a cold pack wrapped in cloth for 15 to 20 minutes at a time. Do not put ice directly on the skin or soak the finger in ice water. Use an over-the-counter pain reliever only if it is safe for you and according to the label. Avoid sports and painful gripping until movement and comfort improve. Do not buddy-tape a finger that is deformed, numb or possibly broken unless a clinician advises you; tape that is too tight can impair circulation.
 
 # Jet lag
 
