@@ -1248,50 +1248,46 @@ To treat dandruff:
 
 # Depression
 
-Almost everyone feels down from time to time - a period of several days or a week in which you seem to be in a funk. This feeling usually goes away, and you're able to regain your normal outlook on life.
+Feeling sad or low from time to time is common. These feelings may pass after a few days or weeks, especially as circumstances change.
 
-Having 'the blues' isn't the same as having depression. Depression is a chronic illness that can lead to a variety of serious emotional and physical problems. Rather than being something you can simply 'snap out of,' depression typically requires long-term treatment, involving medications and psychological counseling.
+Depression is more than a brief period of sadness. It is a treatable health condition that can affect mood, interest or enjoyment, energy, sleep, appetite, concentration and daily functioning. It may occur as a single episode or return over time. It isn't something a person can simply 'snap out of.' Treatment may include psychotherapy, medication, guided self-help or a combination, depending on the person's needs and preferences.
 
-If you're depressed, you may find little, if any, joy in life. You may have no energy, feel unworthy or guilty for no reason, find it difficult to concentrate, and become irritable. You might wake up after only a few hours of sleep or experience changes in your appetite - eating either too little or too much. You may experience a sense of hopelessness and deep anxiety, or even feel as if life isn't worth living.
+Symptoms can include losing interest or pleasure, low energy, feelings of worthlessness or guilt, difficulty concentrating, irritability, changes in sleep or appetite, and hopelessness. Some people have thoughts of death, suicide or self-harm; these require immediate support.
 
 ## Medical help
 
-If depressive symptoms last more than a few weeks, or if you're feeling hopeless or suicidal, it's important to seek help. For many people, the most effective treatment is a combination of therapies. Contact your family doctor or ask for a referral to a psychiatrist, who is trained as a medical doctor and can help you find out if a medical illness might be contributing to your symptoms. If your symptoms are mild but persistent, a psychologist may be helpful. Psychologists are trained in psychotherapy, which is effective in treating both depression and anxiety.
+Contact a health care provider if low mood or loss of interest lasts about 2 weeks or more, affects daily life, worsens, or self-care is not helping. A primary care provider or mental health professional can assess your symptoms, consider medical or medication-related causes, and discuss treatment options. Seek help sooner if you are struggling.
 
-## Home remedies
+If you have thoughts of suicide or self-harm, seek immediate support now: tell someone you trust, contact a local crisis service or emergency service, or go to an emergency department. If you may act on these thoughts or cannot keep yourself safe, call your local emergency number or go to an emergency department now. Do not wait for a routine appointment.
 
-To help ease depression, try these tips:
+## Self-care and support
 
-- Share your feelings. Talk to a trusted friend, partner, family member or spiritual counselor. He or she can offer support, guidance and perspective.
-- Spend time with other people. Social interaction generally is good, but make sure to spend your time with positive people, not those who may make your symptoms worse.
-- Do things you enjoy. Engage in activities that have interested you in the past, but also don't be afraid to try something new.
-- Exercise regularly. Physical activity can reduce the symptoms of depression. Consider walking, jogging, swimming, gardening or taking on active projects that you enjoy.
-- Avoid alcohol and illicit drugs. It may seem like alcohol or drugs lessen symptoms of depression, but in the long run they generally make them worse and make your condition that much harder to treat.
-- Get plenty of sleep. A good night's sleep is especially important when you're depressed. If you're having trouble sleeping, talk to your doctor about what you can do.
+These steps may support well-being alongside professional care. They are not a substitute for assessment or treatment when symptoms are persistent or severe:
+
+- Share your feelings. Talk with someone you trust, such as a friend, family member, counselor or spiritual support person.
+- Stay connected in ways that feel manageable. A brief conversation or time with a supportive person may help you feel less alone.
+- Try manageable activities. If you can, make time for something you used to enjoy or try a small new activity.
+- Move your body in a way that suits your health and energy. Walking, gardening or other regular physical activity may support well-being.
+- Limit alcohol and avoid recreational drugs. They can worsen mood or interfere with treatment.
+- Keep a regular sleep routine if possible. If sleep problems continue, discuss them with a health care provider.
 - Don't take on too much responsibility all at once. If you have large tasks, divide them into smaller ones. Set simple goals you can accomplish.
-- Look for opportunities to be helpful. You feel better about yourself when you can help others, even in a small way.
+- If you feel able, choose a small helpful activity. Keep goals modest and ask for support when everyday tasks feel difficult.
 
-## St. John's wort
+## Supplements and complementary approaches
 
-Studies suggest that St. John's wort may be beneficial in treating mild to moderate depression, but not major depression. The greatest concern with using this herb is the potential for serious interactions with other medications. Check with your doctor before taking this herb if you take prescription medications, as harmful interactions are possible.
+Do not use supplements in place of professional care or prescribed treatment. St. John's wort has uncertain effectiveness and can interact seriously with many medicines, including antidepressants and hormonal birth control. It can also make some medicines less effective. Do not start it without discussing it with a health care provider.
 
-SAMe
+Evidence that SAMe helps depression is inconclusive. It may interact with medicines and may worsen mania in people with bipolar disorder. Talk with a health care provider before using it.
 
-SAMe occurs naturally in the human body, and a synthetic version of the compound is a popular dietary supplement in the United States. Studies indicate SAMe may be effective for treating depression in some individuals.
-
-## Omega-3 fatty acids
-
-Eating a diet rich in omega-3s or taking omega-3 supplements may help ease depression, along with providing other health benefits. These healthy fats are found in certain foods, such as cold-water fish, flaxseed, flax oil and walnuts.
+Omega-3 supplements have not been shown reliably to treat depression. Foods such as fish, flaxseed and walnuts can be part of a balanced diet, but supplements should not replace established depression care. Ask a health care provider before starting supplements, especially if you take medicines or have a health condition.
 
 ## Relaxation therapies
 
-A number of relaxation therapies may help relieve some symptoms of depression by helping you deal with stress and anxiety - conditions that can heighten depression. These therapies include massage, yoga, meditation, relaxed breathing, and self-expression through music and art.
+A number of relaxation activities, such as meditation, gentle breathing, yoga, massage, music or art, may help with stress and support well-being. They are complementary approaches, not replacements for depression treatment.
 
-## Is it depression?
+## When symptoms may be depression
 
-| Signs of major depression                                                                                                                                                                                                                                                                                                                                                                                | Signs of feeling down (minor depression)                                                                                                                                                                                                                 |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Persistent lack of energy Lasting sadness Irritability and mood swings Recurring sense of hopelessness Continual negative view of the world and of others Overeating or loss of appetite Feelings of unworthiness or guilt Inability to concentrate Recurrent early-mornng awakening or other changes in sleep patterns Inability to enjoy pleasurable activities Feeling as if you'd be better off dead | Feeling down for several days but still able to function normally in daily activities Occasional lack of energy, or a mild change in sleeping patterns Ability to enjoy some recreational activities Stable weight Quickly passing sense of hopelessness |
+There isn't a simple checklist that can diagnose depression. A health care professional considers the pattern, duration and effect of symptoms. Depression commonly involves a low mood or loss of interest or pleasure, along with other symptoms, most of the day, nearly every day, for at least 2 weeks, and significant distress or difficulty with daily activities. You can benefit from support even if your symptoms don't fit this pattern exactly.
 
 # Diabetes
 
