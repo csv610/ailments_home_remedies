@@ -697,36 +697,33 @@ If you have bursitis, the affected joint may:
 
 - Feel achy or stiff
 - Hurt more when you move it or press on it
-- Look swollen and red
+- Look swollen or red, or feel warmer than the surrounding skin
 
 ## Medical help
 
-Consult your doctor if you have:
+Get urgent medical advice if the area becomes hot, red or rapidly more swollen, especially if you also have a fever, chills, feel unwell, or have a cut or wound nearby. Infection can inflame a bursa and needs prompt treatment. Seek urgent care if you cannot move the joint or the pain is severe.
 
-- Disabling joint pain, or pain that lasts more than two weeks
-- Excessive swelling, redness, bruising or a rash in the affected area
-- Sharp or shooting pain, especially when you exercise or exert yourself
-- A fever that accompanies other signs and symptoms
+Contact a health care professional if pain is disabling, worsening, keeps coming back, or has not improved after one to two weeks of home care. Also seek advice if you are unsure that bursitis is causing the symptoms.
 
 ## Home remedies
 
 To treat symptoms of bursitis:
 
-- Use over-the-counter pain medications.
-- Keep pressure off the joint. Use an elastic bandage, sling or soft foam pad to protect it until the swelling goes down.
-- Ease the joint back into activity slowly.
+- Rest the affected area and avoid activities or positions that put pressure on it or make the pain worse. A cold pack wrapped in a towel may help; apply it for about 10 minutes at a time and repeat every few hours as needed. Do not put ice directly on your skin.
+- Acetaminophen (paracetamol) or ibuprofen may help with pain. Follow the package directions and ask a pharmacist or health care professional before using them if you are pregnant, have a health condition, or take other medicines.
+- Keep the joint moving gently as comfort allows. As symptoms improve, return to usual activities gradually; stop or ease back if pain gets worse. A cushion or pad can protect the area from pressure.
 
 ## Prevention
 
 While not all types of bursitis can be prevented, you can reduce your risk and reduce the severity of flare-ups by changing the way you perform certain tasks. Examples include:
 
-- Strengthen your muscles to help protect the joint. But don't start exercising a joint that has bursitis until the pain and inflammation are gone.
-- Warm up and stretch after. Slowly warm up before exercise. Gently stretch after.
+- Build strength and activity gradually. If a flare-up occurs, avoid movements that make the pain worse, then ease back into activity as symptoms improve. A health care professional or physical therapist can suggest suitable exercises.
+- Warm up before exercise. Stretch gently if it feels comfortable.
 - Take frequent breaks from repetitive tasks. Alternate repetitive tasks with rest or other activities. Follow ergonomic principles for desk work and lifting.
-- Cushion the joint before applying pressure. Use knee pads or elbow pads. For bursitis in a hip, cushion a hard mattress with a foam pad or soft mattress cover.
-- Avoid elbow pressure. Stop leaning on your elbows. If you push up from your elbows to get out of bed, consider tying a rope to the end of your bed so that you can pull yourself up that way.
-- Lift properly. Bend your knees when you lift. Failing to do so puts extra stress on the bursae in your hips.
-- Avoid heavy loads. Carrying heavy loads puts stress on the bursae in your shoulders. Use a dolly instead.
+- Cushion the joint before applying pressure. Use knee pads for kneeling or elbow pads when needed. If a hip is painful, avoid lying on that side.
+- Avoid leaning on your elbows or repeatedly bumping the affected joint.
+- Clean cuts or scrapes near a joint to lower the risk of infection.
+- Use a hand truck or ask for help with loads that worsen symptoms.
 
 # Canker sores
 
