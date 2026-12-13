@@ -787,94 +787,63 @@ To relieve carpal tunnel symptoms:
 
 # Chronic pain
 
-Physical pain is a part of life. Maybe you've slammed your finger in a door, burned your hand while touching a hot skillet on the stove or twisted your ankle while playing basketball. The result is a sensation of sharp or aching pain.
-
-Chronic pain is persistent pain lasting long after the normal healing process, or when there doesn't seem to be any injury or bodily damage that could cause the ongoing sensation. Generally, chronic pain is considered to be pain that lasts more than three to six months.
-
-Chronic pain can be overwhelming. But you can learn how to manage the pain so that it doesn't interfere with your life. Your outlook and positive attitude also are important.
+Pain is the body's response to actual or possible harm. Chronic pain is pain that persists or returns for longer than three months. It may continue after an injury or illness has healed, occur with an ongoing condition, or have no clear cause. The pain is real, even when tests do not show an ongoing injury. Chronic pain can affect sleep, mood and daily activities. Its management often aims to ease symptoms and improve function and quality of life.
 
 ## Pain and your emotions
 
-Pain isn't only a physical experience but also an emotional one.
-
-People perceive pain differently and react to it in different ways. When you experience pain over a long period of time, you may find yourself overwhelmed by intense, often negative, emotions, including panic, fear, grief, anxiety and anger. Chronic pain can cause frustration and irritability. These emotions can affect you physically, sapping your energy and intensifying the symptoms.
-
-Finding healthy ways to cope with pain can have both physical and emotional benefits.
+Living with pain can bring stress, anxiety, low mood, frustration or irritability. Pain and emotional well-being can affect each other, but this does not mean the pain is imaginary. Support and coping skills may help with the effects of pain. Talk with a healthcare professional if pain is affecting your mood or making daily life difficult.
 
 ## Medical help
 
-If your pain changes in character - for example, it grows from mild to severe - or if you develop new symptoms, such as a tingling or numb sensation, it might be a good idea to see your doctor and have your condition re-evaluated.
+Make an appointment with a healthcare professional for pain that lasts or keeps returning for more than three months, limits your usual activities, or is not improving. Seek prompt assessment if the pain changes significantly or you develop new symptoms, such as numbness, tingling or weakness. A clinician can check for an underlying cause and work with you on a plan suited to your condition, health and goals.
 
 ## Home remedies
 
-There are many methods for relieving chronic pain. Experiment with different therapies to find which ones work best for you.
+Self-care may support a treatment plan, but no single approach works for every kind of chronic pain. Try changes gradually and keep track of what helps your symptoms and daily function.
 
 ## Exercise
 
-Physical activity can stimulate the release of endorphins, your body's own natural painkillers. Endorphins are morphine-like pain relievers that send 'stop pain' messages to your sensitive nerve cells.
-
-The duration of exercise seems to be more important than the intensity. Low-intensity aerobic exercise - for example, brisk walking - for 30 to 45 minutes on five or six days a week may have a positive effect. (Be sure to build up slowly.) You can even benefit from only three days of exercise a week.
-
-If you want to start an exercise program that's more vigorous than walking, have a medical evaluation, especially if:
-
-- You're older than age 40
-- You've been sedentary
-- You have risk factors for coronary artery disease
-- You have chronic health problems
+Regular movement may improve function and general health, and exercise can reduce pain for some conditions. Choose activities that suit your health and abilities, such as walking, water exercise, gentle strengthening or tai chi. Start at a manageable level and build up gradually. Pacing activity and taking breaks can help you avoid doing too much on better days and then needing a long recovery. Ask a healthcare professional or physical therapist for guidance if you are unsure what is safe or how to adapt activity to your condition.
 
 ## Hot and cold
 
-Heat and ice are used most often to treat acute pain following an injury but may also help relieve some forms of chronic pain. For more on the use of hot and cold for injury, see this discussion.
+Heat or a cold pack may temporarily ease some kinds of pain. Use a cloth between your skin and the heat or cold source, limit each application to short periods, and stop if your skin becomes painful, numb or irritated. Do not fall asleep with a heating pad or ice pack in place. Follow any condition-specific advice from your healthcare professional.
 
-## Weight loss
+## Weight management
 
-It's easier to manage pain when you're not overweight. Excess weight saps your energy, increases stress on your muscles and joints, and decreases flexibility. You don't have to become thin, but losing just a few pounds may help reduce your pain level.
+Weight management may help some pain conditions, such as osteoarthritis of the knee, but weight loss is not a treatment for every kind of chronic pain. If weight is a concern for your health or a specific condition, ask a healthcare professional about supportive, realistic options.
 
 ## Sleep
 
-You're better equipped to deal with pain if you've had a good night's sleep. Sleep gives you energy and helps you fight off fatigue and stress, which can worsen pain. For tips on better sleep, see this discussion.
+Pain can interfere with sleep, and poor sleep can make pain harder to manage. A regular sleep schedule and a comfortable, calming bedtime routine may help. If pain or ongoing sleep problems are disrupting your rest, discuss them with a healthcare professional.
 
 ## Topical medications
 
-Several medications are available without a prescription that may help relieve pain for a short time.
+Some topical medicines may ease pain from particular conditions. For example, capsaicin may help some joint or nerve pain, while lidocaine or menthol products may be appropriate for certain localized pain. Benefits vary, and these products are not suitable for every pain condition. Ask a pharmacist or healthcare professional which product, if any, fits your symptoms, and follow its label.
 
-Capsaicin (Capzasin-P, Zostrix) is the active ingredient in nonprescription creams made from the seeds of hot chili peppers. Rub the product on your skin three to five times a day. Some people find capsaicin helpful for arthritic pain in joints close to the skin's surface, such as fingers and elbows. It may also help relieve pain after shingles. However, the cream can temporarily irritate the skin and produce a burning sensation, which may be painful.
-
-Counterirritants, such as Bengay and Icy Hot, include ingredients such as menthol and oil of wintergreen that stimulate nerve endings to produce feelings of cold or warmth. These responses, which may be mildly painful, can counter, or block, more intense pain sensations.
-
-Benzocaine and lidocaine are local anesthetics that deaden your nerve endings - relieving pain and itching - where the cream or gel is applied to your skin. They're both available in prescription and nonprescription options.
+Do not apply topical pain medicines to broken or irritated skin or near your eyes or mouth. Wash your hands after applying capsaicin, and keep treated skin away from heating pads and other direct heat. Stop use and seek advice if you develop severe burning, blistering or another significant reaction.
 
 ## Stress reduction
 
-When you're dealing with pain, you're less able to cope with the stress of everyday living. Stress may also cause you to do things that end up intensifying pain, such as tensing your muscles. In short, pain causes stress and stress tends to make pain worse.
-
-To better manage stress, you can learn and practice various relaxation techniques, such as:
-
-- Relaxed breathing. Get in a relaxed position and close your eyes. Inhale slowly to the count of six. Hold the air in your lungs as you slowly count to four. Release the air slowly through your mouth as you count to six. Repeat three to five times.
-- Meditation. This technique appears to reduce pain and stress by helping you relax and respond to the flow of emotions and thoughts you face in challenging situations.
+Relaxation skills may help you cope with stress related to pain. You might try slow breathing, meditation or mindfulness. A trained professional can also teach approaches such as cognitive behavioral therapy or acceptance and commitment therapy. These approaches can help with coping and daily function; they do not mean that pain is only psychological.
 
 ## Massage
 
-A growing body of literature is beginning to validate the many benefits of massage, including helping with pain relief. Studies suggest that it can decrease headache and fibromyalgia pain and, possibly, back pain.
+Massage may provide short-term relief for some people, depending on the cause and location of their pain. Evidence and results vary by condition. Choose a qualified practitioner and let them know about your health conditions, medicines and areas of pain.
 
 ## Yoga
 
-Studies indicate yoga may relieve back pain, with symptom improvement lasting several months. Yoga has also been found to reduce headache pain.
+Yoga may help some people with certain types of pain, including low back pain. Choose a class or routine that can be adapted to your abilities, and stop or modify movements that make symptoms worse. A healthcare professional or physical therapist can help you decide whether it is appropriate for you.
 
 ## Tai chi
 
-Tai chi involves gentle exercises combined with deep breathing. It may relieve some types of pain by strengthening muscles and improving joint flexibility.
+Tai chi combines slow movements, balance and breathing. It may help function or symptoms for some pain conditions. Start with movements you can do comfortably and adapt them to your abilities.
 
-• • • • •
+## Over-the-counter pain relievers
 
-## Pain relievers: Matching the pill to the pain
+The best pain reliever depends on the cause of your pain and your health. Nonsteroidal anti-inflammatory drugs (NSAIDs), such as ibuprofen and naproxen, may help some inflammatory pain, but they can cause stomach bleeding and kidney or heart problems, and may interact with other medicines. Acetaminophen may ease some pain but does not reduce inflammation; taking too much can cause serious liver damage.
 
-For pain relief, the difference among nonprescription pain relievers is generally more subtle than significant. All over-thecounter pain relievers relieve mild to moderate pain associated with common conditions such as headache, muscle aches and arthritis. They also reduce a fever. The difference among the various products is that some relieve inflammation while others don't:
-
-- NSAIDs. These products, which include ibuprofen (Advil, Motrin IB, others) and naproxen sodium (Aleve), reduce inflammation. NSAID stands for nonsteroidal antiinflammatory drugs. They're most helpful for pain associated with arthritis and tendinitis.
-- Acetaminophen. The most common brand of acetaminophen is Tylenol. Acetaminophen doesn't relieve inflammation but does relieve pain.
-
-With all nonprescription pain relievers, you need to be careful about how many you take. They all have side effects that can be serious if the medications are taken in excessive amounts.
+Follow the medicine label and do not take more than directed. Check labels for the same active ingredient in combination medicines. If you need pain relievers often, have a chronic health condition, or take other medicines, ask a healthcare professional or pharmacist about the risks and options for you.
 
 # Cold sores
 
