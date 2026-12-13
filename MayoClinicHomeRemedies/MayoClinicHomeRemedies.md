@@ -2089,364 +2089,137 @@ Seek prompt medical assessment if the finger is crooked or deformed, numb, pale 
 
 Remove rings from the injured hand before swelling increases. For a mild, closed injury with no deformity or loss of sensation, rest the finger, elevate the hand and apply a cold pack wrapped in cloth for 15 to 20 minutes at a time. Do not put ice directly on the skin or soak the finger in ice water. Use an over-the-counter pain reliever only if it is safe for you and according to the label. Avoid sports and painful gripping until movement and comfort improve. Do not buddy-tape a finger that is deformed, numb or possibly broken unless a clinician advises you; tape that is too tight can impair circulation.
 
-# Jet lag
+# Jet Lag
 
-If you've traveled by air to another location in a different time zone, you're probably familiar with that dragged-out feeling called jet lag. The sleep disorder is caused by a disruption of your body's internal clock or circadian rhythm - which signals when it's time to be awake and when it's time to sleep. The more time zones you cross, the more likely you are to have jet lag.
-
-Symptoms of jet lag may vary but can include:
-
-- Disturbed sleep
-- Daytime fatigue
-- Difficulty concentrating
-- Stomach problems
-- Not feeling well
-- Muscle soreness
-
-Your body will readjust at the rate of about an hour a day. Thus, if you change four time zones, your body may require about four days to get back into its usual rhythm. Flying eastward - and resetting your body clock forward - is often more difficult than flying westward and adding hours to your day.
+Jet lag is temporary sleep and daytime disruption after crossing time zones. It occurs because the body's circadian clock is out of sync with local light, sleep and meal times. It is often harder to adjust after eastward travel, but the effect and recovery time vary; there is no fixed one-hour-per-day rule for everyone.
 
 ## Medical help
 
-Jet lag is a temporary condition. But if you are a frequent traveler and struggle with jet lag, you may benefit from seeing a sleep specialist.
+If jet lag is frequent, severe or worsens an existing sleep or health condition, discuss a plan with a healthcare professional or sleep specialist. Ask a clinician or pharmacist before using melatonin or sleep medicines, especially if you take other medicines, are pregnant, or have a health condition. Melatonin timing matters and taking it at the wrong time can shift the body clock in the wrong direction; supplement content can also vary.
 
 ## Home remedies
 
-To reduce or prevent jet lag:
+- Before a long trip, gradually move bedtime and wake time toward the destination schedule if practical. On short trips, keeping closer to your home schedule may be easier than adapting fully.
 
-- Reset your body's clock. Several days in advance of your departure, adopt a waking-sleeping cycle that's closer to what you'll have at your destination.
-- Drink plenty of fluids and eat lightly. Drink extra liquids during your flight to avoid dehydration, but limit beverages with alcohol and caffeine. They increase dehydration and may disrupt your sleep.
-- Avoid taking a sleeping pill on the flight over. However, taking an over-the-counter sleep aid for the first three nights after reaching your destination may help you to adjust.
-- Switch immediately to local time. On arrival at your destination, reset your watch to local time. If possible, don't plan a hectic schedule on the first day. Consider arriving at your destination in the evening, if traveling eastward.
-- Be outside. Try to spend some time outside in the day time. Exposure to natural light can help with resetting your body's clock and adjusting to jet lag.
-- Try melatonin. The use of melatonin has its pros and cons. The latest research suggests that melatonin does indeed aid sleep during times when you wouldn't normally be resting, making it of particular benefit for people with jet lag. Small doses - as little as 0.5 milligram - seem just as effective as larger doses. Take melatonin 30 minutes before you plan to sleep or ask your doctor about the proper
+- Set your watch to destination time and plan sleep and meals around it. Once there, follow a regular local sleep schedule and get outdoor light at an appropriate local time; timing of light exposure matters, especially after many time zones.
 
-timing. Avoid alcohol when taking melatonin. Side effects are uncommon but may include dizziness, headache and loss of appetite, and possibly nausea and disorientation.
+- Drink normally and avoid excess alcohol. Limit caffeine near the destination bedtime. Take a brief nap if needed for safety, but avoid long or late naps that make nighttime sleep harder.
 
-# Kidney stones
+- Keep the first day manageable and avoid driving or hazardous activity if you are very sleepy.
 
-Kidney stones are small, hard deposits that form inside your kidneys. The stones are made of mineral and acid salts. Kidney stones have many causes. For example, they can form when your urine becomes concentrated, allowing minerals to crystallize and stick together.
+For frequent travel across many time zones, a clinician or validated jet lag planning tool can help time light, sleep and, when appropriate, melatonin.
 
-Passing a stone through the urinary tract can be painful. The pain typically starts in your side or back, just below your ribs, and moves to your lower abdomen and groin. The location of pain may change as the stone moves through your tract.
+# Kidney Stones
 
-Factors that increase your risk of kidney stones include:
-
-- Family or personal history of kidney stones
-- Being adult
-- Being male
-- Dehydration
-- Eating a high-protein, high-sodium and high-sugar diet
-- Obesity
-- Digestive diseases and surgery that can cause changes in the digestive process
-- Other medical conditions, including gout, hyperparathyroidism and certain urinary tract infections
+Kidney stones are hard deposits of minerals and salts that form in the urinary tract. A stone may cause severe pain in the side or back that moves toward the lower abdomen or groin, blood in the urine, nausea or painful urination. Stones differ in composition and cause, so prevention is best based on stone analysis and medical assessment.
 
 ## Medical help
 
-Make an appointment with your doctor if you have any signs or symptoms that worry you. Seek immediate medical attention if you experience:
+Get urgent medical care for severe or uncontrolled pain, fever or chills, repeated vomiting or dehydration, inability to urinate or passing only a small amount, or blood in the urine with pain. A stone with infection or urinary blockage can be dangerous. Do not try to force a stone to pass by rapidly drinking large amounts of fluid during severe symptoms.
 
-- Pain so severe that you can't sit still or find a comfortable position
-- Pain accompanied by nausea and vomiting
-- Pain accompanied by fever and chills
-- Blood in your urine
+## Home remedies and prevention
 
-## Home remedies
+If you have a suspected stone, seek medical advice about diagnosis and pain control. To reduce the chance of future stones, ask what type you formed and how much fluid is appropriate for you; regular fluid intake, mainly water, helps many people, but needs vary and fluid limits for heart or kidney disease still apply. Dietary changes should match stone type. Reducing excess sodium may help some stone formers, but do not broadly avoid calcium in food: normal dietary calcium can help prevent some calcium oxalate stones. Restrict oxalate or animal protein only when advised for your stone type. A clinician may request a stone analysis or urine testing and may prescribe preventive medicine.
 
-One of the most effective ways to reduce your risk of kidney stones is to drink more fluids - ideally water - to increase your urine output to about 2.5 liters in a 24-hour period. Aim to drink enough fluid that your urine is nearly clear or has only a light yellow tinge. Here are other measures that may help prevent kidney stones:
+# Knee Pain
 
-- Avoid foods and beverages that contain high-fructose corn syrup.
-- Limit sodium. Reduce your daily salt intake.
-- Avoid calcium-containing antacids.
-- Watch your meat consumption. Limit intake of beef, pork and poultry to no more than 4 to 6 ounces a day.
-- Eat moderate amounts of dairy products. This means keeping between one and three servings each day.
-- Eat fewer oxalate-rich foods. If you tend to form calcium oxalate stones, your doctor may recommend restricting foods rich in oxalates.These include rhubarb, beets, okra, spinach, Swiss chard, sweet potatoes, tea, chocolate and soy products.
-- Drink tea. Drinking a cup of black tea or green tea each day could reduce your risk of kidney stones. One study found that a group of women who drank the most black tea had a slightly lower risk of kidney stones. Although this study was not a rigorous one, if you currently enjoy tea, there's a
-
-chance that continuing to drink it may help reduce your risk of kidney stones.
-
-- Drink lemon juice and orange juice. The citric acid levels in lemon juice and orange juice may reduce calcium levels in your urine, leading to fewer kidney stones, even though no studies have proved this theory. If you enjoy drinking water flavored with lemon or drinking orange juice every morning, you may actually be helping to reduce your risk.
-
-# Knee pain
-
-Knees are a common location of pain. The pain may be related to an injury, overuse or changes that occur in your body at different stages of life. The locations and severity of knee pain may vary depending on the cause of the problem.
-
-## Injuries
-
-Knee injuries are often complex. A knee bears a lot of weight and isn't designed to handle sideways stress. The injury may affect any of the muscles, tendons or fluid-filled sacs (bursae) that surround your knee as well as the bones, cartilage and ligaments that form the joint itself. The signs and symptoms vary widely. Pain may be the result of:
-
-- Trauma or a blow to the knee
-- Sudden turning, pivoting, stopping and cutting from side to side
-- Awkward landings from a fall or from jumping
-
-While self-care measures may be helpful for minor injuries, more-serious injuries such as ruputured ligaments or tendons may require surgical repair.
-
-## Knee overuse
-
-Any repeated stress or overuse of your knees can result in pain. Knee overuse conditions are often sports-related. Pain from overuse is common in adolescents with rapidly growing bones. Overuse pain also occurs more readily in older adults, typically because of degeneration in the knee joint.
-
-Pain from knee overuse is generally more minor than is pain from an inury, and it usually responds well to the self-care measures below.
+Knee pain can result from injury, overuse, arthritis or other conditions. Pain, swelling, stiffness, instability or difficulty bending can have different causes; significant injuries may affect ligaments, tendons, cartilage or bone.
 
 ## Medical help
 
-Seek medical care immediately if:
-
-- The injury produces intense pain and a large amount of swelling, and the knee doesn't function properly or feel stable
-- The pain follows a popping sound or a snapping or locking feeling
-- You're suddenly unable to straighten your knee (locking)
+Get prompt medical care after a serious injury, if the knee is badly swollen or misshapen, you cannot stand or walk on it, it locks or gives way, you cannot straighten it, or you have fever with a red, hot knee. A twist with a pop, new instability or persistent pain also needs assessment. Seek urgent care for a cold, pale or numb foot after a knee injury.
 
 ## Home remedies
 
-The key to treating knee pain is to break the cycle of inflammation that begins right after the injury, decreasing the swelling and pain. Simple self-care measures can be remarkably effective in ending this cycle:
+For mild pain without warning signs, reduce activities that worsen it and use a wrapped cold pack for short periods to ease pain and swelling. Elevate the leg when resting. Resume gentle bending and straightening as comfort allows; avoid forcing a locked or severely painful knee. Return gradually to normal activity as symptoms improve. Use an over-the-counter pain reliever only if it is safe for you and according to the label; ask a clinician or pharmacist if you have kidney, stomach or heart problems, take blood thinners, or are unsure. Do not follow a rigid exercise rule such as bending only to a specific angle; activity should be adapted to the cause and symptoms.
 
-- Follow the instructions for P.R.I.C.E. See this discussion.
-- Take an anti-inflammatory medication. Nonsteroidal antiinflammatory medications such as ibuprofen (Advil, Motrin IB, others) and naproxen (Aleve) help relieve inflammation. However, seek medical advice if you have any kidney problems or stomach problems before using NSAIDs.
-- Flex and straighten your leg gently every day. If it's difficult to move your knee, have someone help you at first. Try to straighten it and keep it straight.
-- Avoid strenuous activity until your knee heals. Start nonimpact exercises slowly.
-- Avoid squatting, kneeling, or walking up and down hills. Stress of this kind may aggravate your knee injury.
+# Lactose Intolerance
 
-## Prevention
-
-Regular exercise strengthens your knee muscles and helps prevent knee pain. Bend your knee only to a 90-degree angle during exercise. Don't do deep squats or deep lunges.
-
-# Lactose intolerance
-
-Lactose intolerance means that you aren't able to fully digest lactose, a natural sugar in milk and other dairy products. It's a problem that becomes increasingly common with age. The condition usually is not dangerous, but its symptoms can be uncomfortable.
-
-The problem behind lactose intolerance is your body's deficiency of lactase - an enzyme that breaks down lactose during the digestive process. In fact, many people have low levels of lactase, but only a segment of this larger group have associated signs and symptoms. These are the individuals who have, by definition, lactose intolerance.
-
-Signs and symptoms of lactose intolerance usually begin 30 minutes to two hours after eating or drinking foods that contain lactose. Common signs and symptoms include:
-
-- Diarrhea
-- Nausea
-- Abdominal cramps
-- Bloating and gas
-
-Symptoms of lactose intolerance are usually mild, but they may sometimes be severe. It may not be necessary to completely avoid all dairy foods. Most people with lactose intolerance can enjoy some milk products without symptoms - they just choose what to eat with caution.
+Lactose intolerance is difficulty digesting lactose, a sugar in milk and some dairy products, because of low lactase activity. Symptoms may include gas, bloating, abdominal cramps, nausea or diarrhea after lactose-containing foods. Tolerance differs from person to person. Lactose intolerance is not the same as milk allergy, which can cause an immune reaction and may be serious.
 
 ## Medical help
 
-There's currently no way to boost your body's production of the lactase enzyme. However, make an appointment with your doctor if you or your child has any signs or symptoms that worry you.
+Discuss persistent or severe digestive symptoms with a healthcare professional; other conditions can cause similar symptoms. Seek urgent care for signs of a severe allergic reaction after dairy, such as trouble breathing, throat swelling or fainting. Ask a clinician or dietitian for advice before restricting dairy for a child or if your diet is already limited.
 
 ## Home remedies
 
-People with lactose intolerance can reduce their signs and symptoms by carefully selecting and limiting dairy products. Simple ways to adjust your diet include:
+Try smaller portions with meals and note your symptoms. Some people tolerate yogurt, hard cheeses or lactose-free milk. Lactase drops or tablets may help when taken as directed. You may not need to avoid all dairy. If you reduce or avoid milk products, choose alternatives that provide calcium and vitamin D, such as fortified products, and ask a clinician or dietitian how to meet your nutritional needs. Do not take unnecessary supplements without advice.
 
-- Choosing smaller servings of dairy. Sip small servings of milk - up to 4 ounces at a time. The smaller the serving, the less likely it is to cause gastrointestinal problems.
-- Experimenting with an assortment of dairy products. Not all dairy products have the same amount of lactose. For example, hard cheeses, such as Swiss or cheddar, have small amounts of lactose and generally cause no symptoms. You may be able to tolerate products such as yogurt, because bacteria used in the culturing process naturally produce the enzyme lactase.
-- Buying products that contain lactase, such as Lactaid and Dairy-Aid. You can find these products at most supermarkets in the refrigerated dairy section.
-- Using lactase enzyme products. Over-the-counter tablets or drops containing the lactase enzyme may help you digest dairy products.
+# Leg Swelling
 
-## A caution on dairy-free diets
-
-It's OK to experiment with a dairy-free diet, but you run the risk of a calcium deficiency, especially if started at an early age. This is important because too little calcium can lead to weakened bones over time.
-
-To combat this, talk with your doctor about how to get adequate calcium, through alternative sources of dietary calcium, through supplements, or both.
-
-# Leg swelling
-
-Swelling can occur in any part of your legs, including feet, ankles, calves or thighs. The swelling may result from fluid buildup or from inflammation in injured or diseased tissues or joints.
-
-Many causes of leg swelling are relatively harmless in the long term, but sometimes, the swelling may be a sign of a more serious disorder, such as heart disease or a blood clot.
-
-Some generalizations that may help you determine the cause of leg swelling include:
-
-- Swelling in only one leg is more likely related to a condition in that leg alone.
-- Swelling in both legs is more likely caused by a condition not directly related to the legs, such as prolonged standing or sitting.
-- Leg swelling usually isn't the only sign of a serious disorder. For example, leg swelling related to heart disease is likely to occur along with shortness of breath or chest pain.
-- Leg swelling from a blood clot usually appears suddenly and for no obvious reason. The clots often cause an aching pain deep in the calf or inner thigh. The leg may also be cool and pale.
+Leg swelling can involve the feet, ankles or legs. Causes range from prolonged sitting or standing and injury to medication effects, vein problems, infection, blood clots, or heart, kidney and liver conditions. One-sided or sudden swelling can be more concerning, but the pattern alone cannot identify the cause.
 
 ## Medical help
 
-Swelling in your legs can be a sign of a more serious condition. Seek medical care immediately if you have unexplained, painful swelling in your legs or if a swollen leg becomes warm, red and inflamed. Also see your doctor if the swelling remains despite self-care.
+Seek urgent medical assessment for sudden, unexplained swelling in one leg, especially with pain, warmth, redness or tenderness. Call emergency services if leg swelling occurs with chest pain, shortness of breath, fainting or coughing up blood. Seek prompt care for swelling with fever, a wound, rapid worsening or new severe pain. Arrange an evaluation for persistent swelling, swelling in both legs, or swelling after starting a medicine; do not stop a prescribed medicine without advice.
 
-## Home remedies
+## Home care
 
-To help prevent or remedy occasional leg swelling:
-
-- Lose weight and limit your salt intake.
-- Elevate your legs to a level above your heart for 15 to 20 minutes every few hours to let gravity help move fluid toward your heart.
-- During periods of prolonged sitting and travel, try to walk around frequently and stretch your legs.
-- Consider using compression stockings, especially when you're on your feet for long periods of time or while traveling on an airplane. A compression level of 10 to 20 millimeters of mercury (mm Hg) or higher is recommended.
+If a clinician has assessed the cause and advised home care, taking walking breaks during long periods of sitting, gentle ankle movement and elevating the legs while resting may help some types of swelling. Avoid tight clothing. Do not start compression stockings, severely restrict salt or fluids, or rely on leg elevation alone for new unexplained swelling; these measures may be unsuitable depending on the cause and circulation.
 
 # Lice
 
-Lice are tiny parasitic insects that feed on your blood. They are easily spread through personal contact and by sharing belongings such as combs, clothing and bedding.
+Head lice are small insects that live on the scalp and feed on blood. They spread mainly through direct head-to-head contact; they are not a sign of poor hygiene and pets do not spread them. Itching may occur, but the best evidence of an active infestation is finding a live louse. Nits are attached to hair and can be confused with dandruff or debris; nits farther from the scalp may be old or hatched.
 
-Several types of lice exist, named for the areas of the body where they prefer to feed: head lice, body lice and pubic lice, commonly called crabs. Lice live only one to two days off the body.
+## Other infestations
 
-Signs and symptoms include intense itching, tickling sensations and small, red bumps on the scalp, neck and shoulders. The eggs, resembling tiny pussy willow buds, can be found on hair shafts. Eggs (nits) hatch in eight to nine days. With body lice, some people develop hives while others have abrasions from scratching.
-
-Head lice are easiest to see at the nape of the neck and over the ears. Body lice are difficult to find because they burrow into the skin, but may be detected in the seams of underwear.
-
-## Scabies
-
-Other unwelcome visitors may be tiny burrowing mites that cause an itchy condition called scabies, marked by thin, irregular burrow tracks on your skin made up of tiny blisters or bumps. Scabies is highly contagious and can spread quickly through physical contact. Medicated cream applied to your skin can kill the mites, although you may experience some itching for several more weeks.
+Body lice and pubic lice are different infestations and require appropriate assessment and treatment. Scabies is caused by mites, not lice, and usually needs prescription treatment of the skin and close contacts. Do not use head-lice products to treat these conditions unless a clinician directs you.
 
 ## Medical help
 
-Consult your doctor before using products on a child younger than 2 months or if you're pregnant. The Food and Drug Administration (FDA) cautions that products containing lindane can cause serious side effects, even when used as directed.
+Ask a healthcare professional or pharmacist to confirm lice and choose treatment, especially for young children, pregnancy, breastfeeding, scalp disease or treatment failure. Seek advice before repeating or combining lice medicines; use the correct product for the type of infestation and follow its label exactly.
 
-## Home remedies
+## Home care
 
-These steps may help you eliminate lice infestations:
-
-- Use lotions and shampoos. Several over-the-counter lotions and shampoos (Nix, Rid, others) are designed to kill lice. Apply the product according to package instructions, and don't rewash hair for one to two days after treatment. You may need to repeat the treatment in seven to 10 days. These lotions and shampoos typically aren't recommended for children under age 2. It's best to treat everyone in the household who's infested at the same time, as well as preventively treat those who are in close contact.
-- After shampoo treatment, rinse your hair with vinegar. Grasp a lock of hair with a cloth saturated with vinegar and strip the lock downward to remove nits. Repeat until you've treated all the hair in this way. Or soak hair with vinegar and leave it on for a few minutes before combing. Then towel-dry the hair.
-- Comb wet hair. Use a fine-toothed or nit comb to physically remove the lice from wet hair. Repeat every three to four days for at least two weeks. This method may be used in combination with other treatments and is usually recommended as the first line of treatment for children under age 2.
-- Wash contaminated items. Wash bedding, stuffed animals, clothing and hats with hot, soapy water - at least 130 F and dry them at high heat for at least 20 minutes.
-- Seal unwashable items. Place in an airtight bag for two weeks.
-- Vacuum. Give the floor and upholstered furniture a good vacuuming.
-- Wash combs and brushes. Use hot, soapy water - at least 130 F - or soak combs and brushes in rubbing alcohol for an hour.
+Treat an active head-lice infestation with an approved over-the-counter or prescription product as directed; some treatments require a second application, others do not. Use a fine-toothed comb to remove lice and nits as recommended for that product. Check household members and close contacts, and treat people with active lice and bed-sharing contacts at the same time; do not treat everyone preventively. Wash and dry items used by the affected person in the two days before treatment, soak combs and brushes in hot water, and vacuum where the person sat or lay. Extensive housecleaning, vinegar rinses and fumigant sprays are unnecessary; sprays and fogs can be toxic.
 
 # Menopause
 
-Menopause is the permanent end of menstruation and fertility, defined as occurring 12 months after your last menstrual period. Some women reach menopause in their 30s or 40s, while others do so in their 50s or 60s. The average age for women in the United States is 51.
-
-Menopause is a natural biological process, not a medical illness. Even so, the physical and emotional symptoms of menopause may disrupt your sleep, sap your energy, and trigger feelings of sadness and loss.
-
-Hormonal changes cause the physical symptoms, but mistaken beliefs are partly to blame for many emotional ones. First, menopause doesn't mean the end is near - you've still got as much as half your life to go.
-
-Second, menopause will not snuff out your femininity and sexuality. In fact, you may be one of many women who find it liberating to enjoy intimacy without having to worry about pregnancy and periods.
-
-Most important, even though menopause is not an illness, you shouldn't hesitate to get treatment for severe symptoms.
-
-Signs and symptoms often appear long before you 'hit' menopause. They include:
-
-- Irregular periods
-- Decreased fertility
-- Vaginal dryness
-- Hot flashes
-- Sleep disturbances
-- Mood swings
-- Increased abdominal fat
-- Thinning hair
-- Loss of breast fullness
-
-## Stages of menopause
-
-Because the transition occurs over months and years, menopause is commonly divided into these stages:
-
-- Perimenopause. You begin to experience menopausal signs and symptoms, even though you still menstruate. Your hormone levels rise and fall unevenly, and you may have hot flashes and other symptoms. This may last four to eight years or longer. During this time, it's still possible to get pregnant, but not likely.
-- Postmenopause. Once 12 months have passed since your last period, you've reached menopause. In the postmenopausal years that follow, your ovaries produce less of the sex hormones and don't release eggs.
+Menopause is the point reached after 12 consecutive months without a menstrual period, when there is no other cause. The transition beforehand (perimenopause) can bring irregular periods, hot flashes, night sweats, sleep changes, mood symptoms and vaginal or urinary discomfort. Menopause often occurs in midlife, but timing varies; a person can still become pregnant during perimenopause.
 
 ## Medical help
 
-Vaginal bleeding after menopause is not normal and should be promptly evaluated by your doctor. The cause of bleeding may be entirely harmless, but postmenopausal bleeding has a number of serious causes, including cancer.
+Seek medical evaluation for any vaginal bleeding after menopause, even if it happens once or is light. Discuss bothersome symptoms, early menopause, or symptoms that interfere with sleep or daily life. Hormone therapy is an effective option for some people with hot flashes and other symptoms, but benefits and risks depend on age, timing, medical history and whether the uterus is present; decide with a clinician. If estrogen is used systemically and the uterus is present, a progestogen is generally needed to protect the uterine lining. Vaginal symptoms may have local treatment options.
 
-## Home remedies
+## Home care
 
-Fortunately, many signs and symptoms of menopause are temporary. The following steps may help reduce or prevent their effects.
+For hot flashes, try dressing in layers, keeping the room cool and noticing personal triggers. Regular physical activity, a balanced diet, adequate sleep and avoiding tobacco support general health, though they may not eliminate symptoms. For vaginal dryness, a vaginal moisturizer or lubricant may help; ask a clinician about persistent pain, urinary symptoms or prescription options. Aim for adequate calcium and vitamin D from food and supplements only as appropriate for your age and health. Herbal products such as black cohosh and concentrated soy or flax supplements have uncertain benefit and can interact with medicines; do not use them as a substitute for care.
 
-## Eat well
+# Menstrual Cramps
 
-Eat a balanced diet that includes a variety of fruits, vegetables and whole grains and that limits saturated fats, oils and sugars. Include 1,200 to 1,500 milligrams of calcium and 800 international units of vitamin D a day.
-
-## Optimize your sleep
-
-If you have trouble sleeping, avoid caffeinated beverages and don't exercise right before bedtime.
-
-## Exercise regularly
-
-Get at least 30 minutes of moderately intense physical activity on most days to help protect against many conditions associated with aging. More-vigorous exercise for longer periods may provide further benefit and is particularly important if you're trying to lose weight and reduce stress.
-
-## Decrease vaginal discomfort
-
-For vaginal dryness or discomfort with intercourse, use over-thecounter water-based vaginal lubri-cants (Astroglide, K-Y Jelly), moisturizers (Replens, Vagisil) or vaginal estrogen. Staying sexually active also helps.
-
-## Cool hot flashes
-
-To cope with hot flashes, get regular exercise, dress in layers and try to pinpoint what triggers your hot flashes. Triggers may include hot beverages, spicy foods, alcohol, hot weather and even a warm room. Other remedies you might try include:
-
-- Black cohosh. Studies show mixed results for black cohosh reducing menopausal symptoms, such as hot flashes. When taken short term, it appears to have a low risk of side effects. Don't take it for more than six months.
-- Isoflavones. Soy is a common source of isoflavones, compounds with weak estrogen-like effects. These compounds may help with hot flashes. Study results regarding their safety and effectiveness are mixed. If you've had breast cancer, talk to your doctor before taking soy supplements.
-- Flaxseed. Flaxseed is a source of phytoestrogens as well as omega-3 fatty acids. Some research suggests daily consumption of flaxseed improves mild menopause symptoms, such as hot flashes. Flaxseed is a healthy alternative to other fats and it's safe. However, it shouldn't be taken in large amounts by people who take warfarin (Coumadin).
-
-## Practice relaxation techniques
-
-Techniques such as deep breathing, guided imagery, yoga and meditation don't directly target the hormonal fluctuations of menopause, but they may help you cope with mood swings, stress and sleep disturbances.
-
-# Menstrual cramps
-
-If you're a woman, chances are you have dealt with menstrual cramps even if you've never heard of the medical term for them: dysmenorrhea . Dull, throbbing or cramping pains develop in your lower abdomen and may extend to the lower back and thighs. Some women also have nausea, vomiting, diarrhea, sweating or dizziness.
-
-Many women experience painful cramps just before or during their menstrual period. The discomfort may be merely annoying. But for some women, the pain they live with for a few days every month is severe enough to affect their mood and disrupt activities.
-
-Many experts believe that cramping is a result of severe contractions of the uterus, which constrict blood vessels feeding the uterus. Menstrual cramps may also be caused by gynecologic conditions such as endometriosis and uterine fibroids.
-
-Menstrual cramps tend to lessen with age and often disappear following childbirth.
+Menstrual cramps (dysmenorrhea) are cramping pain in the lower abdomen just before or during a period; pain can spread to the back or thighs. Nausea, diarrhea or headache may also occur. Severe or worsening pain can be related to endometriosis, fibroids, infection or another condition.
 
 ## Medical help
 
-Talk to your doctor if the cramping pain is severe or associated with a fever, or if the pain lasts several days a month and disrupts your life. Also see your doctor if you have nausea and vomiting or unusual vaginal discharge or odor.
+Arrange an evaluation if cramps are severe, progressively worsening, disrupt usual activities, begin after years of relatively painless periods, or occur with pain during sex, urination or bowel movements. Seek urgent care for sudden severe pelvic pain, fever, unusual discharge, fainting, very heavy bleeding, or pain when pregnancy is possible.
 
 ## Home remedies
 
-To relieve or prevent menstrual cramps, try the following:
+A warm bath or a heating pad or hot-water bottle wrapped in cloth may ease cramps. Gentle activity, stretching or massage may also help. Nonsteroidal anti-inflammatory medicines such as ibuprofen or naproxen can reduce cramps for many people when taken according to the label, often at the start of symptoms. They are not safe for everyone, including some people with ulcers, kidney disease, bleeding problems, certain heart conditions, allergies or pregnancy; ask a clinician or pharmacist if unsure. Do not combine NSAIDs or exceed the label dose. Do not give aspirin to children or teenagers unless a clinician directs it. Evidence for vitamin or herbal supplements is limited; check safety before using them.
 
-- Pain relievers. Nonsteroidal anti-inflammatory drugs, such as aspirin, ibuprofen (Advil, Motrin IB, others), naproxen (Aleve) and acetaminophen (Tylenol, others), taken as directed from the start of cramps until the cramps go away will relieve pain in most women. Girls under age 18 should not use aspirin.
-- Heat. Try soaking in a warm tub or applying a heating pad on your lower abdomen.
-- Exercise. Many women find that exercise helps lessen the symptoms of menstrual cramps.
-- Dietary supplements. Some studies have indicated that vitamin E, thiamin, omega-3 and magnesium supplements may help reduce the symptoms of menstrual cramps.
+# Morning Sickness
 
-# Morning sickness
-
-Morning sickness refers to nausea that occurs during pregnancy. The name is a misnomer, however, because morning sickness can strike at any time of the day (or even at night).
-
-Morning sickness affects an estimated 50 to 90 percent of pregnant women. It's most common during the first trimester, but for some women morning sickness lingers throughout the pregnancy.
-
-The condition is distressful and uncomfortable but is generally harmless. Medical treatment isn't usually necessary, although various home remedies often help relieve the nausea.
+Nausea and vomiting in pregnancy, often called morning sickness, can happen at any time of day. Symptoms are common in early pregnancy, but their severity and duration vary. Persistent or severe vomiting can cause dehydration and may need treatment.
 
 ## Medical help
 
-Contact your doctor if, during periods of morning sickness:
-
-- Nausea or vomiting is severe
-- You pass only a small amount of urine or it's dark in color
-- You can't keep down liquids
-- You feel dizzy or faint when you stand up
-- Your heart races
-- You vomit blood
+Contact your pregnancy care provider if you cannot keep fluids down, urinate very little or have dark urine, feel faint or dizzy when standing, have a racing heartbeat, lose weight, or vomit blood. Seek urgent care if you have severe abdominal pain, fever, confusion or signs of significant dehydration. Ask your provider before taking medicines or supplements; vitamin B6 and doxylamine are commonly used treatments, but the right dose and product matter and doxylamine can cause drowsiness.
 
 ## Home remedies
 
-To help relieve morning sickness:
+Try small, frequent meals and snacks, bland foods that appeal to you, and sipping fluids often; cold drinks or ice chips may be easier to tolerate. Avoid smells or foods that trigger nausea when possible. Rest and get fresh air if helpful. Ginger in food or drinks may help some people, but evidence and supplement quality vary; discuss concentrated supplements with your pregnancy care provider. If prenatal vitamins worsen nausea, ask before changing the timing, formulation or iron content.
 
-- Choose foods carefully. Opt for foods that are high in carbohydrates, low in fat and easy to digest. Salty foods are sometimes helpful, as are foods that contain ginger - such as ginger lollipops. Avoid greasy, spicy and fatty foods.
-- Snack often. Before getting out of bed in the morning, eat a few soda crackers or a piece of dry toast. Nibble throughout the day, rather than eating three large meals. An empty stomach may aggravate nausea.
-- Drink plenty of fluids. Sip water or ginger ale. It may also help to suck on hard candy, ice chips or ice pops.
-- Pay attention to situations that trigger nausea. Avoid foods or smells or environments that seem to make your nausea worse.
-- Get plenty of fresh air. Weather permitting, open the windows in your home or workplace. Take a daily walk outdoors.
-- Take care with prenatal vitamins. If you feel queasy after taking prenatal vitamins, take the vitamins at night or with a snack. It may also help to chew gum or suck on hard candy after taking your vitamin. If these steps don't help, ask your doctor about switching to a type of prenatal vitamin that doesn't contain iron.
-- Try ginger. A few studies suggest that ginger may help ease nausea from pregnancy. Ginger supplements are
+# Motion Sickness
 
-generally considered safe when taken in small amounts for a short time. However, it takes a few days for the ginger to work. Before taking the supplement, it may be best to talk with your doctor.
-
-# Motion sickness
-
-Any type of transportation can cause motion sickness - boat, plane, train or automobile. Symptoms may strike suddenly, building from a feeling of unease to a cold sweat, dizziness and then vomiting.
-
-Typically, you start feeling better as soon as the motion stops. The more you travel, the more easily you'll adjust to the motion.
-
-You may be able to escape motion sickness by planning ahead. When you travel, reserve seats where motion is felt least:
-
-- By ship. Request a cabin in the front or middle of the ship, or on the upper deck.
-- By plane. Ask for a seat over the front edge of a wing. Once aboard, direct the air vent flow to your face.
-- By train. Take a seat near the front and next to a window. Face forward.
-- By automobile. Drive or sit in the front passenger's seat.
+Motion sickness can occur when movement sensed by the inner ear does not match what the eyes see. Symptoms may include nausea, dizziness, sweating and vomiting during car, boat, train or air travel. They often improve when motion stops.
 
 ## Medical help
 
-If you're prone to severe motion sickness, talk with your doctor about prescription medications such as scopolamine (Transderm Scoˉp) before traveling. The drug offers 72-hour protection from motion sickness, although it can cause dry mouth and other side effects.
+Ask a healthcare professional or pharmacist before using motion-sickness medicines for a child, during pregnancy, or if you have glaucoma, urinary retention, prostate problems, take sedating medicines, or have other health conditions. Medicines such as dimenhydrinate, meclizine and scopolamine can cause drowsiness, dry mouth, blurred vision or confusion; avoid driving, alcohol and hazardous activities if affected. Scopolamine is not suitable for everyone and should be used only as directed. Seek care if dizziness or vomiting continues after travel or occurs without motion.
 
 ## Home remedies
 
-If you're susceptible to motion sickness:
-
-- Focus on the horizon or on a distant, stationary object. Don't read.
-- Keep your head still, while resting against a seat back.
-- Don't smoke or sit near smokers.
-- Breathe plenty of fresh air.
-- Avoid spicy or greasy foods and alcohol. Don't overeat.
-- Take an over-the-counter motion sickness drug such as meclizine (Bonine) or dimenhydrinate (Dramamine, Dramamine Less Drowsy Formula) before your outing.
-- Consider scopolamine (Transderm Scōp), available in a prescription adhesive patch. Several hours before you plan to travel, apply the patch behind your ear for 72-hour protection. Talk to your doctor before using the medication if you have health problems such as asthma, glaucoma or urine retention.
-- Eat dry crackers or drink a carbonated beverage to help settle your stomach if you become ill.
+Choose a seat with less motion when possible: near the wings on a plane, near the center of a boat, or in the front passenger seat of a car. Face forward, look at the horizon or a stable distant object, keep your head supported and avoid reading or looking at screens. Fresh air and small, light meals may help; avoid excess alcohol and heavy, greasy meals. If you use a medicine, it generally works best before travel begins; follow the product label and ask a professional about timing and age-specific use.
 
 # Muscle strain
 
