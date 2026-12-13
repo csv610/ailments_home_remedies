@@ -638,20 +638,18 @@ Some people - especially women - are more prone to bruising than are others. As 
 
 ## Medical help
 
-These signs and symptoms may indicate a more serious problem. See your doctor if:
+Contact a health care professional if you have frequent, unusually large or painful bruises, especially if they appear without a clear injury or are becoming more common. Also seek advice if you bruise easily and have other unusual bleeding, such as nosebleeds, bleeding gums, or blood in your urine or stool, or if new bruising starts after a medicine change. Do not stop a prescribed medicine on your own; ask your health care professional whether it could be contributing.
 
-- You have unusually large or painful bruises - particularly if your bruises seem to develop for no known reasons
-- You bruise easily and you're experiencing abnormal bleeding elsewhere, such as from your nose or gums, or you notice blood in your eyes, stool or urine
-- You have no history of bruising but suddenly experience bruises
+Get urgent medical care for rapidly increasing or very painful swelling, or a feeling of intense pressure in the bruised area. If you have a head injury and take a blood-thinning medicine, seek urgent medical advice, even if the bruise seems minor.
 
 ## Home remedies
 
 You can enhance healing with these techniques:
 
 - Elevate the injured area, if possible. This may help reduce the amount of blood that pools in the area.
-- Apply cold. Apply ice, cold pack or cold compress for 20 minutes at a time, several times daily for a day or two after the injury.
+- Apply a cold pack or ice wrapped in a thin towel for up to 20 minutes at a time, several times daily for the first day or two. Do not put ice directly on your skin.
 - Rest the bruised area, if possible.
-- Try pain relievers. Consider acetaminophen (Tylenol, others) for pain relief, or ibuprofen (Advil, Motrin IB, others) to also reduce swelling.
+- For pain, consider acetaminophen (paracetamol). Ibuprofen and other anti-inflammatory medicines can increase bleeding or bruising risk in some people. Ask a health care professional or pharmacist before using them if you take a blood thinner, have a bleeding problem, or bruise easily. Follow the medicine label.
 
 # Burns
 
