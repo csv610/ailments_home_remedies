@@ -1154,11 +1154,11 @@ Everyday cuts and wounds often don't require a trip to the emergency room. Yet p
 
 ## When was your last tetanus shot?
 
-A cut, laceration, bite or other wound that penetrates the skin, even if minor, can lead to a tetanus infection. Tetanus is a serious bacterial disease caused by a toxin that leads to muscle stiffness, especially of the jaw muscles. Tetanus is sometimes called lockjaw.
+A break in the skin can allow the bacteria that cause tetanus to enter the body. Puncture wounds and wounds contaminated with dirt, soil or saliva, including bites, are at higher risk. Tetanus is a serious bacterial disease caused by a toxin that can lead to muscle stiffness, especially in the jaw. It is sometimes called lockjaw.
 
-Immunization is vital. The tetanus vaccine usually is given to children as part of the diphtheria, tetanus and acellular pertussis (DTaP) vaccine. Adults generally need a tetanus booster every 10 years.
+Tetanus vaccination is the best protection. Children receive a series of doses, usually as part of the diphtheria, tetanus and acellular pertussis (DTaP) vaccine. Adults generally need a booster every 10 years.
 
-If a wound is deep and dirty, your doctor may recommend an additional booster even if your last one was within 10 years. Boosters should be given within two days of the injury.
+After an injury, whether you need a vaccine dose or tetanus immune globulin depends on the wound and your vaccination history. With a complete vaccine series, a booster is generally recommended if 10 or more years have passed for a clean, minor wound, or 5 or more years for a dirty or major wound. If your vaccination history is unknown or incomplete, contact a health care provider promptly; additional preventive treatment may be needed.
 
 • • • • •
 
@@ -1166,21 +1166,21 @@ If a wound is deep and dirty, your doctor may recommend an additional booster ev
 
 A puncture wound doesn't usually result in excessive bleeding. Often, in fact, little blood flows, and the wound seems to close quickly. This doesn't mean that treatment is unnecessary. You may require medical attention.
 
-A puncture wound - such as from stepping on a nail, tack, wood splinter or glass - may be dangerous because of the risk of infection. The object that caused the puncture may carry spores of tetanus or other bacteria, especially if the object has been exposed to dirt. For shallow wounds, follow the selfcare steps and advice on seeking medical help. A puncture wound may need to be cleaned by a doctor.
+A puncture wound - such as from stepping on a nail, tack, wood splinter or glass - can be deeper than it appears and may carry dirt or bacteria into the skin. Seek medical advice for a deep puncture, a wound that contains an embedded object, or one that remains dirty after rinsing. Do not try to remove an object stuck in the wound.
 
 ## What about scarring?
 
-No matter how you treat cuts, all wounds that penetrate deeper than the first, or outermost, layer of skin will form a scar when healed. Even small, superficial wounds can change skin tone or form a scar if infection or reinjury occurs. Following the guidelines here may help minimize these complications.
+Wounds that damage deeper layers of skin may leave a scar, but its appearance varies with the wound and the way it heals. Even minor wounds can leave temporary or lasting changes in skin color. Keeping a wound clean and protected can help reduce complications.
 
-When a healing wound is exposed to sunlight, it can darken permanently. This darkening can be prevented by covering the area with clothing or sunblock with a sun protection factor (SPF) over 30 whenever you're outside during the first six months after the injury occurred.
+After the wound has closed, protect the area from sunlight with clothing or a broad-spectrum sunscreen with an SPF of 30 or higher. Sun protection may help reduce darkening of the healing scar. Do not apply sunscreen to an open wound.
 
-A scar usually thickens about two months into the healing process. Within six months to a year, the scar tissue thins out.
+Scars continue to remodel over time, and their appearance can change for months. Some scars remain raised or become larger than the original wound.
 
-Scar tissue that continues to enlarge or thicken is called a keloid. Surgical incisions, vaccinations, burns or even a scratch can cause keloids. The tendency to develop keloids is often inherited, and the darker the skin, the greater the likelihood of this happening.
+A keloid is a raised scar that grows beyond the edges of the original wound. A raised scar that stays within those edges is called a hypertrophic scar. Keloids can follow surgery, burns, vaccinations or minor injuries. They are more common in people with darker skin tones or a personal or family history of keloids.
 
 ## Medical help
 
-If bleeding persists - if blood spurts or continues to flow after several minutes of direct pressure - emergency care is necessary. Are stitches needed? A deep, gaping or jaggededged wound with exposed fat or muscle will require stitches to hold it together. Was this an animal or human bite? Seek medical care.
+Seek emergency care if blood spurts from the wound or bleeding does not stop with firm, steady direct pressure. Get prompt medical care for a deep, large, gaping or jagged wound; a bad cut on the face, palm or over a joint; an embedded object; numbness or trouble moving the area; or an animal or human bite. A health care professional can assess whether the wound needs closure and check for damage to deeper tissues. Seek care if the wound becomes increasingly red, warm, swollen or painful, drains pus, or you develop a fever.
 
 ## Home remedies
 
@@ -1188,7 +1188,7 @@ If you plan to treat a wound, it's important to wash your hands with soap and wa
 
 ## Stop the bleeding
 
-Minor cuts and scrapes usually stop bleeding on their own. If not, apply gentle pressure with a clean cloth or bandage.
+Minor cuts and scrapes usually stop bleeding on their own. If bleeding continues, press firmly and steadily on the wound with a clean cloth or bandage. If blood soaks through, place another cloth on top without removing the first one. Get emergency help for spurting or uncontrolled bleeding.
 
 ## Keep the wound clean
 
@@ -1196,19 +1196,19 @@ Rinse the wound with clear water. Clean the area around the wound with soap and 
 
 If dirt or debris remains in the wound after washing, use tweezers cleaned with alcohol to remove the particles. If debris still remains embedded in the wound, don't attempt to remove it by yourself - contact your doctor.
 
-Thorough wound cleaning reduces the risk of infection and tetanus. There's no need to use hydrogen peroxide, iodine or an iodine-containing cleanser, which can be irritating to injured tissue.
+Thorough wound cleaning helps reduce infection. It does not replace recommended tetanus vaccination or other preventive care. There's no need to use hydrogen peroxide, iodine or an iodine-containing cleanser, which can irritate injured tissue.
 
 ## Consider the source
 
-Puncture wounds or other deep cuts, animal bites, or particularly dirty wounds put you at higher risk of infections, including tetanus. If the wound is serious, you may require antibiotics or an additional tetanus booster (see this discussion).
+Puncture wounds, deep cuts, bites and wounds contaminated with dirt or saliva need careful assessment. A health care provider can clean a serious wound, assess infection risk, and review whether tetanus vaccination or immune globulin is needed. Antibiotics are not used to prevent tetanus.
 
 ## Prevent infection
 
-After cleaning the wound, if desired, you can apply a thin layer of petroleum jelly or an antibiotic ointment, such as Neosporin or Polysporin. These products don't make the wound heal faster, but they can discourage infection and allow the wound to close more efficiently. Certain ingredients in some ointments may cause a mild rash in some people. If a rash appears, stop using the ointment.
+After cleaning the wound, apply a thin layer of petroleum jelly to keep the surface moist. For most simple cuts, topical antibiotic ointment is not needed and may cause a rash. If a health care provider recommends an antibiotic ointment, use it as directed and stop if a rash develops.
 
 ## Cover the wound
 
-Exposure to air will speed healing, but bandages can help keep the wound clean, keep harmful bacteria out and protect the wound from additional irritation. Blisters that are opened and draining are vulnerable to infection and should be covered until a scab forms.
+Cover the wound with a clean bandage or dressing to protect it and keep it moist. Cover an opened or draining blister as well. Keep the wound covered until it has healed.
 
 ## Change the dressing
 
