@@ -390,51 +390,42 @@ The following steps may help improve or prevent bad breath:
 
 # Bedbugs
 
-Bedbugs have feasted on sleeping humans for thousands of years. After World War II, they were eradicated from most developed nations with the use of DDT. This pesticide has since been banned because it's so toxic to the environment.
+Bedbugs have lived alongside people for thousands of years. They became less common in many places during the mid-20th century, in part after widespread insecticide use, but were not eradicated. Their return has been linked to factors including travel and pesticide resistance. In the United States, most uses of DDT were canceled in 1972 because of environmental effects and potential human health risks.
 
-Spurred perhaps by an increase in international travel, bedbugs are becoming a problem once again. The risk of encountering bedbugs increases if you spend time in locations with a high turnover of nighttime guests such as hotels, hospitals or homeless shelters.
+Bedbugs can be found in many settings, regardless of cleanliness. They can spread when they hitchhike in luggage, clothing, bedding or furniture, so travel and shared sleeping spaces can increase the chance of carrying them to a new place.
 
-Bedbugs are small, reddish brown, oval and flat. During the day, they hide in the cracks and crevices of beds, box springs, headboards and bed frames.
+Bedbugs are small, reddish brown, oval and flat. During the day, they hide in the cracks and crevices of beds, box springs, headboards and bed frames. They are not known to spread disease to people, although bites can itch and scratching can lead to a skin infection.
 
 ## What to look for
 
-It can be difficult to distinguish bedbug bites from other kinds of insect bites. In general, bedbug bites are:
+Bedbug bites can look like bites from other insects, and their appearance varies. Some people have no visible reaction. Others develop small, itchy, red bumps, sometimes in a line or cluster, usually on exposed skin. Bites alone cannot confirm that bedbugs are present; look for the insects or other signs of an infestation.
 
-- Red, often with a darker red spot in the middle
-- Itchy
-- Arranged in a rough line or in a cluster
-- Located on the face, neck, arms and hands
-
-Some people have no reaction at all to bedbug bites, while others experience an allergic reaction that may include severe itching, blisters or hives.
+Reactions range from mild itching to, rarely, a severe allergic reaction.
 
 ## Medical help
 
-If you experience allergic reactions or severe skin reactions to your bedbug bites, see your doctor.
+Most bites do not need medical treatment. Seek care for a severe allergic reaction or signs of skin infection, such as increasing pain, warmth, spreading redness or pus. Call emergency services for trouble breathing or swelling of the face or throat.
 
 ## Home remedies
 
-The redness and itching associated with bedbug bites usually goes away within a week or two. You might speed recovery by using:
-
-- Skin cream containing hydrocortisone
-- Oral antihistamine, such as diphenhydramine (Benadryl)
+Wash the area gently, avoid scratching to reduce the chance of infection, and use a cool compress for itching. If needed, an over-the-counter hydrocortisone cream or antihistamine may help; follow the product label or ask a pharmacist, since antihistamines such as diphenhydramine can cause drowsiness. Itching and redness usually settle on their own.
 
 ## Treating your home
 
-Once your symptoms are treated, you must tackle the underlying infestation. This can be difficult because bedbugs hide well and can live for months without eating. Nonchemical treatments include:
+If you suspect an infestation, look for insects, shed skins or dark spots around mattress seams, bed frames and nearby furniture. Bites alone do not confirm bedbugs. Bedbugs hide well and can survive for months without feeding. A pest-control professional experienced with bedbugs can help confirm and manage an infestation using an integrated pest-management plan. Control often takes repeated steps and monitoring. Useful steps include:
 
-- Vacuuming. A thorough vacuuming of cracks and crevices can physically remove bedbugs from an area. But vacuum cleaners can't reach all hiding places.
-- Hot water. Washing clothes and other items in water that's at least 120 F can kill bedbugs.
-- Clothes dryer. Placing sheets, pillowcases and other bedding in a clothes dryer set at medium to high heat for 20 minutes will kill bedbugs and their eggs.
-- Enclosed vehicle. If it's summer, bag up infested items and leave them in a car parked in the sun with the windows rolled up for a day. The target temperature is at least 120 F.
-- Freezing. Bedbugs are vulnerable to temperatures below 32 F, but you'd need to leave the bedding and other items outdoors or in the freezer for several days.
+- Vacuuming. Vacuum seams, cracks and crevices to remove some insects. Seal and discard the vacuum contents outdoors immediately. Vacuuming alone will not eliminate an infestation.
+- Laundry. Put washable clothing and bedding in a dryer on high heat for 30 minutes, if the fabric allows. Washing alone may not kill bedbugs. Carry items to the laundry in sealed bags and put treated items into clean bags or containers.
+- Freezing. Freezing may kill bedbugs only if items are kept below 0 F (about -19 C) for at least four days. Many home freezers may not stay cold enough, so do not rely on freezing unless you can verify the temperature.
+- Professional treatment. Do not rely on a hot car, space heater or household heat treatment; these may not heat hidden insects and eggs enough. Follow a professional's instructions. Use pesticides only if labeled for bedbugs and exactly as directed; do not use foggers as a substitute for a control plan.
 
 ## Prevention
 
 To prevent infestations and bites:
 
 - Inspect secondhand items. Check used mattresses or upholstered furniture carefully before bringing it into your home.
-- Use hotel precautions. Check mattress seams for bedbug excrement, and don't place your luggage on the floor.
-- Cover up. Because bedbugs don't tend to burrow under clothing, you may be able to avoid bites by wearing long pajamas.
+- Use travel precautions. Inspect mattress seams, the headboard and the luggage rack for signs of bedbugs. Keep luggage off beds and floors, preferably on an inspected rack or hard surface, and inspect it before bringing it home.
+- Reduce hiding places. Reduce clutter and consider protective encasements for mattresses and box springs. These steps can help with detection and control but do not prevent every infestation.
 
 # Bed-wetting
 
