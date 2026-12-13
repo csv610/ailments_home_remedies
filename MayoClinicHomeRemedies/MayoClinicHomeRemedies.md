@@ -965,36 +965,42 @@ Some oral zinc lozenges may shorten a cold if started soon after symptoms begin,
 
 # Constipation
 
-You have constipation when you have infrequent bowel movements (generally, fewer than three stools a week), you pass hard stools, or you have to strain during bowel movements. You may feel a bloated sensation and crampy discomfort. This common problem is often improperly treated.
+Constipation can include fewer than three bowel movements a week, hard, dry stools, difficulty or pain when passing stool, or a feeling that not all stool has passed. Bowel habits vary, so frequency alone does not tell the whole story. Constipation may be related to too little fiber or fluid, changes in routine, low activity, pregnancy, some health conditions or medicines.
 
-Constipation is a symptom, not a disease. It's the perception of difficult passage of stool. Contributing factors to constipation include: not drinking enough fluids, a diet low in fiber, irregular bowel habits, older age, lack of activity, pregnancy and illness. Some types of medication also may cause constipation.
-
-Constipation can be extremely bothersome but is usually not serious. If it persists, however, constipation can lead to complications such as hemorrhoids and cracks in the anus (fissures).
+Straining and passing hard stools can contribute to hemorrhoids or painful cracks in the skin around the anus, called anal fissures. Talk with a healthcare professional if constipation is persistent or does not improve with self-care.
 
 ## Constipation in kids
 
-Young children sometimes experience constipation because they neglect to take the time to use the bathroom. Toddlers may become constipated out of anxiety during toilet training. Stress also plays a role in bowel changes. However, as few as one bowel movement a week may be normal for your child.
+Children's bowel habits vary with age and from child to child. Signs of constipation can include fewer than two bowel movements a week, hard or dry stools, pain or difficulty passing stool, or withholding stool. A baby's pattern also changes with age and feeding. Some breastfed infants may go several days between stools; stool softness, comfort and growth matter too. One bowel movement a week should not be treated as a normal pattern for every child.
+
+Painful bowel movements can lead a child to hold in stool, which can make the next bowel movement harder. Toilet-training stress or changes in routine may contribute. This is not usually deliberate misbehavior.
 
 ## Medical help
 
-Contact your doctor if your constipation is severe or lasts longer than three weeks. In rare cases, constipation may signal moreserious medical conditions such as cancer and hormonal disturbances. Chronic use of certain laxatives add risk if you have heart or kidney failure.
+Contact a healthcare professional if constipation does not improve with self-care, keeps returning, or involves a new change in bowel habits. Seek prompt medical care for rectal bleeding or blood in the stool, constant abdominal pain, inability to pass gas, vomiting, fever or unexplained weight loss.
+
+For a child, contact their healthcare professional if home measures are not helping or constipation lasts more than two weeks. Seek prompt advice if a child has blood in the stool, a swollen abdomen, fever, poor feeding, poor growth or weight loss.
+
+If you have kidney disease, heart failure or a fluid restriction, ask a healthcare professional or pharmacist before using a laxative. Some products, including magnesium- or phosphate-containing laxatives, may not be safe for people with kidney disease. Do not give a child a laxative unless their healthcare professional recommends it.
 
 ## Home remedies
 
-To lessen your chance of constipation:
+These steps may help prevent or ease constipation:
 
-- Eat on a regular schedule (including breakfast). In addition, eat plenty of high-fiber foods, including fresh fruits, vegetables, whole-grain cereals and breads, flaxseed, and prunes.
-- Stay hydrated. Drink plenty of water or other liquids to soften stool.
-- Increase physical activity. Exercise stimulates bowel activity.
-- Don't ignore the urge to have a bowel movement. Waiting to go can make stool more difficult to pass.
-- Know your laxatives. The effectiveness of each type of laxative will vary from person to person. In general, bulkforming laxatives, or fiber supplements, such as Citrucel and Metamucil, are the gentlest on your body and the safest to use long term. Stimulant laxatives such as Ex-lax and Senokot are the harshest and not for long-term use. However, use of any laxative, unless prescribed, can be habit-forming.
-- Don't rely on laxatives. Overuse of certain laxatives can be harmful and make constipation worse. Overuse can cause your body to flush out vitamins and other nutrients before they're properly absorbed, and interfere with other medications you're taking. Excessive use can also cause a
+- Increase fiber gradually. Adults generally need about 22 to 34 grams of fiber a day. Choose fruits, vegetables, beans, whole grains and other fiber-rich foods. Adding fiber slowly may help limit gas and bloating.
+- Drink enough fluids. Fluids help fiber work and can soften stool, especially if you are dehydrated or increasing fiber. Follow advice from your healthcare professional if you have a fluid restriction.
+- Be active regularly. Physical activity may help bowel movements.
+- Make time for a bowel movement. Try sitting on the toilet at a regular time, such as after breakfast. Go when you feel the urge, and use a footstool to support a comfortable position if helpful.
 
-condition in which your bowels don't function properly and rely on laxatives for stimulation (lazy bowel syndrome).
+## Using laxatives
+
+If diet, fluids and activity are not enough, a healthcare professional or pharmacist can help you choose an over-the-counter laxative. Fiber supplements and osmotic laxatives, such as polyethylene glycol, are among the options; the right choice depends on your symptoms and health. Stimulant laxatives may be used for short-term or rescue treatment. Follow the product directions, and ask for advice if you need laxatives often or for a long time.
+
+Laxatives are not all habit-forming, and needing one does not by itself mean your bowel has been damaged. Misuse or overuse can cause problems such as diarrhea, dehydration or electrolyte imbalances. Some laxatives can interact with medicines.
 
 ## Remedies for kids
 
-Have your child drink plenty of fluids to soften stools. Warm baths also may help relax your child and encourage bowel movements. A diet rich in high-fiber foods, such as beans, whole grains, fruits and vegetables, will help your child's body form soft, bulky stools. Limit foods that have little or no fiber, such as cheese, meat and processed foods.
+Offer your child age-appropriate high-fiber foods and enough fluids. Encourage a relaxed toilet sit after meals, with the child's feet supported, and use praise rather than pressure. Do not give laxatives, enemas or other constipation medicines to a child unless their healthcare professional recommends them. Ask the child's healthcare professional for advice if symptoms persist.
 
 # Corns and calluses
 
