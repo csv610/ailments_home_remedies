@@ -875,32 +875,29 @@ Cold sores generally clear up without treatment. These steps may provide relief:
 
 # Colic
 
-Generations of families have had to deal with colic. This frustrating and largely unexplainable condition affects babies who otherwise seem healthy. Colic usually peaks at six weeks of age and disappears sometime in the baby's third to fifth month.
+Colic is a pattern of frequent, prolonged crying in an otherwise healthy young baby when no clear cause is found. Crying often peaks at about six weeks of age and usually improves by three or four months. Colic is not caused by anything a parent did.
 
-Although the term colic is used widely for any fussy baby, true colic is determined by the following factors:
+Colic may involve repeated crying spells, often in the late afternoon or evening, that are hard to soothe. A baby may clench their fists, draw their knees toward their tummy or arch their back while crying. These signs alone do not confirm colic; illness, hunger, feeding difficulties and other conditions can also make a baby cry.
 
-- Predictable crying episodes. A colicky baby cries about the same time each day, usually in the late afternoon or evening. Colic episodes may last from a few minutes to three or more hours on any given day.
-- Posture changes. Many colicky babies pull their legs to their chests, clench their fists or thrash around during episodes as if they are in pain.
-- Intense or inconsolable crying. Colicky crying is intense and often high-pitched. The babies can be extremely difficult - if not impossible - to comfort.
-
-It's still unclear why some babies have colic and other babies don't. There is no evidence to suggest that allergies, gas, hormones, mother's mood or particular handling of the baby causes colic. Know that baby's colic isn't anyone's fault. It's also important to take good care of yourself when you have a colicky baby, so you are able to manage your own stress level as well as possible.
+The cause of colic is not fully understood. Food allergy is not a usual cause of colic, but symptoms of an allergy or another health problem can look similar. If your baby has other symptoms, such as blood in the stool, repeated vomiting, eczema or poor weight gain, ask a healthcare professional for advice.
 
 ## Medical help
 
-There are no medications to relieve colic. In general, consult with your doctor before giving your baby any medication. If you're worried that your baby is sick or if you or others caring for the baby are becoming frustrated or angry because of the crying, call your doctor or bring the baby to the doctor's office or emergency room.
+Contact your baby's healthcare professional if you are worried, the crying is new or sounds different, your baby is not feeding or growing well, or the crying continues beyond four months. Seek urgent medical care if your baby has a weak, high-pitched or unusual cry, is hard to wake, has trouble breathing, seems very unwell, has repeated vomiting or signs of dehydration, or has a temperature of 100.4 F (38 C) or higher and is younger than three months.
+
+There is no medicine that reliably relieves colic. Do not give your baby medicine, gas drops, gripe water, herbal products or supplements for colic unless your baby's healthcare professional recommends them. If you feel overwhelmed, ask another trusted adult for help. Put your baby on their back in an empty crib or bassinet with a firm, flat mattress, and step away for a few minutes if you need to calm down. Never shake a baby.
 
 ## Home remedies
 
-If your doctor determines that your baby has colic, these measures may help you and your child find some relief:
+If your baby is otherwise well, check whether they are hungry, tired, uncomfortable or need a diaper change. These soothing steps may help; not every approach works for every baby:
 
-- Feed your baby. If you think your baby may be hungry, try feeding. Sometimes more frequent - but smaller feedings are helpful. Try to hold your baby as upright as possible, and burp your baby often. If you're breastfeeding, it may help to empty one breast completely before switching sides. This will give your baby more hindmilk, which is richer and potentially more satisfying than foremilk, which is present at the beginning of a feeding.
-- Offer a pacifier. For many babies, sucking is a soothing activity. Even if you're breast-feeding, it's OK to offer a pacifier.
-- Hold your baby. Cuddling helps some babies. Others quiet when they're held closely and swaddled in a lightweight blanket. Don't worry about spoiling your baby by holding him or her too much.
-- Keep your baby in motion. Gently rock your baby in your arms or in an infant swing. Lay your baby tummy down on your knees and then sway your knees slowly. Take a walk with your baby, or buckle your baby in the car seat for a drive.
-- Turn up the background noise. Some babies cry less when they hear steady background noise. When holding or rocking your baby, try making a continuous 'shssss'
-- sound. Turn on a kitchen or bathroom exhaust fan, or play soothing music or nature sounds, such as ocean waves or gentle rain. Sometimes the tick of a clock or metronome does the trick.
-- Use gentle heat or touch. Give your baby a warm bath. Softly massage your baby, especially around the tummy.
-- Consider dietary changes. If you breast-feed, see if eliminating certain foods from your own diet - such as dairy products, citrus fruits, spicy foods or drinks containing caffeine - has an effect on your baby's crying.
+- Feed responsively. Follow your baby's hunger and fullness cues. Holding your baby upright during feeding and burping them afterward may help. Continue usual breastfeeding or formula feeding. Do not change formula or remove foods from your diet while breastfeeding unless a healthcare professional advises it.
+- Offer a pacifier. Sucking may soothe some babies.
+- Hold and gently rock your baby. Comforting a young baby does not spoil them. You may also walk with your baby in your arms or stroller. If your baby falls asleep in a stroller, car seat or swing, move them to a firm, flat sleep surface and place them on their back as soon as possible.
+- Try safe swaddling if it soothes your baby. Wrap them snugly in a light blanket without covering their head. Always place a swaddled baby on their back in an empty crib with a firm, flat mattress for sleep. Stop swaddling as soon as they show signs of trying to roll. Do not use a weighted swaddle.
+- Try a quiet, steady sound, such as soft music or low-volume white noise. Keep sound devices away from the crib and avoid loud noise.
+- Give your baby a warm bath or gently massage their tummy while they are awake. Never leave your baby alone in the bath.
+- If your baby is awake, you can hold them tummy-down across your knees with their head supported. Always supervise them and place them on their back for sleep.
 
 # Common cold
 
