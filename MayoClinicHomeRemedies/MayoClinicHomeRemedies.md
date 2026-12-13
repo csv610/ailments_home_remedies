@@ -1006,7 +1006,7 @@ Offer your child age-appropriate high-fiber foods and enough fluids. Encourage a
 
 Corns and calluses are thick, hardened layers of skin that develop as your skin tries to protect itself against friction and pressure. They typically appear on your hands and feet.
 
-Corns are small and often cone shaped with a hard center surrounded by inflamed skin. They tend to develop on parts of your feet that don't bear weight, such as the tops or sides of your toes. Corns can be painful when pressure is applied to them.
+Corns are smaller and deeper than calluses, often with a hard center surrounded by swollen skin. They commonly develop on the tops or sides of toes where shoes press against the skin. They can also form on weight-bearing areas, such as the ball of the foot, especially when a foot or toe deformity increases pressure. Corns can be painful when pressed.
 
 Calluses usually develop on the soles of your feet, on the palms of your hands or on your knees. Calluses are rarely painful and vary in size and shape. They're often larger than corns.
 
@@ -1014,7 +1014,7 @@ Although corns and calluses can be unsightly, treatment may be necessary only if
 
 ## Medical help
 
-If a corn or callus becomes very painful or inflamed, contact your doctor.
+If a corn or callus becomes very painful or inflamed, or does not improve after reducing friction and pressure, contact your health care provider. Seek medical advice before treating a corn or callus on your foot if you have diabetes, poor circulation, or reduced sensation in your feet. Get prompt care if the skin breaks open, bleeds, becomes increasingly red or swollen, or has pus or other discharge.
 
 ## Home remedies
 
@@ -1023,9 +1023,9 @@ To relieve symptoms and prevent corns and calluses from forming:
 - Wear properly fitted shoes with adequate toe room. Have a shoe store stretch your shoes at any point that rubs or pinches your feet. Place pads under your heels if your shoes rub. Try using a shoe insert to cushion or soften the corn while wearing shoes.
 - Wear padded gloves when using hand tools. Or try padding your tool handles with cloth tape or covers.
 - Soak your hands or feet. Soaking your hands or feet in warm, soapy water softens corns and calluses. This makes it easier to remove the thickened skin.
-- Use a pumice stone. During or after bathing, rub your corn or callus with a pumice stone, metal nail file or washcloth to gradually thin some of the thickened skin. This advice isn't recommended if you have diabetes or poor circulation.
-- Try corn dissolvers containing salicylic acid. These overthe-counter products are available as plaster-pad disks or solutions.
-- Trim corns and calluses carefully. Don't cut or shave them with a sharp edge.
+- Use a pumice stone. If you are otherwise healthy, after softening the skin, gently rub the corn or callus with a pumice stone, nail file or washcloth to gradually thin some of the thickened skin. Stop if the skin becomes sore or bleeds. If you have diabetes, poor circulation or reduced sensation in your feet, ask a health care provider before trying to remove thickened skin yourself.
+- Use salicylic acid products cautiously. Over-the-counter corn dissolvers are available as medicated pads or solutions, but salicylic acid can irritate healthy skin and cause sores or infection. If you have diabetes, poor circulation or reduced sensation in your feet, consult a health care provider before using them. Follow the product directions and protect the healthy skin around the corn.
+- Don't cut or shave corns or calluses yourself with a blade, scissors or other sharp tool. A health care provider can remove thickened skin safely if needed.
 - Use a moisturizer. Apply moisturizing cream daily to your hands and feet to keep them soft.
 
 # Cough
