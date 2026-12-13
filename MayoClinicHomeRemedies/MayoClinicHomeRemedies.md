@@ -542,28 +542,28 @@ Poorly fitting shoes are a common cause of blisters on the feet. Remember the fo
 
 # Boils
 
-A boil is a skin infection that often appears suddenly as a painful pink or red bump, generally between ½ inch to ¾ inch in diameter. The surrounding skin may be red and swollen.
+A boil (furuncle) is a painful, pus-filled lump that starts in a hair follicle. The surrounding skin may be swollen, warm or discolored; color can look different on different skin tones.
 
-Boils usually form when one or more hair follicles become infected with staph bacteria ( Staphylococcus aureus ). The bacteria, which normally inhabit your skin's surface, may enter through a cut, scratch or other break in your skin.
+Boils usually form when one or more hair follicles become infected with staph bacteria (Staphylococcus aureus). The bacteria, which normally inhabit your skin's surface, may enter through a cut, scratch or other break in your skin.
 
-Within a few days, the bump fills with pus. It grows larger and more painful, sometimes reaching golf ball size before developing a yellow-white tip that finally ruptures and drains.
+The lump may fill with pus, grow and become more painful. It may drain on its own, but larger or deeper boils sometimes need medical treatment.
 
-Boils usually clear completely in a couple of weeks, though it can take a month or more. Small boils generally heal without scarring, but a large boil may leave a scar.
+Small boils may heal over one to three weeks. Larger boils can take longer and may leave a scar.
 
 Boils can occur anywhere on your skin, but appear mainly on your face, neck, armpits, buttocks or thighs - hair-bearing areas where you're most likely to sweat or experience friction.
 
 ## Medical help
 
-Contact your doctor if the infection is located on your spine, groin or face, worsens rapidly or causes severe pain, isn't gone within two weeks, or is accompanied by a fever or reddish lines that radiate out from the boil.
+Seek urgent medical advice for a boil on the face (especially near the eye or nose), groin or spine; rapidly spreading redness or swelling; severe pain; fever or chills; or red streaks spreading from the boil. Seek advice promptly if you have diabetes, a weakened immune system, a group of boils (a carbuncle), or boils that keep returning. Contact a health care professional if a boil is not improving after two weeks. A clinician may need to drain a large or deep boil and decide whether antibiotics are needed.
 
 ## Home remedies
 
-To avoid spreading infection from a boil and to minimize discomfort, follow these measures:
+To ease discomfort and reduce the chance of spreading infection:
 
-- Soak the area with a warm washcloth or compress. Do this for at least 10 minutes every few hours. Doing so may help the boil burst and drain much sooner. Use warm salt water. (Add 1 teaspoon of salt to 1 quart of boiling water and let it cool.) Prevent the drained matter from contacting other areas of skin.
-- Gently wash the boil two to three times a day with antibacterial soap. Then apply an over-the-counter antibiotic ointment and cover with a bandage.
-- Never squeeze or lance a boil. You might spread the infection.
-- Wash your hands thoroughly after treating a boil. Also, launder towels, compresses and clothing that have touched the infected area.
+- Hold a clean, warm, moist cloth on the boil for about 10 minutes, four times a day. This may ease pain and help the boil drain on its own. Use warm, not hot, water; do not add salt.
+- If the boil drains, gently wash the area with soap and water, then cover it with a clean, dry dressing. Change the dressing when it gets wet or dirty. Routine antibiotic ointment is not needed; a health care professional can advise if treatment is required.
+- Do not squeeze, pierce or cut open a boil. A health care professional can drain it safely if needed.
+- Wash your hands before and after caring for the boil. Do not share towels or washcloths. Wash towels, clothing and bedding that touch the drainage, and discard used dressings in a sealed bag. Avoid swimming pools and shared gym equipment until the boil has healed.
 
 # Breast tenderness
 
