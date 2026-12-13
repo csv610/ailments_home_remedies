@@ -2643,316 +2643,149 @@ Temporarily reduce the activity or load that provokes pain, but avoid prolonged 
 
 Build exercise and repetitive work gradually, take breaks, use comfortable technique and equipment, and avoid repeatedly exercising through increasing tendon pain. Warm up before activity and include recovery time.
 
-# Thumb pain
+# Thumb Pain
 
-Pain at the base of your thumb may be the first sign of osteoarthritis in your hands, or you may be experiencing thumb arthritis or tendinitis of the thumb.
-
-With any of these conditions, you may notice pain when you grip, grasp, pinch or apply force with your thumb. You may also experience swelling, and decreased strength and range of motion. It becomes difficult to perform simple tasks, such as writing, opening jars, turning the key in your door or car ignition, or trying to hold small objects.
-
-With osteoarthritis of the hands, the pain may be limited to one joint or extend to many. It's more common in women than in men. Arthritis pain can be the result of a previous injury, repetitive activity or heredity. A common cause of thumb tendinitis is overuse of the wrist.
+Pain at the base of the thumb may come from osteoarthritis, tendon irritation, injury or other causes. Pain with pinching or gripping, swelling, stiffness or reduced strength can make everyday tasks difficult. Persistent thumb pain should be assessed because these problems may need different treatment.
 
 ## Medical help
 
-If you have persistent swelling, stiffness or pain at the base of your thumb, you're unable to fully extend your thumb, or your thumb 'catches' in a bent position, seek medical advice. Seek medical care immediately if the pain limits activities or is too severe to tolerate most days.
+Seek urgent care after an injury if the thumb is deformed, severely swollen, numb, blue or very painful, or you cannot move it. Arrange medical advice for persistent pain or swelling, a thumb that catches or locks, reduced movement, or symptoms that interfere with daily activities. A clinician can check for arthritis, tendon problems or fracture.
 
 ## Home remedies
 
-To help relieve thumb pain:
+Temporarily reduce activities that trigger pain and use adaptive tools with wider handles to reduce pinching. A short period of support from a properly fitted thumb splint may help; remove it as directed to keep comfortable movement and follow a clinician's advice if pain persists. Try wrapped warmth for stiffness or a cool pack for pain after activity; protect the skin and stop if symptoms worsen.
 
-- Take it easy. Modify behaviors and avoid activities that cause pain.
-- Rest your thumb. Use a splint to stabilize the wrist and thumb. Remove the splint at least four times a day to move and stretch the joints to maintain flexibility.
-- Use over-the-counter pain medications if the pain is severe.
-- Apply heat or cold. Alternate between heat and cold to help relieve swelling and pain and to soothe your joints. Heat can help ease pain, decrease joint stiffness and relax tense muscles. Experiment with hot packs or electric heating pads on their lowest settings, soaking your hands and wrists in warm water, or simply taking a warm shower or bath. Cold can be effective for reducing pain during flareups or after you've had too much physical activity. Applying ice packs or soaking your hands in cool or cold water has a numbing effect that dulls hand and wrist pain.
-- Exercise your thumb daily. While your hands are warm, move your thumb in wide circles. Bend it to touch each of the other fingers on your hand.
-- Modify household equipment. Consider purchasing adaptive equipment, such as jar openers, key turners and large zipper pulls. Enlarge the grasp on garden tools, kitchen utensils and writing devices - or buy items with
+Over-the-counter pain relievers may help, but use them only as directed and check with a clinician or pharmacist if you have medical conditions, take other medicines, are pregnant, or are unsure which option is safe. Gentle thumb movement within a comfortable range may prevent stiffness; do not force a painful stretch.
 
-large handles. Replace traditional door handles, which you must grasp with your thumb, with levers.
+# Tick Bites
 
-# Tick bites
-
-Spring and summer months are usually the time to worry about tick bites. Although the bites are often harmless, ticks can pass on organisms that may cause serious illnesses. Fortunately, antibiotic treatment is usually successful, particularly when treatment is started early.
-
-Two of the most common tick-related diseases are Lyme disease and Rocky Mountain spotted fever. Although both illnesses can mimic other conditions, each may be identified by a telltale rash. Other tick-borne diseases include ehrlichi-osis and anaplasmosis.
-
-## Lyme disease
-
-Several days to weeks after a bite, a red, circular-shaped rash, often with a central clearing, may develop around the bite. Other indications may include:
-
-- Flu-like signs and symptoms
-- Pain that shifts from one joint to another
-- Muscle aches
-
-## Rocky Mountain spotted fever
-
-During the first week, a rash of red spots or blotches may appear on your wrists and ankles and eventually spread up your arms and legs to your chest. Other signs and symptoms include:
-
-- High fever and chills
-- Severe headache
-- Abdominal pain
-- Fatigue and loss of appetite
+Ticks can transmit infections, including Lyme disease, Rocky Mountain spotted fever, ehrlichiosis and anaplasmosis. Risk depends on the tick species, location and how long it was attached. Many tick bites do not cause illness. A rash is not always present, and some serious tickborne illnesses can worsen quickly.
 
 ## Medical help
 
-Call your doctor if you can't completely remove the tick or you don't feel well. Also see your doctor if the tick was attached to your body for 36 hours or more, or you develop a rash, fever, stiff neck, muscle aches, joint pain and inflammation or flu-like symptoms.
+Contact a healthcare professional if you develop a rash, fever, headache, muscle or joint aches, or feel ill in the days or weeks after a tick bite. Tell them when and where the bite occurred. Seek prompt urgent care for high fever, severe headache, confusion, weakness or a rapidly worsening illness; do not wait for a rash. Ask a clinician about preventive treatment if appropriate for the tick and local risk. Do not take leftover antibiotics.
 
 ## Home remedies
 
-To reduce your risk of getting a tick bite or becoming ill from the bite:
+Remove an attached tick as soon as possible. Use clean fine-tipped tweezers to grasp it close to the skin and pull upward with steady, even pressure; do not twist, crush, burn or coat it with petroleum jelly or nail polish. If mouthparts remain and do not come out easily, leave them alone and let the skin heal. Clean the bite and your hands with soap and water or rubbing alcohol. Dispose of the tick safely or store it in a sealed container if a clinician asks for it.
 
-- When walking in wooded or grassy areas, wear shoes, long pants tucked into socks and light-colored, longsleeved shirts. Avoid low bushes and long grass.
-- Tick-proof your yard by clearing brush and leaves. Keep woodpiles in sunny areas.
-- Check yourself and your pets often for ticks after being in wooded or grassy areas. Shower immediately after leaving these areas because ticks often remain on your skin for hours before biting.
-- Insect repellents often repel ticks. Use products containing DEET or permethrin. Be sure to follow label precautions.
+When outdoors in tick habitat, wear protective clothing, use an EPA-registered repellent as its label directs, and check skin, clothing and pets afterward. Permethrin is for clothing and gear only, not skin. Showering soon after returning may help find unattached ticks; it does not remove an attached tick.
 
-If you're bitten by a tick
+# Toenail Fungal Infections
 
-- Remove the tick promptly and carefully. Use tweezers to grasp the tick near its head or mouth and pull gently and steadily to remove the whole tick without crushing it.
-- If possible, seal the tick in a jar. Your doctor may want to see the tick if you develop signs and symptoms of illness after a tick bite.
-- Use soap and water to wash your hands. Also wash the area around the tick bite after handling the tick.
-
-# Toenail fungal infections
-
-Fungi are microscopic organisms that can invade your skin through tiny cuts or small separations between the nail and nail bed. Fungal infections occur more in toenails than in fingernails because toenails are often confined in a dark, warm moist environment inside your shoes - conditions perfect for the growth and spread of fungi.
-
-This stubborn, but harmless, problem often begins as a tiny white or yellow spot on your toenail. Depending on the type of fungus, your nails may discolor, thicken, distort in shape or turn brittle, crumbly or ragged. The nail surface becomes dull, with no luster or shine.
-
-Toenail fungal infections are more common among older adults. Other risk factors include perspiring heavily, working in a humid or moist environment, wearing footwear that inhibits good ventilation, having diabetes and having a damaged nail.
+A fungal nail infection can cause a nail to thicken, discolor, crumble or separate from the nail bed. Injury, psoriasis and other conditions can look similar, so appearance alone does not confirm fungus. Nail fungus can be slow to clear and may need prescription treatment.
 
 ## Medical help
 
-If self-care measures aren't effective and the condition of your nails bothers you or causes problems, see your doctor or podiatrist.
+Ask a healthcare professional to assess a new or changing nail, especially if only one nail is affected, there is pain or redness, or you have diabetes, poor circulation or a weakened immune system. A nail sample may be tested before prescription oral antifungal treatment because other nail disorders can mimic fungus and oral medicines can have risks or interactions. Seek prompt care for spreading redness, drainage or fever.
 
 ## Home remedies
 
-To help prevent nail fungal infections, try the following steps:
-
-- Avoid toenails that are too long or too short. Trim nails straight across and file down thickened areas.
-- Keep your toenails dry and clean. Dry your feet thoroughly, including between your toes, after bathing.
-- Change your socks often, especially if your feet sweat excessively. Take your shoes off occasionally during the day and after exercise. Synthetic socks that wick away moisture may keep your feet drier than do cotton or wool socks.
-- Use antifungal spray or powder on your feet and inside your shoes.
-- Don't trim or pick at the skin around your nails.
-- Avoid walking barefoot in damp public places such as swimming pools, showers and locker rooms.
-
-If a fungal infection is present, two home remedies that may be worth trying are:
-
-- Vinegar. There's no evidence that a vinegar soak can cure nail fungus but some studies suggest that it may inhibit the growth of certain bacteria. Soak your feet for 15 to 20 minutes in a mixture of 1 part vinegar to 2 parts warm water. If your skin becomes irritated, try soaking only two to three times a week, or increase the proportion of water in the mixture.
-- Vicks VapoRub. As with vinegar, there's no scientific proof that this product works on nail fungus, but anecdotal reports claim it does. You apply the product to infected nails but there's no consensus on how often.
+Keep feet clean and dry, dry between the toes, change damp socks and choose shoes that allow ventilation. Trim nails straight across with clean clippers and do not share nail tools. Wear sandals in shared showers and locker rooms. Treating athlete's foot on the skin may help prevent spread, but creams used for skin often do not penetrate the nail enough to cure nail fungus. Vinegar soaks and mentholated ointments are not proven cures. Ask a clinician or pharmacist before using nail products, especially if you have diabetes or circulation problems.
 
 # Toothache
 
-Tooth decay is the primary cause of toothaches. Bacteria that live in your mouth thrive on the sugars and starches in your food. These bacteria form a sticky plaque that clings to the surface of your teeth.
-
-Decay-producing acid forms in plaque and attacks the hard outer coating (enamel) of your teeth. The erosion caused by plaque forms tiny openings (cavities) in tooth surfaces. The first sign of decay may be a sensation of pain when you eat something sweet, very cold or very hot. A toothache often indicates that your dentist needs to check your teeth.
-
-Tooth decay can occur more rapidly in people who have dry mouth, people who consume a lot of soft drinks or sports drinks or suck on hard candies or cough drops, people who eat a lot of high-sugar foods, and people who abuse methamphetamine.
+Tooth pain can be caused by decay, a crack, gum disease, infection or other dental problems. Pain triggered by hot, cold or sweet foods deserves a dental examination; pain relief does not treat the cause.
 
 ## Medical help
 
-Contact your dentist if you have signs of infection, such as swelling, pain when you bite, red gums or a foul-tasting discharge. If a fever accompanies the pain, seek emergency care.
+Contact a dentist promptly for a toothache, especially if pain persists, worsens, or is accompanied by swelling, pain when biting, gum redness or a bad taste. Seek urgent dental or medical care for facial or jaw swelling, fever, feeling very unwell, or difficulty opening the mouth. Call emergency services for trouble breathing or swallowing, or swelling that may affect the airway.
 
 ## Home remedies
 
-Until you're able to visit your dentist, try these self-care tips to help relieve toothache:
-
-- Take an over-the-counter (OTC) pain reliever such as acetaminophen (Tylenol, others) and ibuprofen (Advil, Motrin IB, others).
-- Apply an OTC gel containing benzocaine directly to the irritated tooth and gum. Direct application of oil of cloves (eugenol) also may help.
-- Thoroughly clean all parts of your mouth, including all surfaces of your teeth - don't avoid the painful areas.
-- Use warm water to brush your teeth.
-- Use toothpaste designed for sensitive teeth.
-- Avoid foods or beverages that are hot, cold or sweet enough to trigger pain.
+While arranging dental care, rinse gently with warm water and floss carefully to remove food trapped between teeth. A cool compress on the outside of the face may help swelling. Acetaminophen or ibuprofen may ease pain if safe for you; follow the label and ask a clinician or pharmacist if you have medical conditions, take other medicines or are pregnant. Do not place aspirin, benzocaine gel, clove oil or other chemicals directly on a tooth or gum; they may irritate or damage tissue, and numbing products do not fix the cause.
 
 ## Prevention
 
-Taking good care of your teeth is the best way to avoid tooth decay and cavities.
+Brush twice daily with fluoride toothpaste and clean between teeth daily. Limit frequent sugary snacks and drinks, and see a dentist regularly based on your individual needs. If local tap water is not fluoridated, ask a dentist whether another fluoride source is appropriate.
 
-- See your dentist twice a year.
-- Brush your teeth at least twice a day - ideally after every meal - using a toothpaste that contains fluoride.
-- Use floss or an interdental cleaner to remover food particles wedged between your teeth.
-- If you can't brush after eating, try to rinse your mouth with mouthwash or water.
-- Drink water that has fluoride added to it. The fluoride added to regular tap water has helped decrease tooth decay significantly. But today, many people drink bottled water that doesn't contain fluoride.
+# Traveler's Diarrhea
 
-# Traveler's diarrhea
-
-Nothing can ruin a vacation or business trip faster than loose stools and abdominal cramps. Traveler's diarrhea usually isn't serious but it can be very disruptive and unpleasant.
-
-A trip to a foreign country by no means guarantees gastrointestinal discomfort. But if you visit a place where the climate, social conditions or sanitary practices are different from yours at home, you have an increased risk of getting traveler's diarrhea.
-
-It's possible that diarrhea while traveling may stem from the stress of travel or a change in diet. But a sudden change or high volume of output could be related to an infection from a virus, bacteria or parasite. You often get traveler's diarrhea from food or water contaminated by feces and organisms that you are not accustomed to.
-
-The sickness strikes abruptly, usually lasts three to seven days and is rarely life-threatening. You generally don't require medical treatment other than replacing lost fluids, which can be made up with canned fruit juices, weak tea, clear soup and carbonated beverages.
+Traveler's diarrhea is a sudden increase in loose stools, sometimes with cramps, nausea or fever, during or after travel. It may be caused by bacteria, viruses or parasites in contaminated food or water. Food and water precautions lower risk but cannot prevent every case.
 
 ## Medical help
 
-If you have severe dehydration, persistent vomiting, bloody stools or a high fever, or if your symptoms last for more than a few days, seek medical help. Be especially cautious with children, because traveler's diarrhea can cause severe dehydration in a short time.
+Seek medical care for blood in the stool, high fever, severe abdominal pain, repeated vomiting, signs of dehydration, or symptoms that are severe or do not improve. Babies, young children, older adults, pregnant travelers and people with serious medical conditions may need earlier advice. If significant diarrhea begins after returning home, tell the clinician where and when you traveled.
 
 ## Home remedies
 
-Traveler's diarrhea tends to resolve itself but these medications may help relieve signs and symptoms:
-
-- Anti-motility agents. These agents, including loperamide (Imodium) and medications containing diphenoxylate (Lomotil), provide prompt but temporary relief by slowing the transit time of food through your digestive tract and allowing more time for absorption.
-- Bismuth subsalicylate (Pepto Bismol). This over-thecounter medication can decrease the frequency of your stools and shorten the duration of your illness. However, it isn't recommended for children, pregnant women or people who are allergic to aspirin.
+Replace lost fluids. For substantial diarrhea or dehydration risk, use oral rehydration salts mixed exactly as directed with safe water. In mild cases, drink safe fluids; avoid large amounts of very sugary drinks, which can worsen diarrhea. Continue food as tolerated. Loperamide may provide short-term relief for some adults with watery diarrhea, but do not use it alone when you have fever or bloody stool. Ask a clinician or pharmacist before giving it to a child or using it during pregnancy or with other medical conditions. Antibiotics are not needed for most mild cases and should be used only when prescribed or specifically advised for your trip.
 
 ## Prevention
 
-To reduce your risk of traveler's diarrhea:
-
-- Avoid tap water or spring water. Drink only bottled water. Sodas, beer or wine served in their original containers are acceptable.
-- Avoid ice cubes in your beverage. They may have been made with contaminated water.
-- Use bottled water or boiled water to brush your teeth. Keep your mouth closed while showering.
-- Don't eat any food from street vendors.
-- Avoid salads, buffet foods, undercooked meats, raw vegetables, grapes, berries, fruits that have been peeled
-- or cut, and unpasteurized milk and dairy products.
-- Eat vegetables and fruits that you can peel yourself, such as bananas or oranges.
+Wash hands with soap and water before eating and after using the toilet. Choose food that is freshly cooked and served hot; avoid food that has been left at room temperature. Use sealed, treated or boiled water when local safety is uncertain, and use safe water for ice and brushing teeth. Wash or peel produce when possible. These steps reduce risk but cannot eliminate it. A travel-health clinician can advise on destination-specific precautions and a self-treatment plan.
 
 # Ulcer
 
-Peptic ulcers are open sores that develop on the inner lining of your esophagus, stomach or upper small intestine. It wasn't too long ago that lifestyle factors, such as a love of spicy foods or a stressful job, were thought to be at the root of most ulcers. Doctors now know that a Helicobacter pylori ( H. pylori ) bacterial infection - not stress or diet - is a primary cause of ulcers.
+Peptic ulcers are sores in the lining of the stomach or upper small intestine. The most common causes are Helicobacter pylori (H. pylori) infection and use of nonsteroidal anti-inflammatory drugs (NSAIDs), such as ibuprofen, naproxen or aspirin. Spicy foods and everyday stress do not cause most peptic ulcers, although some foods can aggravate symptoms.
 
-Burning pain is the most common symptom of an ulcer, and the pain is aggravated whenever stomach acid comes in direct contact with the ulcerated area. The pain typically may:
-
-- Be felt anywhere from your navel up to your breastbone
-- Last from a few minutes to several hours
-- Be worse when your stomach is empty
-- Flare at night
-- Be relieved temporarily by eating certain foods or taking acid-reducing medication
-- Disappear and then return for a few days or weeks
+A burning or gnawing upper abdominal pain may occur, but symptoms vary and some people have none. Similar pain can have other causes, so evaluation is needed to identify an ulcer and its cause.
 
 ## Medical help
 
-An ulcer isn't something that you should treat on your own, without a doctor's help. Over-the-counter antacids and acid blockers may relieve the gnawing pain, but the relief is shortlived. If you have signs or symptoms of an ulcer, see your doctor for treatment.
+Contact a healthcare professional for persistent or recurring upper abdominal pain or suspected ulcer symptoms. Diagnosis may require testing for H. pylori or other evaluation. Seek emergency care for vomiting blood or material that looks like coffee grounds, black or bloody stool, sudden severe abdominal pain, fainting or signs of shock.
 
 ## Home remedies
 
-To prevent ulcers or help existing ulcers heal, try the following:
+Ulcers need treatment of the underlying cause, often with acid-reducing medicine and, when H. pylori is present, a prescribed combination of antibiotics and other medicines. Complete treatment exactly as directed and follow instructions about repeat testing. Do not try to treat H. pylori with supplements or leftover antibiotics.
 
-- Don't smoke. Smoking may interfere with the protective function of your stomach lining, making it more susceptible to the develop-ment of an ulcer. Smoking also increases stomach acid.
-- Limit or avoid alcohol. Excessive use of alcohol irritates and erodes the lining in your stomach and intestines, which can cause inflammation and bleeding.
-- Avoid nonsteroidal anti-inflammatory drugs (NSAIDs). These products can irritate your stomach lining. Seek medical advice if you must use pain relievers regularly
-- Control acid reflux. If you have an esophageal ulcer usually associated with acid reflux - you can take steps to help manage the reflux. These include avoiding spicy or fatty foods, avoiding lying down after meals, reducing your weight and raising the head of your bed.
-- Avoid trigger foods. While an ulcer is healing, it's advisable to watch what you eat. Acidic or spicy foods may increase stomach acid, increasing ulcer pain. So can beverages that contain caffeine.
-- Control stress while healing. If stress is severe, it may delay the healing of an ulcer.
+Avoid smoking. If you take NSAIDs regularly or have an ulcer, ask the clinician who prescribed them whether your treatment should change; do not stop prescribed aspirin or another medicine without advice. Avoid foods or drinks only if they worsen your symptoms. Diet changes alone do not heal an ulcer.
 
-# Vaginal yeast infection
+# Vaginal Yeast Infection
 
-A vaginal yeast infection is a type of vaginitis - inflammation of the vagina - typically caused when the balance of microorganisms that are normally present in your vagina becomes altered. These changes may result in an overgrowth of yeast, which can lead to a yeast infection. The signs and symptoms of infection can range from mild to severe, including:
-
-- Itching and irritation in the vagina and at the entrance to the vagina (vulva)
-- Burning sensation, especially during intercourse or while urinating
-- Red, swollen vulva
-- Vaginal pain and soreness
-- Thick, white, odor-free vaginal discharge with a cottage cheese appearance
-
-You're more susceptible to a yeast infection if you are pregnant or have diabetes, or if you're taking antibiotics, cortisone or birth control pills.
+A vaginal yeast infection (vulvovaginal candidiasis) can cause vulvar itching, soreness, redness, burning with urination or sex, and vaginal discharge. These symptoms are not specific to yeast and can also occur with other infections or conditions. A clinician may need to examine or test to confirm the cause.
 
 ## Medical help
 
-Make an appointment to see your doctor if:
-
-- This is the first time you've experienced a yeast infection
-- You're not sure whether you have a yeast infection
-- Your symptoms don't go away after self-treating with antifungal creams and suppositories
-- You develop other symptoms
+Seek medical advice if this is your first episode, you are unsure of the cause, symptoms are severe or recurrent, treatment does not work, or symptoms return within two months. Contact a clinician if you are pregnant, have diabetes or a weakened immune system. During pregnancy, only a clinician-recommended topical azole course for seven days is advised; do not self-treat with oral fluconazole.
 
 ## Home remedies
 
-Treatment options include one-day, three-day and seven-day courses of medications for yeast infections. The active ingredient in these creams or suppositories is clotrimazole (Gyne-Lotrimin), miconazole (Monistat) or tioconazole (Vagistat). Some of these products also come with an external cream that is applied to the labia and vulva to soothe itching. Follow package directions and complete the entire course of treatment, even if you're feeling better right away.
-
-To ease discomfort until an antifungal medication takes full effect, apply a cold compress, such as a damp washcloth, to the labial area. You may also take probiotic supplements or suppositories. Probiotics contain beneficial bacteria, such as Lactobacillus acidophilus , which may help restore the balance of microorganisms in your vagina. One study found that suppositories containing L. acidophilus improved symptoms of vaginal yeast infections, while other studies of oral preparations of L. acidophilus found little benefit. Eating yogurt that contains active lactobacillus cultures is a healthy habit, but more research is needed to determine whether it is helpful for yeast infections.
+If a clinician has previously diagnosed an uncomplicated yeast infection and the same symptoms return, an over-the-counter vaginal antifungal may be an option; follow its label and finish the course. Some creams and suppositories can weaken latex condoms or diaphragms; check product information. Stop and seek advice if irritation is severe or symptoms worsen. Cool compresses may soothe external discomfort. Probiotics, yogurt and homeopathic products are not proven treatments. Do not douche or insert yogurt, vinegar, essential oils or other home remedies into the vagina.
 
 ## Prevention
 
-To help prevent vaginal yeast infections, try the following:
+Avoid douching and scented products that irritate the vulva. Change out of wet clothing if it is uncomfortable and use breathable underwear if preferred. These steps may reduce irritation but do not guarantee prevention; many infections have no clear trigger.
 
-- Don't douche. The vagina doesn't require cleansing other than normal bathing. Repetitive douching disrupts the
-- balance of organisms that normally live in the vagina. And douching won't clear up an infection of the vagina.
-- Avoid potential irritants, such as scented tampons or pads.
-- Wear cotton underwear and pantyhose with a cotton crotch. Don't wear underwear to bed. Yeast thrives in moist environments.
-- Change out of wet swimsuits and damp clothing as soon as possible.
+# Varicose Veins
 
-# Varicose veins
-
-Varicose veins are gnarled, enlarged veins that you can see just under the surface of your skin. They may be blue or dark purple in color. Any vein may become varicose, but the veins most commonly affected are those in your legs and feet.
-
-For many people, varicose veins don't cause any pain and are primarily a cosmetic concern. But for some people, they cause aching pain and discomfort or chronic leg wounds. Sometimes varicose veins signal a higher risk of other circulatory problems.
-
-If painful signs and symptoms do occur, they may include:
-
-- Achy feeling in your legs
-- Burning, throbbing, muscle cramping and swelling in your lower legs
-- Worsened pain after sitting or standing for a long time
-- Itching around one or more of your veins
-- Skin ulcers near your ankle or lower legs, which may signal vein concerns that require medical attention.
+Varicose veins are enlarged, twisted veins, most often in the legs. They may cause aching, heaviness, itching or swelling, especially after long periods of standing or sitting. Skin changes or sores near the ankle can signal more advanced vein disease.
 
 ## Medical help
 
-If you're concerned about how your veins look and feel and selfcare measures haven't helped, consult your doctor. See your doctor if you develop skin ulcers or if the veins become sore or reddened and one leg is more swollen than the other.
+Arrange medical advice for persistent pain, itching or swelling, skin changes, a sore that is not healing, or veins that are worsening. Seek urgent assessment for new pain and swelling in one leg, especially if it is warm or discolored, because a blood clot can have similar symptoms. Call emergency services for leg symptoms with chest pain, sudden shortness of breath or fainting. If a varicose vein bleeds, lie down, raise the leg and apply firm direct pressure; seek emergency help if bleeding is heavy or does not stop.
 
 ## Home remedies
 
-These steps may decrease the discomfort of varicose veins and help prevent or slow their development, as well. They include:
+Walking and regular leg movement may help symptoms. Change position often rather than sitting or standing still for long periods, and raise the legs when resting if comfortable. If you are above a healthy weight, gradual weight management may ease pressure on the legs. Moisturize dry or itchy skin and protect it from injury.
 
-- Exercise. Get your legs moving. Walking is a great way to encourage blood circulation in your legs.
-- Watch your weight and your diet. Shedding excess pounds takes pressure off your veins. Follow a low-salt, high-fiber diet to prevent the swelling that may result from water retention and constipation.
-- Watch what you wear. Avoid high heels. Low-heeled shoes work calf muscles more, which is better for your veins. Don't wear tight clothes around your waist, legs or groin. Tight underwear or hosiery, for instance, can cut off blood flow.
-- Elevate your legs. To improve circulation in your legs, take short breaks daily to elevate your legs above the level of your heart. For example, lie down with your legs resting on three or four pillows.
-- Avoid long periods of sitting or standing. Make a point of changing your position frequently to encourage blood flow. Try to move around at least every 30 minutes. If able, consider a standing or treadmill workstation.
-- Don't sit with your legs crossed. Some doctors believe this position can increase the risk of circulation problems.
-- Wear compression socks when traveling or standing for long periods of time. A compression level of at least 10 to
-
-20 millimeters of mercury (mm Hg) is best.
+Compression stockings are not suitable for everyone and need the correct size and compression. Ask a healthcare professional whether they are appropriate, particularly if you have arterial circulation problems, diabetes or reduced sensation. Self-care may ease symptoms but will not remove varicose veins.
 
 # Warts
 
-Common warts are caused by a virus that triggers a rapid growth of cells on the outer layer of your skin. The warts look like small, grainy bumps that are rough to the touch. They may be painful and unsightly, but they're usually harmless and often disappear on their own without treatment. Common warts aren't cancerous.
-
-There are more than 200 types of warts. Common warts usually occur on your hands and fingers. Other types of warts include:
-
-- Plantar warts, which occur on the soles of your feet
-- Genital warts, which develop in your genital area
-- Flat warts, which often appear on your face, hands and legs
-
-Like other infectious diseases, wart viruses pass from person to person. It can take a wart as long as two to six months to develop after your skin has been exposed to the virus.
+Common and plantar warts are skin growths caused by human papillomavirus (HPV). Many are harmless and may go away on their own, although this can take months or longer. Other growths can resemble warts, so do not treat an uncertain or changing spot as a wart.
 
 ## Medical help
 
-Most warts disappear on their own or with self-care. Prompt treatment by a doctor, however, may decrease the chance that the warts will spread. Also visit your doctor if your warts are a cosmetic nuisance, bothersome, painful or rapidly multiplying.
+See a healthcare professional for a wart on the face or genital area, a growth that changes, bleeds, itches or hurts, many or rapidly spreading growths, or uncertainty about the diagnosis. Ask before home treatment if you have diabetes, poor circulation, numbness in the area or a weakened immune system. Seek advice if treatment irritates the skin or does not help.
 
 ## Home remedies
 
-Unless you have an impaired immune system or diabetes, try these home remedies to remove warts:
+For one or a few small common or plantar warts, a salicylic-acid product may help when used exactly as labeled. Soak the wart briefly in warm water, gently remove only loose dead skin with a dedicated disposable file or pumice stone, dry the area and apply the product without touching healthy skin. Stop if the skin becomes very sore, bleeds or blisters. Never use wart-removal acids on the face or genitals. Over-the-counter freezing products may cause skin injury; follow label precautions.
 
-## Salicylic acid
+Avoid picking or biting warts, wash hands after touching one, and do not share files, pumice stones or towels. Duct-tape results are mixed; it may irritate skin and is not required.
 
-Wart-removal products are available at drugstores, either as a topical solution or patch. For common warts, look for products containing 17 percent salicylic acid (Compound W, OcclusalHP), which peels off the infected skin. These products require daily use, often for a few weeks. For best results, soak your wart in warm water for 10 to 20 minutes before applying the product. File away any dead skin with a nail file or pumice stone between treatments. Just be careful - the acid in these products can irritate or damage healthy skin around the wart. If you're pregnant, talk with your doctor before using an acid solution.
+# Watery Eyes
 
-## Freezing
-
-Some liquid nitrogen products are available in nonprescription liquid or spray form.
-
-## Duct tape
-
-One study employed a 'duct tape therapy' that involved covering warts with duct tape for six days, then soaking the warts in warm water and rubbing them with an emery board or pumice stone. The process was repeated for as long as two months. Researchers hypothesized that this unconventional therapy worked by irritating the wart and triggering the body's immune system to attack the virus. Further study results have been mixed on the effectiveness of duct tape in removing warts, either alone or with other therapies.
-
-# Watery eyes
-
-Tears lubricate your eyes and help wash away particles of dust and grit. Watery eyes occur when an excess production of tears overwhelms your eyelids or when the fluid drains too slowly through your tear ducts.
-
-One of the most common causes of watery eyes is an age-related change affecting your eyelids. As you get older, the muscles in your eyelids tend to relax, which may prevent the inner lid from lying flat against the eye's surface. The result is a pooling of tears in the corners of your eyes. The tears remain and may become stagnant, irritating your eyes.
-
-Another common age-related cause of tearing is when a tear duct becomes blocked, preventing the drainage of fluid from the eye. Other causes include dryness and irritation from the environment. Watery eyes commonly accompany infections such as pink eye. They can also result from allergies, including an allergic reaction to preserv-atives in eyedrops or contact lens solutions.
+Watery eyes can result from excess tear production or slow drainage through the tear ducts. Common causes include dry-eye irritation, allergies, infection, an eyelid problem or a blocked tear duct. Persistent tearing may need an eye examination to find the cause.
 
 ## Medical help
 
-Seek medical care if the condition continues despite self-care efforts and interferes with your daily activities, or if you develop eye pain or a new onset of impaired vision.
+Seek urgent eye care for sudden vision changes, significant eye pain, injury, chemical exposure, marked redness or swelling, or a painful swelling near the inner corner of the eye. Arrange an eye-care assessment if tearing persists, affects daily activities, or comes with discharge, recurrent irritation or contact-lens discomfort. A newborn with a red or draining eye needs prompt medical assessment.
 
 ## Home remedies
 
-To help treat and prevent watery eyes:
-
-- Apply a warm compress over closed eyelids two to four times a day for 10 minutes.
-- Don't rub your eyes.
-- Replace mascara and other types of eye makeup at least every three months. These products can become contaminated with bacteria transferred by the applicator.
-- Follow proper directions for the wearing, cleaning and disinfecting of contact lenses.
+Avoid rubbing your eyes. If dryness or mild irritation seems to trigger tearing, a clean cool compress or preservative-free artificial tears may help; ask an eye-care professional or pharmacist if symptoms persist or you use other eye medicines. Use contact lenses and eye drops only as directed, and stop wearing contacts if the eye becomes painful or red. Replace eye makeup that is old or contaminated, and do not share makeup or towels. Warm compresses may help some eyelid conditions, but they do not treat a blocked tear duct or every cause of watery eyes.
 
 # Wrinkles
 
